@@ -6,9 +6,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
-  pages: write
-  id-token: write
+  contents: write  # needed to push the gh-pages branch
 
 # Allow only one concurrent deployment
 concurrency:
@@ -16,7 +14,7 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  build:
+  build-and-deploy:
     runs-on: ubuntu-latest
 
     steps:
@@ -57,20 +55,12 @@ jobs:
           VITE_BASE: /ATM_Analysis/
           VITE_STATIC_MODE: "true"
 
-      # ── Upload artifact ──────────────────────────────────────────────────────
-      - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: client/dist
-
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-
-    steps:
+      # ── Deploy to gh-pages branch ────────────────────────────────────────────
+      # Pushes client/dist to the gh-pages branch. GitHub Pages must be set to
+      # "Deploy from a branch → gh-pages / (root)" in repository settings.
       - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
+        uses: JamesIves/github-pages-deploy-action@v4
+        with:
+          folder: client/dist
+          branch: gh-pages
+          clean: true
