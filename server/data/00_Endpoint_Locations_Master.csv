@@ -1,0 +1,116 @@
+Endpoint_ID,Endpoint_Type,Site_Location,City,Country,Latitude,Longitude
+ATM-AMM-001,ATM,Abdali Mall - Gate 2,Amman,Jordan,31.96368,35.90859
+ATM-AMM-002,ATM,Shmeisani Main Branch,Amman,Jordan,31.97333,35.9008
+ATM-AMM-003,ATM,Mecca Mall - Ground,Amman,Jordan,31.97788,35.8437
+ATM-AMM-004,ATM,Sweifieh Galleria,Amman,Jordan,31.95615,35.86719
+ATM-AMM-005,ATM,Jabal Amman Branch,Amman,Jordan,31.95071,35.92147
+ATM-AMM-006,ATM,Queen Alia Airport T1,Amman,Jordan,31.7226,35.9932
+ATM-IRB-001,ATM,Irbid University St.,Irbid,Jordan,32.53766,35.85524
+ATM-IRB-002,ATM,Irbid City Center,Irbid,Jordan,32.5556,35.85
+ATM-ZAR-001,ATM,Zarqa City Center,Zarqa,Jordan,32.07275,36.08796
+ATM-AQB-001,ATM,Aqaba Marina Plaza (Tala Bay),Aqaba,Jordan,29.40803,34.97866
+TCR-BR01-02,Branch TCR,Shmeisani Main Branch,Amman,Jordan,31.97333,35.9008
+API-INST-01,Virtual Payment Gateway,Digital / A2A Cloud Gateway (Virtual),,Jordan,,
+STR-AMM-01,Retail Store,Abdali Retail Flagship,Amman,Jordan,31.96368,35.90859
+STR-AMM-02,Retail Store,Sweifieh Retail Store,Amman,Jordan,31.95615,35.86719
+ATM-AMM-007,ATM,Taj Mall - Main Atrium,Amman,Jordan,31.9412,35.8878
+ATM-AMM-008,ATM,City Mall - West Entrance,Amman,Jordan,31.97845,35.83312
+ATM-AMM-009,ATM,Abdoun Circle Plaza,Amman,Jordan,31.9429,35.8832
+ATM-AMM-010,ATM,Dabouq Village Center,Amman,Jordan,31.9935,35.8224
+ATM-AMM-011,ATM,Khalda Main St. Branch,Amman,Jordan,31.9889,35.8442
+ATM-AMM-012,ATM,Tla'a Al-Ali Medical Plaza,Amman,Jordan,31.9841,35.8655
+ATM-AMM-013,ATM,University of Jordan - Main Gate,Amman,Jordan,32.0112,35.8721
+ATM-AMM-014,ATM,Rainbow Street - First Circle,Amman,Jordan,31.95085,35.9259
+ATM-AMM-015,ATM,Downtown Al-Balad - King Talal St.,Amman,Jordan,31.9522,35.9348
+ATM-AMM-016,ATM,Fifth Circle Financial District,Amman,Jordan,31.9569,35.8801
+ATM-AMM-017,ATM,Seventh Circle Transit Hub,Amman,Jordan,31.9541,35.8559
+ATM-AMM-018,ATM,Gardens Street - Wasfi Al-Tal,Amman,Jordan,31.9812,35.8825
+ATM-AMM-019,ATM,King Hussein Business Park - Bldg 4,Amman,Jordan,31.9718,35.8339
+ATM-AMM-020,ATM,Al-Abdali Boulevard - East Walk,Amman,Jordan,31.9649,35.9071
+ATM-AMM-021,ATM,Queen Alia Airport T1 - Arrivals,Amman,Jordan,31.72295,35.99355
+ATM-AMM-022,ATM,Sports City - Gate 3,Amman,Jordan,31.9839,35.9021
+ATM-AMM-023,ATM,Marj Al-Hamam - Dallah Circle,Amman,Jordan,31.9035,35.8471
+ATM-AMM-024,ATM,Sahab Industrial Estate - Gate 1,Amman,Jordan,31.8692,36.0085
+ATM-IRB-003,ATM,Arabella Mall - Ground Floor,Irbid,Jordan,32.5482,35.8589
+ATM-IRB-004,ATM,JUST Campus - Engineering Plaza,Irbid,Jordan,32.495,35.9912
+ATM-IRB-005,ATM,Irbid Mall - Cinema Entrance,Irbid,Jordan,32.5398,35.8614
+ATM-IRB-006,ATM,Wasfi Al-Tal Square Branch,Irbid,Jordan,32.5562,35.8481
+ATM-IRB-007,ATM,Al-Ramtha Border Commercial Hub,Irbid,Jordan,32.5591,36.0085
+ATM-ZAR-002,ATM,Hashemite University - Main Gate,Zarqa,Jordan,32.1032,36.1834
+ATM-ZAR-003,ATM,New Zarqa - 36th Street Plaza,Zarqa,Jordan,32.0845,36.0912
+ATM-ZAR-004,ATM,Al-Russeifa Main Commercial St.,Zarqa,Jordan,32.0178,36.0462
+ATM-ZAR-005,ATM,Zarqa Free Zone Gate 2,Zarqa,Jordan,32.1421,36.1618
+ATM-AQB-002,ATM,Ayla Oasis Marina Village,Aqaba,Jordan,29.5468,34.9852
+ATM-AQB-003,ATM,Aqaba Gateway Mall,Aqaba,Jordan,29.5321,35.0042
+ATM-AQB-004,ATM,King Hussein Intl Airport Terminal,Aqaba,Jordan,29.6116,35.0181
+ATM-MAD-001,ATM,Madaba Mosaic Visitor Plaza,Madaba,Jordan,31.7192,35.7956
+ATM-SLT-001,ATM,Al-Salt Heritage Square,Salt,Jordan,32.0392,35.7272
+ATM-MFQ-001,ATM,Mafraq Central Commercial Street,Mafraq,Jordan,32.3426,36.2056
+ATM-MFQ-002,ATM,Mafraq University Road Branch,Mafraq,Jordan,32.3482,36.2141
+ATM-KRK-001,ATM,Karak Castle Visitor Plaza,Karak,Jordan,31.1836,35.7042
+ATM-KRK-002,ATM,Karak Main Bazaar Branch,Karak,Jordan,31.1912,35.6985
+ATM-MAN-001,ATM,Ma'an Commercial Hub,Ma'an,Jordan,30.1922,35.7341
+ATM-MAN-002,ATM,Ma'an University Gate ATM,Ma'an,Jordan,30.1865,35.7278
+ATM-TFL-001,ATM,Tafilah City Center Branch,Tafilah,Jordan,30.8398,35.6072
+ATM-AJL-001,ATM,Ajloun Visitor Center Plaza,Ajloun,Jordan,32.3328,35.7501
+ATM-AJL-002,ATM,Ajloun Commercial Street Branch,Ajloun,Jordan,32.3291,35.7558
+ATM-JRS-001,ATM,Jerash Roman Forum - Tourist Hub,Jerash,Jordan,32.2731,35.9014
+ATM-JRS-002,ATM,Jerash Main Commercial Branch,Jerash,Jordan,32.2808,35.8941
+ATM-MAD-002,ATM,Madaba Main Street Branch,Madaba,Jordan,31.7158,35.7912
+ATM-SLT-002,ATM,Salt Government Complex Branch,Salt,Jordan,32.0341,35.7215
+ATM-DLB-001,ATM,Fuheis Village Commercial Centre,Fuheis,Jordan,31.9701,35.8192
+ATM-AQB-005,ATM,Aqaba Special Economic Zone Gate,Aqaba,Jordan,29.5215,35.0098
+ATM-ZAR-006,ATM,Zarqa Al-Jadeed Hospital Branch,Zarqa,Jordan,32.0922,36.1012
+ATM-IRB-008,ATM,Irbid Al-Husn Commercial Hub,Irbid,Jordan,32.4812,35.8832
+ATM-KRK-003,ATM,Al-Mazar Cultural Village ATM,Karak,Jordan,31.0885,35.6912
+ATM-MFQ-003,ATM,Za'atari Junction Branch,Mafraq,Jordan,32.4218,36.3192
+ATM-AMM-025,ATM,Bayader Wadi Al-Seer Branch,Amman,Jordan,31.9298,35.8325
+ATM-AMM-026,ATM,Wadi Al-Abyad Commercial St.,Amman,Jordan,31.9115,35.8942
+ATM-RUH-001,ATM,KAFD Financial Plaza Tower 2,Riyadh,Saudi Arabia,24.7648,46.6406
+ATM-RUH-002,ATM,Kingdom Centre - Olaya Atrium,Riyadh,Saudi Arabia,24.7114,46.6744
+ATM-RUH-003,ATM,Riyadh Park Mall - North Gate,Riyadh,Saudi Arabia,24.7562,46.6305
+ATM-RUH-004,ATM,King Khalid Intl Airport T5,Riyadh,Saudi Arabia,24.9576,46.6988
+ATM-RUH-005,ATM,Granada Mall - Ground Level,Riyadh,Saudi Arabia,24.7811,46.7295
+ATM-RUH-006,ATM,Diplomatic Quarter Plaza,Riyadh,Saudi Arabia,24.6776,46.6258
+ATM-RUH-007,ATM,Tahlia Street Commercial Walk,Riyadh,Saudi Arabia,24.6968,46.6852
+ATM-RUH-008,ATM,Al-Nakheel Mall - Gate 1,Riyadh,Saudi Arabia,24.7676,46.7155
+ATM-JED-001,ATM,Red Sea Mall - Main Entrance,Jeddah,Saudi Arabia,21.6274,39.1109
+ATM-JED-002,ATM,Mall of Arabia - East Wing,Jeddah,Saudi Arabia,21.6327,39.1563
+ATM-JED-003,ATM,King Abdulaziz Intl Airport T1,Jeddah,Saudi Arabia,21.6796,39.1565
+ATM-JED-004,ATM,Al-Hamra Corniche Branch,Jeddah,Saudi Arabia,21.5169,39.1601
+ATM-JED-005,ATM,Jeddah Tahlia Commercial Plaza,Jeddah,Saudi Arabia,21.5582,39.1674
+ATM-DMM-001,ATM,Al-Othaim Mall Dammam,Dammam,Saudi Arabia,26.4085,50.1112
+ATM-DMM-002,ATM,King Fahd Intl Airport Arrivals,Dammam,Saudi Arabia,26.4712,49.7979
+ATM-DMM-003,ATM,Dammam Corniche Business Hub,Dammam,Saudi Arabia,26.4578,50.1195
+ATM-KHB-001,ATM,Al-Rashid Mall Al-Khobar,Al-Khobar,Saudi Arabia,26.2886,50.1714
+ATM-KHB-002,ATM,Al-Khobar Corniche Walk,Al-Khobar,Saudi Arabia,26.2925,50.2192
+ATM-MKH-001,ATM,Makkah Mall - Central Concourse,Makkah,Saudi Arabia,21.3891,39.8732
+ATM-MED-001,ATM,Al-Noor Mall Madinah,Madinah,Saudi Arabia,24.4962,39.5956
+ATM-RAM-001,ATM,Al-Manara Square Flagship,Ramallah,Palestine (West Bank),31.9044,35.2035
+ATM-RAM-002,ATM,Al-Masyoun Financial District,Ramallah,Palestine (West Bank),31.8985,35.1972
+ATM-RAM-003,ATM,Al-Bireh Main Commercial Plaza,Ramallah,Palestine (West Bank),31.9082,35.2115
+ATM-RAM-004,ATM,Ramallah Plaza Mall,Ramallah,Palestine (West Bank),31.9012,35.2078
+ATM-RAM-005,ATM,Birzeit University Road Hub,Ramallah,Palestine (West Bank),31.9598,35.1821
+ATM-NBS-001,ATM,Nablus City Center Square,Nablus,Palestine (West Bank),32.2225,35.261
+ATM-NBS-002,ATM,Rafidia Main Street Branch,Nablus,Palestine (West Bank),32.2268,35.2365
+ATM-NBS-003,ATM,An-Najah University Gate,Nablus,Palestine (West Bank),32.2279,35.2218
+ATM-BTH-001,ATM,Manger Square Visitor Plaza,Bethlehem,Palestine (West Bank),31.7045,35.2072
+ATM-BTH-002,ATM,Al-Mahd Commercial Street,Bethlehem,Palestine (West Bank),31.7112,35.1985
+ATM-HBN-001,ATM,Ein Sara Main Street Branch,Hebron,Palestine (West Bank),31.539,35.0952
+ATM-HBN-002,ATM,Hebron University Commercial Gate,Hebron,Palestine (West Bank),31.5458,35.0865
+ATM-JRC-001,ATM,Jericho Central Plaza,Jericho,Palestine (West Bank),31.8611,35.4618
+ATM-JNN-001,ATM,Jenin Commercial Square,Jenin,Palestine (West Bank),32.4607,35.3005
+ATM-TLK-001,ATM,Tulkarm Central Branch,Tulkarm,Palestine (West Bank),32.3104,35.0286
+TCR-BR02-01,Branch TCR,Abdoun Flagship Branch,Amman,Jordan,31.9434,35.8827
+TCR-BR03-01,Branch TCR,Irbid Central Branch,Irbid,Jordan,32.5559,35.8492
+TCR-SA01-01,Branch TCR,Olaya Executive Branch,Riyadh,Saudi Arabia,24.7114,46.6744
+TCR-PS01-01,Branch TCR,Al-Manara Main Branch,Ramallah,Palestine (West Bank),31.9044,35.2035
+STR-AMM-03,Retail Store,Taj Retail Hub,Amman,Jordan,31.9415,35.8881
+STR-AMM-04,Retail Store,City Mall Hypermarket,Amman,Jordan,31.9781,35.8336
+STR-AMM-05,Retail Store,Dabouq Express Mart,Amman,Jordan,31.9939,35.8229
+STR-IRB-01,Retail Store,Arabella Retail Flagship,Irbid,Jordan,32.5485,35.8593
+STR-ZAR-01,Retail Store,New Zarqa Hypermarket,Zarqa,Jordan,32.0852,36.092
+STR-AQB-01,Retail Store,Aqaba Gateway Retail,Aqaba,Jordan,29.5326,35.0048
+STR-RUH-01,Retail Store,Riyadh Park Retail Flagship,Riyadh,Saudi Arabia,24.7562,46.6305
+STR-JED-01,Retail Store,Red Sea Retail Hypermarket,Jeddah,Saudi Arabia,21.6274,39.1109
+STR-DMM-01,Retail Store,Al-Othaim Retail Hub,Dammam,Saudi Arabia,26.4085,50.1112

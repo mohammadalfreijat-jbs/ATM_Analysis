@@ -1,0 +1,130 @@
+[
+  {
+    "Branch_ID": "BR-AMM-NORTH",
+    "Branch_Name": "Amman North Zone",
+    "Manager": "Rania Al-Hassan",
+    "City": "Amman",
+    "Country": "Jordan",
+    "Terminal_IDs": ["ATM-AMM-001", "ATM-AMM-002", "ATM-AMM-005", "ATM-AMM-013", "ATM-AMM-020", "ATM-AMM-022", "TCR-BR01-02"]
+  },
+  {
+    "Branch_ID": "BR-AMM-SOUTH",
+    "Branch_Name": "Amman South Zone",
+    "Manager": "Khalid Mansour",
+    "City": "Amman",
+    "Country": "Jordan",
+    "Terminal_IDs": ["ATM-AMM-003", "ATM-AMM-004", "ATM-AMM-006", "ATM-AMM-021", "ATM-AMM-023", "ATM-AMM-024", "TCR-BR02-01"]
+  },
+  {
+    "Branch_ID": "BR-AMM-WEST",
+    "Branch_Name": "Amman West Zone",
+    "Manager": "Lina Barakat",
+    "City": "Amman",
+    "Country": "Jordan",
+    "Terminal_IDs": ["ATM-AMM-007", "ATM-AMM-008", "ATM-AMM-009", "ATM-AMM-010", "ATM-AMM-011", "ATM-AMM-012"]
+  },
+  {
+    "Branch_ID": "BR-AMM-CENTRAL",
+    "Branch_Name": "Amman Central Zone",
+    "Manager": "Tariq Nabulsi",
+    "City": "Amman",
+    "Country": "Jordan",
+    "Terminal_IDs": ["ATM-AMM-014", "ATM-AMM-015", "ATM-AMM-016", "ATM-AMM-017", "ATM-AMM-018", "ATM-AMM-019"]
+  },
+  {
+    "Branch_ID": "BR-IRB",
+    "Branch_Name": "Irbid Branch",
+    "Manager": "Nour Al-Aqrabawi",
+    "City": "Irbid",
+    "Country": "Jordan",
+    "Terminal_IDs": ["ATM-IRB-001", "ATM-IRB-002", "ATM-IRB-003", "ATM-IRB-004", "ATM-IRB-005", "ATM-IRB-006", "ATM-IRB-007", "TCR-BR03-01"]
+  },
+  {
+    "Branch_ID": "BR-ZAR",
+    "Branch_Name": "Zarqa Branch",
+    "Manager": "Sameh Khalil",
+    "City": "Zarqa",
+    "Country": "Jordan",
+    "Terminal_IDs": ["ATM-ZAR-001", "ATM-ZAR-002", "ATM-ZAR-003", "ATM-ZAR-004", "ATM-ZAR-005"]
+  },
+  {
+    "Branch_ID": "BR-AQB",
+    "Branch_Name": "Aqaba Branch",
+    "Manager": "Hana Al-Rashid",
+    "City": "Aqaba",
+    "Country": "Jordan",
+    "Terminal_IDs": ["ATM-AQB-001", "ATM-AQB-002", "ATM-AQB-003", "ATM-AQB-004"]
+  },
+  {
+    "Branch_ID": "BR-JOR-SOUTH",
+    "Branch_Name": "South Jordan (Madaba / Salt)",
+    "Manager": "Walid Azzam",
+    "City": "Madaba",
+    "Country": "Jordan",
+    "Terminal_IDs": ["ATM-MAD-001", "ATM-SLT-001"]
+  },
+  {
+    "Branch_ID": "BR-BGW",
+    "Branch_Name": "Baghdad Branch",
+    "Manager": "Ahmed Al-Tikriti",
+    "City": "Baghdad",
+    "Country": "Iraq",
+    "Terminal_IDs": ["ATM-BGW-001", "ATM-BGW-002", "ATM-BGW-003", "ATM-BGW-004", "ATM-BGW-005", "ATM-BGW-006", "ATM-BGW-007", "ATM-BGW-008", "TCR-IQ01-01"]
+  },
+  {
+    "Branch_ID": "BR-EBL",
+    "Branch_Name": "Erbil Branch",
+    "Manager": "Shirin Karimi",
+    "City": "Erbil",
+    "Country": "Iraq",
+    "Terminal_IDs": ["ATM-EBL-001", "ATM-EBL-002", "ATM-EBL-003", "ATM-EBL-004"]
+  },
+  {
+    "Branch_ID": "BR-BSR",
+    "Branch_Name": "Basra / Najaf / Sulaymaniyah / Mosul",
+    "Manager": "Omar Fadhil",
+    "City": "Basra",
+    "Country": "Iraq",
+    "Terminal_IDs": ["ATM-BSR-001", "ATM-BSR-002", "ATM-BSR-003", "ATM-NJF-001", "ATM-ISU-001", "ATM-OSM-001"]
+  },
+  {
+    "Branch_ID": "BR-RUH",
+    "Branch_Name": "Riyadh Branch",
+    "Manager": "Faisal Al-Dossari",
+    "City": "Riyadh",
+    "Country": "Saudi Arabia",
+    "Terminal_IDs": ["ATM-RUH-001", "ATM-RUH-002", "ATM-RUH-003", "ATM-RUH-004", "ATM-RUH-005", "ATM-RUH-006", "ATM-RUH-007", "ATM-RUH-008", "TCR-SA01-01"]
+  },
+  {
+    "Branch_ID": "BR-JED",
+    "Branch_Name": "Jeddah Branch",
+    "Manager": "Noura Al-Ghamdi",
+    "City": "Jeddah",
+    "Country": "Saudi Arabia",
+    "Terminal_IDs": ["ATM-JED-001", "ATM-JED-002", "ATM-JED-003", "ATM-JED-004", "ATM-JED-005"]
+  },
+  {
+    "Branch_ID": "BR-DMM",
+    "Branch_Name": "Dammam / Al-Khobar / Makkah / Madinah",
+    "Manager": "Abdulrahman Al-Zahrani",
+    "City": "Dammam",
+    "Country": "Saudi Arabia",
+    "Terminal_IDs": ["ATM-DMM-001", "ATM-DMM-002", "ATM-DMM-003", "ATM-KHB-001", "ATM-KHB-002", "ATM-MKH-001", "ATM-MED-001"]
+  },
+  {
+    "Branch_ID": "BR-RAM",
+    "Branch_Name": "Ramallah / West Bank North",
+    "Manager": "Dina Sabbagh",
+    "City": "Ramallah",
+    "Country": "Palestine (West Bank)",
+    "Terminal_IDs": ["ATM-RAM-001", "ATM-RAM-002", "ATM-RAM-003", "ATM-RAM-004", "ATM-RAM-005", "ATM-NBS-001", "ATM-NBS-002", "ATM-NBS-003", "ATM-JNN-001", "ATM-TLK-001", "TCR-PS01-01"]
+  },
+  {
+    "Branch_ID": "BR-BTH",
+    "Branch_Name": "Bethlehem / Hebron / Jericho",
+    "Manager": "Majed Qasim",
+    "City": "Bethlehem",
+    "Country": "Palestine (West Bank)",
+    "Terminal_IDs": ["ATM-BTH-001", "ATM-BTH-002", "ATM-HBN-001", "ATM-HBN-002", "ATM-JRC-001"]
+  }
+]

@@ -1,0 +1,327 @@
+Basket_ID,Timestamp_UTC,Store_ID,Site_Location,City,Latitude,Longitude,Touchpoint_ID,Touchpoint_Type,Vynamic_Module,Item_Count,Gross_Amount,Discount_Amount,Net_Amount,Payment_Method,Digital_Receipt_Issued,Smart_Vision_Event,Cash_Recycler_Status
+BSK-6001,2026-11-23 09:05:11,STR-AMM-01,Abdali Retail Flagship,Amman,31.96368,35.90859,SCO-01,Self-Checkout,Vynamic Self-Service / GRx,7,34.5,2.5,32.0,Contactless Card,Yes,Produce_Recognized (Bananas),Normal
+BSK-6002,2026-11-23 09:08:40,STR-AMM-01,Abdali Retail Flagship,Amman,31.96368,35.90859,SCO-02,Self-Checkout,Vynamic Self-Service / Smart Vision,4,18.2,0.0,18.2,Cash (Vynamic Cash),No,Potential_Shrink_Alert (Unscanned Item),Normal
+BSK-6003,2026-11-23 09:14:22,STR-AMM-01,Abdali Retail Flagship,Amman,31.96368,35.90859,POS-04,Assisted POS,Vynamic Retail Platform / Engage,12,82.0,8.2,73.8,Loyalty + Card,Yes,,Normal
+BSK-6004,2026-11-23 09:21:05,STR-AMM-02,Sweifieh Retail Store,Amman,31.95615,35.86719,SCO-03,Self-Checkout,Vynamic Self-Service / Smart Vision,2,14.0,0.0,14.0,Mobile Wallet,Yes,Age_Verified (Automated),Normal
+BSK-6005,2026-11-23 09:29:50,STR-AMM-02,Sweifieh Retail Store,Amman,31.95615,35.86719,MOB-11,Mobile Self-Scan,Vynamic Connection Points Retail,5,27.75,1.75,26.0,In-App Payment,Yes,,
+BSK-6006,2026-11-23 09:36:18,STR-AMM-01,Abdali Retail Flagship,Amman,31.96368,35.90859,SCO-01,Self-Checkout,Vynamic Self-Service / Cash,3,11.4,0.0,11.4,Cash (Vynamic Cash),No,,Coin Hopper Low
+BSK-6007,2026-11-23 11:27:19,STR-JED-01,Red Sea Retail Hypermarket,Jeddah,21.6274,39.1109,POS-07,Assisted POS,Vynamic Retail Platform / Engage,5,39.57,0.0,39.57,Loyalty + Card,Yes,,Normal
+BSK-6008,2026-11-23 13:54:30,STR-AQB-01,Aqaba Gateway Retail,Aqaba,29.5326,35.0048,POS-06,Assisted POS,Vynamic Retail Platform / Engage,16,55.47,0.0,55.47,Cash (Vynamic Cash),No,,Normal
+BSK-6009,2026-11-23 14:35:50,STR-AMM-04,City Mall Hypermarket,Amman,31.9781,35.8336,SCO-06,Self-Checkout,Vynamic Self-Service / Smart Vision,13,112.15,0.0,112.15,Cash (Vynamic Cash),No,,Normal
+BSK-6010,2026-11-23 15:33:18,STR-AQB-01,Aqaba Gateway Retail,Aqaba,29.5326,35.0048,SCO-06,Self-Checkout,Vynamic Self-Service / Cash,13,71.82,0.0,71.82,Cash (Vynamic Cash),No,Produce_Recognized (Tomatoes),Normal
+BSK-6011,2026-11-23 16:37:33,STR-AMM-02,Sweifieh Retail Store,Amman,31.95615,35.86719,SCO-02,Self-Checkout,Vynamic Self-Service / GRx,7,21.75,0.0,21.75,Contactless Card,Yes,,Coin Hopper Low
+BSK-6012,2026-11-23 16:53:42,STR-RUH-01,Riyadh Park Retail Flagship,Riyadh,24.7562,46.6305,SCO-04,Self-Checkout,Vynamic Self-Service / Smart Vision,4,33.24,0.0,33.24,Contactless Card,Yes,,Normal
+BSK-6013,2026-11-23 18:29:06,STR-AQB-01,Aqaba Gateway Retail,Aqaba,29.5326,35.0048,SCO-03,Self-Checkout,Vynamic Self-Service / Cash,4,26.44,0.0,26.44,Mobile Wallet,Yes,,Coin Hopper Low
+BSK-6014,2026-11-23 20:55:29,STR-DMM-01,Al-Othaim Retail Hub,Dammam,26.4085,50.1112,SCO-02,Self-Checkout,Vynamic Self-Service / GRx,4,33.13,4.97,28.16,Contactless Card,Yes,,Coin Hopper Low
+BSK-6015,2026-11-23 21:49:56,STR-AMM-04,City Mall Hypermarket,Amman,31.9781,35.8336,SCO-02,Self-Checkout,Vynamic Self-Service / Smart Vision,17,152.72,0.0,152.72,Cash (Vynamic Cash),No,,Normal
+BSK-6016,2026-11-23 21:50:27,STR-AMM-01,Abdali Retail Flagship,Amman,31.96368,35.90859,SCO-05,Self-Checkout,Vynamic Self-Service / GRx,10,34.3,3.43,30.87,Contactless Card,Yes,Age_Verified (Automated),Normal
+BSK-6017,2026-11-23 22:15:14,STR-DMM-01,Al-Othaim Retail Hub,Dammam,26.4085,50.1112,MOB-10,Mobile Self-Scan,Vynamic Connection Points Retail,3,12.25,0.61,11.64,In-App Payment,Yes,,
+BSK-6018,2026-11-23 22:39:08,STR-DMM-01,Al-Othaim Retail Hub,Dammam,26.4085,50.1112,POS-08,Assisted POS,Vynamic Retail Platform / Engage,2,6.79,1.02,5.77,Loyalty + Card,Yes,,Normal
+BSK-6019,2026-11-23 23:22:15,STR-BGW-01,Baghdad Mall Retail Flagship,Baghdad,33.3088,44.3568,SCO-03,Self-Checkout,Vynamic Self-Service / Smart Vision,12,99.48,4.97,94.51,Cash (Vynamic Cash),No,,Normal
+BSK-6020,2026-11-23 23:28:24,STR-IRB-01,Arabella Retail Flagship,Irbid,32.5485,35.8593,MOB-11,Mobile Self-Scan,Vynamic Connection Points Retail,1,7.27,0.0,7.27,In-App Payment,Yes,,
+BSK-6021,2026-11-24 00:30:38,STR-AMM-04,City Mall Hypermarket,Amman,31.9781,35.8336,SCO-01,Self-Checkout,Vynamic Self-Service / GRx,3,10.2,0.51,9.69,Contactless Card,Yes,Produce_Recognized (Bananas),Normal
+BSK-6022,2026-11-24 03:04:48,STR-AQB-01,Aqaba Gateway Retail,Aqaba,29.5326,35.0048,SCO-02,Self-Checkout,Vynamic Self-Service / GRx,4,36.11,5.42,30.69,Contactless Card,Yes,,Normal
+BSK-6023,2026-11-24 03:06:36,STR-RUH-01,Riyadh Park Retail Flagship,Riyadh,24.7562,46.6305,SCO-06,Self-Checkout,Vynamic Self-Service / Smart Vision,14,132.49,13.25,119.24,Cash (Vynamic Cash),Yes,Produce_Recognized (Bananas),Normal
+BSK-6024,2026-11-24 04:22:41,STR-AMM-05,Dabouq Express Mart,Amman,31.9939,35.8229,SCO-06,Self-Checkout,Vynamic Self-Service / Cash,7,19.18,0.0,19.18,Mobile Wallet,Yes,,Normal
+BSK-6025,2026-11-24 06:19:17,STR-AMM-05,Dabouq Express Mart,Amman,31.9939,35.8229,SCO-01,Self-Checkout,Vynamic Self-Service / GRx,15,84.63,4.23,80.4,Cash (Vynamic Cash),Yes,Scale_Weight_Mismatch,Normal
+BSK-6026,2026-11-24 08:48:06,STR-DMM-01,Al-Othaim Retail Hub,Dammam,26.4085,50.1112,SCO-01,Self-Checkout,Vynamic Self-Service / Smart Vision,6,50.91,0.0,50.91,Cash (Vynamic Cash),No,Potential_Shrink_Alert (Unscanned Item),Note Recycler Near Full
+BSK-6027,2026-11-24 09:00:13,STR-JED-01,Red Sea Retail Hypermarket,Jeddah,21.6274,39.1109,SCO-03,Self-Checkout,Vynamic Self-Service / Smart Vision,15,59.15,8.87,50.28,Cash (Vynamic Cash),No,,Normal
+BSK-6028,2026-11-24 10:40:07,STR-AMM-02,Sweifieh Retail Store,Amman,31.95615,35.86719,SCO-04,Self-Checkout,Vynamic Self-Service / Cash,14,86.8,4.34,82.46,Mobile Wallet,Yes,Age_Verified (Automated),Normal
+BSK-6029,2026-11-24 10:52:30,STR-AMM-01,Abdali Retail Flagship,Amman,31.96368,35.90859,SCO-05,Self-Checkout,Vynamic Self-Service / GRx,2,6.38,0.96,5.42,Cash (Vynamic Cash),No,Potential_Shrink_Alert (Unscanned Item),Coin Hopper Low
+BSK-6030,2026-11-24 11:58:05,STR-AMM-03,Taj Retail Hub,Amman,31.9415,35.8881,SCO-02,Self-Checkout,Vynamic Self-Service / Smart Vision,18,73.15,0.0,73.15,Cash (Vynamic Cash),Yes,,Note Recycler Near Full
+BSK-6031,2026-11-24 13:27:05,STR-AMM-05,Dabouq Express Mart,Amman,31.9939,35.8229,SCO-04,Self-Checkout,Vynamic Self-Service / Smart Vision,17,147.09,0.0,147.09,Loyalty + Card,Yes,Scale_Weight_Mismatch,Normal
+BSK-6032,2026-11-24 13:30:09,STR-DMM-01,Al-Othaim Retail Hub,Dammam,26.4085,50.1112,SCO-04,Self-Checkout,Vynamic Self-Service / GRx,4,22.72,1.14,21.58,Cash (Vynamic Cash),Yes,Scale_Weight_Mismatch,Normal
+BSK-6033,2026-11-24 14:07:47,STR-AMM-04,City Mall Hypermarket,Amman,31.9781,35.8336,SCO-06,Self-Checkout,Vynamic Self-Service / Cash,11,52.59,5.26,47.33,Cash (Vynamic Cash),No,,Normal
+BSK-6034,2026-11-24 14:08:32,STR-AMM-03,Taj Retail Hub,Amman,31.9415,35.8881,SCO-01,Self-Checkout,Vynamic Self-Service / GRx,3,14.69,0.0,14.69,Cash (Vynamic Cash),No,Age_Verified (Automated),Note Recycler Near Full
+BSK-6035,2026-11-24 14:39:13,STR-DMM-01,Al-Othaim Retail Hub,Dammam,26.4085,50.1112,SCO-02,Self-Checkout,Vynamic Self-Service / GRx,11,35.26,3.53,31.73,Cash (Vynamic Cash),No,,Normal
+BSK-6036,2026-11-24 15:59:58,STR-DMM-01,Al-Othaim Retail Hub,Dammam,26.4085,50.1112,SCO-03,Self-Checkout,Vynamic Self-Service / GRx,12,71.73,7.17,64.56,Cash (Vynamic Cash),No,Produce_Recognized (Tomatoes),Normal
+BSK-6037,2026-11-24 16:53:48,STR-DMM-01,Al-Othaim Retail Hub,Dammam,26.4085,50.1112,POS-08,Assisted POS,Vynamic Retail Platform / Engage,14,55.23,0.0,55.23,Loyalty + Card,Yes,,Normal
+BSK-6038,2026-11-24 17:05:18,STR-RUH-01,Riyadh Park Retail Flagship,Riyadh,24.7562,46.6305,MOB-15,Mobile Self-Scan,Vynamic Connection Points Retail,8,62.87,3.14,59.73,In-App Payment,Yes,,
+BSK-6039,2026-11-24 18:57:17,STR-AMM-05,Dabouq Express Mart,Amman,31.9939,35.8229,POS-07,Assisted POS,Vynamic Retail Platform / Engage,10,56.12,0.0,56.12,Loyalty + Card,Yes,,Receipt Printer Paper Low
+BSK-6040,2026-11-24 19:00:31,STR-DMM-01,Al-Othaim Retail Hub,Dammam,26.4085,50.1112,MOB-18,Mobile Self-Scan,Vynamic Connection Points Retail,5,38.45,3.85,34.6,In-App Payment,Yes,,
+BSK-6041,2026-11-24 20:09:17,STR-AMM-01,Abdali Retail Flagship,Amman,31.96368,35.90859,POS-03,Assisted POS,Vynamic Retail Platform / Engage,8,49.96,0.0,49.96,Contactless Card,Yes,,Normal
+BSK-6042,2026-11-24 20:48:19,STR-DMM-01,Al-Othaim Retail Hub,Dammam,26.4085,50.1112,POS-07,Assisted POS,Vynamic Retail Platform / Engage,17,81.25,0.0,81.25,Loyalty + Card,Yes,,Normal
+BSK-6043,2026-11-24 22:30:31,STR-RUH-01,Riyadh Park Retail Flagship,Riyadh,24.7562,46.6305,SCO-03,Self-Checkout,Vynamic Self-Service / Smart Vision,16,66.59,0.0,66.59,Cash (Vynamic Cash),No,,Normal
+BSK-6044,2026-11-24 23:33:30,STR-IRB-01,Arabella Retail Flagship,Irbid,32.5485,35.8593,MOB-18,Mobile Self-Scan,Vynamic Connection Points Retail,14,87.74,4.39,83.35,In-App Payment,Yes,,
+BSK-6045,2026-11-24 23:41:08,STR-AMM-02,Sweifieh Retail Store,Amman,31.95615,35.86719,SCO-01,Self-Checkout,Vynamic Self-Service / GRx,1,6.63,0.33,6.3,Cash (Vynamic Cash),No,Produce_Recognized (Bananas),Coin Hopper Low
+BSK-6046,2026-11-25 07:05:10,STR-BGW-01,Baghdad Mall Retail Flagship,Baghdad,33.3088,44.3568,SCO-02,Self-Checkout,Vynamic Self-Service / Smart Vision,1,2.57,0.13,2.44,Contactless Card,Yes,Produce_Recognized (Bananas),Normal
+BSK-6047,2026-11-25 07:56:38,STR-AMM-02,Sweifieh Retail Store,Amman,31.95615,35.86719,SCO-03,Self-Checkout,Vynamic Self-Service / GRx,16,138.67,6.93,131.74,Contactless Card,Yes,,Coin Hopper Low
+BSK-6048,2026-11-25 08:19:35,STR-IRB-01,Arabella Retail Flagship,Irbid,32.5485,35.8593,POS-01,Assisted POS,Vynamic Retail Platform / Engage,1,3.54,0.35,3.19,Loyalty + Card,Yes,,Normal
+BSK-6049,2026-11-25 08:51:48,STR-DMM-01,Al-Othaim Retail Hub,Dammam,26.4085,50.1112,SCO-01,Self-Checkout,Vynamic Self-Service / GRx,2,13.16,0.0,13.16,Mobile Wallet,Yes,Potential_Shrink_Alert (Unscanned Item),Normal
+BSK-6050,2026-11-25 09:26:02,STR-IRB-01,Arabella Retail Flagship,Irbid,32.5485,35.8593,SCO-03,Self-Checkout,Vynamic Self-Service / Cash,2,13.69,2.05,11.64,Contactless Card,Yes,Age_Verified (Automated),Normal
+BSK-6051,2026-11-25 09:40:29,STR-IRB-01,Arabella Retail Flagship,Irbid,32.5485,35.8593,POS-06,Assisted POS,Vynamic Retail Platform / Engage,14,129.27,0.0,129.27,Cash (Vynamic Cash),No,,Normal
+BSK-6052,2026-11-25 11:45:00,STR-AMM-05,Dabouq Express Mart,Amman,31.9939,35.8229,SCO-03,Self-Checkout,Vynamic Self-Service / GRx,4,23.98,1.2,22.78,Contactless Card,Yes,,Normal
+BSK-6053,2026-11-25 15:31:49,STR-AQB-01,Aqaba Gateway Retail,Aqaba,29.5326,35.0048,SCO-03,Self-Checkout,Vynamic Self-Service / GRx,15,61.08,9.16,51.92,Cash (Vynamic Cash),Yes,Produce_Recognized (Bananas),Normal
+BSK-6054,2026-11-25 16:10:24,STR-AQB-01,Aqaba Gateway Retail,Aqaba,29.5326,35.0048,MOB-26,Mobile Self-Scan,Vynamic Connection Points Retail,11,83.82,8.38,75.44,In-App Payment,Yes,,
+BSK-6055,2026-11-25 17:00:46,STR-BGW-01,Baghdad Mall Retail Flagship,Baghdad,33.3088,44.3568,SCO-06,Self-Checkout,Vynamic Self-Service / Smart Vision,15,137.99,0.0,137.99,Contactless Card,Yes,Produce_Recognized (Tomatoes),Normal
+BSK-6056,2026-11-25 17:12:24,STR-AMM-02,Sweifieh Retail Store,Amman,31.95615,35.86719,MOB-26,Mobile Self-Scan,Vynamic Connection Points Retail,8,55.05,5.5,49.55,In-App Payment,Yes,,
+BSK-6057,2026-11-25 17:27:36,STR-AMM-05,Dabouq Express Mart,Amman,31.9939,35.8229,POS-02,Assisted POS,Vynamic Retail Platform / Engage,6,35.06,0.0,35.06,Contactless Card,Yes,,Normal
+BSK-6058,2026-11-25 17:38:05,STR-ZAR-01,New Zarqa Hypermarket,Zarqa,32.0852,36.092,SCO-05,Self-Checkout,Vynamic Self-Service / Smart Vision,12,75.86,0.0,75.86,Contactless Card,Yes,,Normal
+BSK-6059,2026-11-25 18:35:26,STR-AMM-04,City Mall Hypermarket,Amman,31.9781,35.8336,MOB-12,Mobile Self-Scan,Vynamic Connection Points Retail,3,12.22,1.83,10.39,In-App Payment,Yes,,
+BSK-6060,2026-11-25 19:04:42,STR-BGW-01,Baghdad Mall Retail Flagship,Baghdad,33.3088,44.3568,MOB-20,Mobile Self-Scan,Vynamic Connection Points Retail,13,109.47,0.0,109.47,In-App Payment,Yes,,
+BSK-6061,2026-11-25 20:45:14,STR-IRB-01,Arabella Retail Flagship,Irbid,32.5485,35.8593,SCO-01,Self-Checkout,Vynamic Self-Service / GRx,12,57.9,0.0,57.9,Cash (Vynamic Cash),Yes,,Note Recycler Near Full
+BSK-6062,2026-11-25 21:46:48,STR-ZAR-01,New Zarqa Hypermarket,Zarqa,32.0852,36.092,MOB-25,Mobile Self-Scan,Vynamic Connection Points Retail,12,103.49,10.35,93.14,In-App Payment,Yes,,
+BSK-6063,2026-11-25 22:37:26,STR-RUH-01,Riyadh Park Retail Flagship,Riyadh,24.7562,46.6305,POS-03,Assisted POS,Vynamic Retail Platform / Engage,2,14.15,0.0,14.15,Cash (Vynamic Cash),No,,Normal
+BSK-6064,2026-11-25 23:27:21,STR-ZAR-01,New Zarqa Hypermarket,Zarqa,32.0852,36.092,SCO-01,Self-Checkout,Vynamic Self-Service / GRx,2,5.38,0.81,4.57,Contactless Card,Yes,Potential_Shrink_Alert (Unscanned Item),Normal
+BSK-6065,2026-11-25 23:57:11,STR-RUH-01,Riyadh Park Retail Flagship,Riyadh,24.7562,46.6305,MOB-14,Mobile Self-Scan,Vynamic Connection Points Retail,11,50.5,0.0,50.5,In-App Payment,Yes,,
+BSK-6066,2026-11-26 01:52:28,STR-AMM-01,Abdali Retail Flagship,Amman,31.96368,35.90859,SCO-02,Self-Checkout,Vynamic Self-Service / Cash,18,73.74,3.69,70.05,Mobile Wallet,Yes,,Normal
+BSK-6067,2026-11-26 02:41:10,STR-AMM-05,Dabouq Express Mart,Amman,31.9939,35.8229,MOB-14,Mobile Self-Scan,Vynamic Connection Points Retail,1,6.46,0.65,5.81,In-App Payment,Yes,,
+BSK-6068,2026-11-26 03:14:12,STR-AMM-03,Taj Retail Hub,Amman,31.9415,35.8881,SCO-05,Self-Checkout,Vynamic Self-Service / Smart Vision,1,4.28,0.0,4.28,Cash (Vynamic Cash),No,,Normal
+BSK-6069,2026-11-26 07:15:53,STR-DMM-01,Al-Othaim Retail Hub,Dammam,26.4085,50.1112,SCO-03,Self-Checkout,Vynamic Self-Service / GRx,6,34.32,0.0,34.32,Cash (Vynamic Cash),Yes,Produce_Recognized (Tomatoes),Normal
+BSK-6070,2026-11-26 08:06:52,STR-ZAR-01,New Zarqa Hypermarket,Zarqa,32.0852,36.092,POS-08,Assisted POS,Vynamic Retail Platform / Engage,12,92.53,9.25,83.28,Contactless Card,Yes,,Coin Hopper Low
+BSK-6071,2026-11-26 08:07:52,STR-JED-01,Red Sea Retail Hypermarket,Jeddah,21.6274,39.1109,SCO-06,Self-Checkout,Vynamic Self-Service / GRx,15,78.29,11.74,66.55,Cash (Vynamic Cash),Yes,,Cash Dispenser Fault
+BSK-6072,2026-11-26 08:12:36,STR-AQB-01,Aqaba Gateway Retail,Aqaba,29.5326,35.0048,SCO-04,Self-Checkout,Vynamic Self-Service / Cash,9,40.2,0.0,40.2,Contactless Card,Yes,Produce_Recognized (Tomatoes),Normal
+BSK-6073,2026-11-26 09:14:44,STR-AMM-05,Dabouq Express Mart,Amman,31.9939,35.8229,MOB-16,Mobile Self-Scan,Vynamic Connection Points Retail,5,34.76,1.74,33.02,In-App Payment,Yes,,
+BSK-6074,2026-11-26 09:27:03,STR-JED-01,Red Sea Retail Hypermarket,Jeddah,21.6274,39.1109,SCO-02,Self-Checkout,Vynamic Self-Service / Cash,1,4.44,0.44,4.0,Loyalty + Card,Yes,Produce_Recognized (Bananas),Normal
+BSK-6075,2026-11-26 10:26:30,STR-JED-01,Red Sea Retail Hypermarket,Jeddah,21.6274,39.1109,SCO-05,Self-Checkout,Vynamic Self-Service / Cash,2,6.86,0.69,6.17,Cash (Vynamic Cash),No,,Normal
+BSK-6076,2026-11-26 10:41:38,STR-BGW-01,Baghdad Mall Retail Flagship,Baghdad,33.3088,44.3568,POS-02,Assisted POS,Vynamic Retail Platform / Engage,17,120.04,18.01,102.03,Loyalty + Card,Yes,,Normal
+BSK-6077,2026-11-26 10:53:07,STR-ZAR-01,New Zarqa Hypermarket,Zarqa,32.0852,36.092,SCO-02,Self-Checkout,Vynamic Self-Service / Cash,1,8.22,0.0,8.22,Contactless Card,Yes,,Normal
+BSK-6078,2026-11-26 11:15:21,STR-IRB-01,Arabella Retail Flagship,Irbid,32.5485,35.8593,SCO-05,Self-Checkout,Vynamic Self-Service / Cash,3,27.24,1.36,25.88,Mobile Wallet,Yes,,Normal
+BSK-6079,2026-11-26 11:32:27,STR-DMM-01,Al-Othaim Retail Hub,Dammam,26.4085,50.1112,SCO-03,Self-Checkout,Vynamic Self-Service / Smart Vision,18,68.22,10.23,57.99,Contactless Card,Yes,,Normal
+BSK-6080,2026-11-26 11:44:32,STR-AMM-01,Abdali Retail Flagship,Amman,31.96368,35.90859,SCO-03,Self-Checkout,Vynamic Self-Service / GRx,1,2.73,0.27,2.46,Contactless Card,Yes,,Normal
+BSK-6081,2026-11-26 11:47:13,STR-RUH-01,Riyadh Park Retail Flagship,Riyadh,24.7562,46.6305,SCO-06,Self-Checkout,Vynamic Self-Service / GRx,13,53.82,8.07,45.75,Contactless Card,Yes,,Normal
+BSK-6082,2026-11-26 12:23:11,STR-RUH-01,Riyadh Park Retail Flagship,Riyadh,24.7562,46.6305,SCO-02,Self-Checkout,Vynamic Self-Service / GRx,17,110.26,0.0,110.26,Mobile Wallet,Yes,Produce_Recognized (Tomatoes),Normal
+BSK-6083,2026-11-26 12:27:02,STR-RUH-01,Riyadh Park Retail Flagship,Riyadh,24.7562,46.6305,MOB-17,Mobile Self-Scan,Vynamic Connection Points Retail,6,32.31,0.0,32.31,In-App Payment,Yes,,
+BSK-6084,2026-11-26 12:44:44,STR-AMM-02,Sweifieh Retail Store,Amman,31.95615,35.86719,POS-05,Assisted POS,Vynamic Retail Platform / Engage,11,28.87,4.33,24.54,Contactless Card,Yes,,Coin Hopper Low
+BSK-6085,2026-11-26 13:00:22,STR-IRB-01,Arabella Retail Flagship,Irbid,32.5485,35.8593,SCO-05,Self-Checkout,Vynamic Self-Service / Cash,13,67.9,0.0,67.9,Cash (Vynamic Cash),No,,Normal
+BSK-6086,2026-11-26 13:22:46,STR-DMM-01,Al-Othaim Retail Hub,Dammam,26.4085,50.1112,SCO-04,Self-Checkout,Vynamic Self-Service / GRx,13,78.21,3.91,74.3,Mobile Wallet,Yes,Produce_Recognized (Bananas),Normal
+BSK-6087,2026-11-26 13:25:53,STR-AMM-05,Dabouq Express Mart,Amman,31.9939,35.8229,SCO-03,Self-Checkout,Vynamic Self-Service / GRx,8,30.45,0.0,30.45,Loyalty + Card,Yes,,Normal
+BSK-6088,2026-11-26 13:27:10,STR-JED-01,Red Sea Retail Hypermarket,Jeddah,21.6274,39.1109,POS-07,Assisted POS,Vynamic Retail Platform / Engage,8,62.83,6.28,56.55,Loyalty + Card,Yes,,Normal
+BSK-6089,2026-11-26 13:27:28,STR-RUH-01,Riyadh Park Retail Flagship,Riyadh,24.7562,46.6305,SCO-03,Self-Checkout,Vynamic Self-Service / Smart Vision,11,47.85,0.0,47.85,Contactless Card,Yes,Age_Verified (Automated),Normal
+BSK-6090,2026-11-26 13:33:42,STR-AMM-02,Sweifieh Retail Store,Amman,31.95615,35.86719,SCO-03,Self-Checkout,Vynamic Self-Service / Cash,17,87.76,4.39,83.37,Contactless Card,Yes,Potential_Shrink_Alert (Unscanned Item),Normal
+BSK-6091,2026-11-26 13:59:40,STR-DMM-01,Al-Othaim Retail Hub,Dammam,26.4085,50.1112,POS-05,Assisted POS,Vynamic Retail Platform / Engage,15,47.6,7.14,40.46,Loyalty + Card,Yes,,Normal
+BSK-6092,2026-11-26 14:02:16,STR-AMM-05,Dabouq Express Mart,Amman,31.9939,35.8229,SCO-06,Self-Checkout,Vynamic Self-Service / GRx,8,37.28,1.86,35.42,Loyalty + Card,Yes,,Normal
+BSK-6093,2026-11-26 14:11:27,STR-JED-01,Red Sea Retail Hypermarket,Jeddah,21.6274,39.1109,SCO-02,Self-Checkout,Vynamic Self-Service / GRx,13,94.3,0.0,94.3,Cash (Vynamic Cash),Yes,Produce_Recognized (Tomatoes),Coin Hopper Low
+BSK-6094,2026-11-26 14:31:52,STR-BGW-01,Baghdad Mall Retail Flagship,Baghdad,33.3088,44.3568,SCO-05,Self-Checkout,Vynamic Self-Service / Cash,16,54.98,5.5,49.48,Loyalty + Card,Yes,Scale_Weight_Mismatch,Normal
+BSK-6095,2026-11-26 15:13:29,STR-ZAR-01,New Zarqa Hypermarket,Zarqa,32.0852,36.092,MOB-11,Mobile Self-Scan,Vynamic Connection Points Retail,9,46.23,4.62,41.61,In-App Payment,Yes,,
+BSK-6096,2026-11-26 15:23:11,STR-RUH-01,Riyadh Park Retail Flagship,Riyadh,24.7562,46.6305,SCO-02,Self-Checkout,Vynamic Self-Service / GRx,11,74.4,0.0,74.4,Contactless Card,Yes,Scale_Weight_Mismatch,Normal
+BSK-6097,2026-11-26 15:28:07,STR-ZAR-01,New Zarqa Hypermarket,Zarqa,32.0852,36.092,POS-06,Assisted POS,Vynamic Retail Platform / Engage,10,77.58,7.76,69.82,Loyalty + Card,Yes,,Normal
+BSK-6098,2026-11-26 15:29:35,STR-DMM-01,Al-Othaim Retail Hub,Dammam,26.4085,50.1112,POS-07,Assisted POS,Vynamic Retail Platform / Engage,16,76.15,0.0,76.15,Contactless Card,Yes,,Coin Hopper Low
+BSK-6099,2026-11-26 15:34:36,STR-JED-01,Red Sea Retail Hypermarket,Jeddah,21.6274,39.1109,SCO-03,Self-Checkout,Vynamic Self-Service / Cash,14,38.95,0.0,38.95,Contactless Card,Yes,,Normal
+BSK-6100,2026-11-26 16:13:54,STR-AMM-02,Sweifieh Retail Store,Amman,31.95615,35.86719,SCO-02,Self-Checkout,Vynamic Self-Service / Cash,7,35.08,0.0,35.08,Mobile Wallet,Yes,Scale_Weight_Mismatch,Normal
+BSK-6101,2026-11-26 16:44:00,STR-RUH-01,Riyadh Park Retail Flagship,Riyadh,24.7562,46.6305,POS-05,Assisted POS,Vynamic Retail Platform / Engage,16,134.42,6.72,127.7,Loyalty + Card,Yes,,Normal
+BSK-6102,2026-11-26 16:52:56,STR-IRB-01,Arabella Retail Flagship,Irbid,32.5485,35.8593,MOB-20,Mobile Self-Scan,Vynamic Connection Points Retail,18,170.0,0.0,170.0,In-App Payment,Yes,,
+BSK-6103,2026-11-26 17:09:34,STR-AMM-04,City Mall Hypermarket,Amman,31.9781,35.8336,SCO-05,Self-Checkout,Vynamic Self-Service / GRx,8,51.37,0.0,51.37,Contactless Card,Yes,,Normal
+BSK-6104,2026-11-26 17:38:06,STR-IRB-01,Arabella Retail Flagship,Irbid,32.5485,35.8593,POS-05,Assisted POS,Vynamic Retail Platform / Engage,12,51.3,0.0,51.3,Loyalty + Card,Yes,,Normal
+BSK-6105,2026-11-26 18:02:54,STR-AQB-01,Aqaba Gateway Retail,Aqaba,29.5326,35.0048,POS-02,Assisted POS,Vynamic Retail Platform / Engage,16,74.39,0.0,74.39,Contactless Card,Yes,,Normal
+BSK-6106,2026-11-26 18:35:55,STR-JED-01,Red Sea Retail Hypermarket,Jeddah,21.6274,39.1109,SCO-03,Self-Checkout,Vynamic Self-Service / GRx,8,75.68,11.35,64.33,Mobile Wallet,Yes,Potential_Shrink_Alert (Unscanned Item),Normal
+BSK-6107,2026-11-26 18:58:49,STR-AMM-01,Abdali Retail Flagship,Amman,31.96368,35.90859,MOB-21,Mobile Self-Scan,Vynamic Connection Points Retail,11,85.75,0.0,85.75,In-App Payment,Yes,,
+BSK-6108,2026-11-26 19:04:50,STR-AMM-03,Taj Retail Hub,Amman,31.9415,35.8881,SCO-06,Self-Checkout,Vynamic Self-Service / Smart Vision,1,6.96,0.35,6.61,Contactless Card,Yes,Age_Verified (Automated),Receipt Printer Paper Low
+BSK-6109,2026-11-26 19:15:54,STR-ZAR-01,New Zarqa Hypermarket,Zarqa,32.0852,36.092,MOB-12,Mobile Self-Scan,Vynamic Connection Points Retail,11,48.52,7.28,41.24,In-App Payment,Yes,,
+BSK-6110,2026-11-26 19:20:35,STR-AMM-02,Sweifieh Retail Store,Amman,31.95615,35.86719,SCO-06,Self-Checkout,Vynamic Self-Service / Smart Vision,8,47.85,4.79,43.06,Cash (Vynamic Cash),No,Produce_Recognized (Tomatoes),Normal
+BSK-6111,2026-11-26 19:31:35,STR-AMM-03,Taj Retail Hub,Amman,31.9415,35.8881,SCO-04,Self-Checkout,Vynamic Self-Service / Cash,5,15.25,1.53,13.72,Mobile Wallet,Yes,,Note Recycler Near Full
+BSK-6112,2026-11-26 19:48:43,STR-RUH-01,Riyadh Park Retail Flagship,Riyadh,24.7562,46.6305,SCO-06,Self-Checkout,Vynamic Self-Service / GRx,5,33.17,0.0,33.17,Mobile Wallet,Yes,Potential_Shrink_Alert (Unscanned Item),Normal
+BSK-6113,2026-11-26 19:59:58,STR-AMM-04,City Mall Hypermarket,Amman,31.9781,35.8336,SCO-01,Self-Checkout,Vynamic Self-Service / Smart Vision,14,54.74,0.0,54.74,Loyalty + Card,Yes,Potential_Shrink_Alert (Unscanned Item),Cash Dispenser Fault
+BSK-6114,2026-11-26 20:11:15,STR-AQB-01,Aqaba Gateway Retail,Aqaba,29.5326,35.0048,SCO-02,Self-Checkout,Vynamic Self-Service / Cash,3,8.51,0.85,7.66,Mobile Wallet,Yes,Produce_Recognized (Bananas),Normal
+BSK-6115,2026-11-26 20:44:12,STR-AMM-05,Dabouq Express Mart,Amman,31.9939,35.8229,POS-02,Assisted POS,Vynamic Retail Platform / Engage,9,58.13,0.0,58.13,Loyalty + Card,Yes,,Normal
+BSK-6116,2026-11-26 20:45:41,STR-BGW-01,Baghdad Mall Retail Flagship,Baghdad,33.3088,44.3568,MOB-10,Mobile Self-Scan,Vynamic Connection Points Retail,16,111.02,0.0,111.02,In-App Payment,Yes,,
+BSK-6117,2026-11-26 20:56:38,STR-JED-01,Red Sea Retail Hypermarket,Jeddah,21.6274,39.1109,POS-06,Assisted POS,Vynamic Retail Platform / Engage,5,18.9,0.0,18.9,Loyalty + Card,Yes,,Normal
+BSK-6118,2026-11-26 21:02:24,STR-IRB-01,Arabella Retail Flagship,Irbid,32.5485,35.8593,SCO-01,Self-Checkout,Vynamic Self-Service / GRx,4,34.18,0.0,34.18,Cash (Vynamic Cash),Yes,,Normal
+BSK-6119,2026-11-26 21:22:45,STR-DMM-01,Al-Othaim Retail Hub,Dammam,26.4085,50.1112,SCO-05,Self-Checkout,Vynamic Self-Service / Smart Vision,7,44.5,2.23,42.27,Cash (Vynamic Cash),Yes,Produce_Recognized (Bananas),Note Recycler Near Full
+BSK-6120,2026-11-26 21:31:30,STR-DMM-01,Al-Othaim Retail Hub,Dammam,26.4085,50.1112,POS-07,Assisted POS,Vynamic Retail Platform / Engage,16,49.65,2.48,47.17,Loyalty + Card,Yes,,Normal
+BSK-6121,2026-11-26 21:40:04,STR-DMM-01,Al-Othaim Retail Hub,Dammam,26.4085,50.1112,POS-01,Assisted POS,Vynamic Retail Platform / Engage,18,102.92,5.15,97.77,Cash (Vynamic Cash),Yes,,Coin Hopper Low
+BSK-6122,2026-11-26 22:05:33,STR-AMM-02,Sweifieh Retail Store,Amman,31.95615,35.86719,SCO-04,Self-Checkout,Vynamic Self-Service / GRx,1,4.59,0.46,4.13,Mobile Wallet,Yes,Age_Verified (Automated),Normal
+BSK-6123,2026-11-26 22:21:54,STR-AMM-01,Abdali Retail Flagship,Amman,31.96368,35.90859,SCO-01,Self-Checkout,Vynamic Self-Service / GRx,5,25.61,2.56,23.05,Contactless Card,Yes,Age_Verified (Automated),Normal
+BSK-6124,2026-11-26 22:32:50,STR-ZAR-01,New Zarqa Hypermarket,Zarqa,32.0852,36.092,SCO-01,Self-Checkout,Vynamic Self-Service / Smart Vision,9,56.76,0.0,56.76,Loyalty + Card,Yes,Potential_Shrink_Alert (Unscanned Item),Normal
+BSK-6125,2026-11-26 23:42:54,STR-JED-01,Red Sea Retail Hypermarket,Jeddah,21.6274,39.1109,POS-01,Assisted POS,Vynamic Retail Platform / Engage,13,36.23,1.81,34.42,Cash (Vynamic Cash),No,,Normal
+BSK-6126,2026-11-26 23:45:38,STR-AMM-02,Sweifieh Retail Store,Amman,31.95615,35.86719,POS-01,Assisted POS,Vynamic Retail Platform / Engage,13,50.8,0.0,50.8,Loyalty + Card,Yes,,Normal
+BSK-6127,2026-11-26 23:58:29,STR-ZAR-01,New Zarqa Hypermarket,Zarqa,32.0852,36.092,POS-03,Assisted POS,Vynamic Retail Platform / Engage,1,3.85,0.0,3.85,Cash (Vynamic Cash),No,,Normal
+BSK-6128,2026-11-27 00:12:13,STR-AMM-01,Abdali Retail Flagship,Amman,31.96368,35.90859,SCO-02,Self-Checkout,Vynamic Self-Service / Cash,12,36.22,3.62,32.6,Mobile Wallet,Yes,,Normal
+BSK-6129,2026-11-27 06:07:00,STR-DMM-01,Al-Othaim Retail Hub,Dammam,26.4085,50.1112,SCO-06,Self-Checkout,Vynamic Self-Service / GRx,17,71.56,7.16,64.4,Contactless Card,Yes,,Cash Dispenser Fault
+BSK-6130,2026-11-27 06:13:07,STR-AMM-05,Dabouq Express Mart,Amman,31.9939,35.8229,POS-08,Assisted POS,Vynamic Retail Platform / Engage,14,39.08,0.0,39.08,Loyalty + Card,Yes,,Normal
+BSK-6131,2026-11-27 06:16:22,STR-AQB-01,Aqaba Gateway Retail,Aqaba,29.5326,35.0048,POS-01,Assisted POS,Vynamic Retail Platform / Engage,17,126.61,0.0,126.61,Loyalty + Card,Yes,,Normal
+BSK-6132,2026-11-27 06:38:46,STR-RUH-01,Riyadh Park Retail Flagship,Riyadh,24.7562,46.6305,MOB-10,Mobile Self-Scan,Vynamic Connection Points Retail,3,19.14,2.87,16.27,In-App Payment,Yes,,
+BSK-6133,2026-11-27 06:40:36,STR-RUH-01,Riyadh Park Retail Flagship,Riyadh,24.7562,46.6305,SCO-05,Self-Checkout,Vynamic Self-Service / Cash,2,12.56,1.26,11.3,Cash (Vynamic Cash),No,,Normal
+BSK-6134,2026-11-27 07:09:42,STR-AMM-02,Sweifieh Retail Store,Amman,31.95615,35.86719,SCO-05,Self-Checkout,Vynamic Self-Service / Smart Vision,6,15.94,2.39,13.55,Contactless Card,Yes,,Coin Hopper Low
+BSK-6135,2026-11-27 07:22:11,STR-ZAR-01,New Zarqa Hypermarket,Zarqa,32.0852,36.092,POS-07,Assisted POS,Vynamic Retail Platform / Engage,7,31.32,0.0,31.32,Contactless Card,Yes,,Normal
+BSK-6136,2026-11-27 07:27:37,STR-AMM-05,Dabouq Express Mart,Amman,31.9939,35.8229,SCO-03,Self-Checkout,Vynamic Self-Service / Smart Vision,12,56.54,0.0,56.54,Contactless Card,Yes,Scale_Weight_Mismatch,Normal
+BSK-6137,2026-11-27 08:06:11,STR-BGW-01,Baghdad Mall Retail Flagship,Baghdad,33.3088,44.3568,MOB-28,Mobile Self-Scan,Vynamic Connection Points Retail,9,52.51,0.0,52.51,In-App Payment,Yes,,
+BSK-6138,2026-11-27 08:42:24,STR-AMM-04,City Mall Hypermarket,Amman,31.9781,35.8336,SCO-01,Self-Checkout,Vynamic Self-Service / GRx,3,12.81,0.0,12.81,Contactless Card,Yes,,Note Recycler Near Full
+BSK-6139,2026-11-27 08:52:20,STR-DMM-01,Al-Othaim Retail Hub,Dammam,26.4085,50.1112,SCO-01,Self-Checkout,Vynamic Self-Service / GRx,18,129.21,19.38,109.83,Mobile Wallet,Yes,,Normal
+BSK-6140,2026-11-27 09:01:13,STR-BGW-01,Baghdad Mall Retail Flagship,Baghdad,33.3088,44.3568,MOB-27,Mobile Self-Scan,Vynamic Connection Points Retail,2,11.86,0.0,11.86,In-App Payment,Yes,,
+BSK-6141,2026-11-27 09:48:53,STR-AMM-02,Sweifieh Retail Store,Amman,31.95615,35.86719,POS-03,Assisted POS,Vynamic Retail Platform / Engage,17,104.83,0.0,104.83,Contactless Card,Yes,,Normal
+BSK-6142,2026-11-27 09:57:09,STR-DMM-01,Al-Othaim Retail Hub,Dammam,26.4085,50.1112,MOB-26,Mobile Self-Scan,Vynamic Connection Points Retail,11,44.09,4.41,39.68,In-App Payment,Yes,,
+BSK-6143,2026-11-27 09:59:33,STR-AMM-01,Abdali Retail Flagship,Amman,31.96368,35.90859,POS-06,Assisted POS,Vynamic Retail Platform / Engage,15,109.4,0.0,109.4,Loyalty + Card,Yes,,Normal
+BSK-6144,2026-11-27 10:06:37,STR-DMM-01,Al-Othaim Retail Hub,Dammam,26.4085,50.1112,POS-03,Assisted POS,Vynamic Retail Platform / Engage,7,37.0,5.55,31.45,Loyalty + Card,Yes,,Normal
+BSK-6145,2026-11-27 10:20:19,STR-AQB-01,Aqaba Gateway Retail,Aqaba,29.5326,35.0048,POS-07,Assisted POS,Vynamic Retail Platform / Engage,8,48.98,0.0,48.98,Contactless Card,Yes,,Normal
+BSK-6146,2026-11-27 10:24:26,STR-DMM-01,Al-Othaim Retail Hub,Dammam,26.4085,50.1112,POS-05,Assisted POS,Vynamic Retail Platform / Engage,5,40.89,0.0,40.89,Contactless Card,Yes,,Normal
+BSK-6147,2026-11-27 10:25:49,STR-JED-01,Red Sea Retail Hypermarket,Jeddah,21.6274,39.1109,SCO-01,Self-Checkout,Vynamic Self-Service / GRx,18,103.45,0.0,103.45,Contactless Card,Yes,,Normal
+BSK-6148,2026-11-27 10:56:35,STR-AMM-05,Dabouq Express Mart,Amman,31.9939,35.8229,SCO-01,Self-Checkout,Vynamic Self-Service / Cash,4,33.3,1.67,31.63,Contactless Card,Yes,,Normal
+BSK-6149,2026-11-27 11:54:34,STR-JED-01,Red Sea Retail Hypermarket,Jeddah,21.6274,39.1109,SCO-01,Self-Checkout,Vynamic Self-Service / Cash,5,20.01,0.0,20.01,Contactless Card,Yes,,Normal
+BSK-6150,2026-11-27 12:00:53,STR-ZAR-01,New Zarqa Hypermarket,Zarqa,32.0852,36.092,SCO-05,Self-Checkout,Vynamic Self-Service / GRx,3,11.99,0.6,11.39,Mobile Wallet,Yes,,Normal
+BSK-6151,2026-11-27 12:04:49,STR-AMM-02,Sweifieh Retail Store,Amman,31.95615,35.86719,SCO-06,Self-Checkout,Vynamic Self-Service / GRx,8,21.24,0.0,21.24,Loyalty + Card,Yes,,Normal
+BSK-6152,2026-11-27 12:15:27,STR-ZAR-01,New Zarqa Hypermarket,Zarqa,32.0852,36.092,SCO-04,Self-Checkout,Vynamic Self-Service / Cash,17,89.19,4.46,84.73,Contactless Card,Yes,Produce_Recognized (Bananas),Note Recycler Near Full
+BSK-6153,2026-11-27 12:20:00,STR-JED-01,Red Sea Retail Hypermarket,Jeddah,21.6274,39.1109,MOB-25,Mobile Self-Scan,Vynamic Connection Points Retail,2,6.64,0.0,6.64,In-App Payment,Yes,,
+BSK-6154,2026-11-27 12:22:31,STR-BGW-01,Baghdad Mall Retail Flagship,Baghdad,33.3088,44.3568,SCO-05,Self-Checkout,Vynamic Self-Service / Cash,18,96.66,14.5,82.16,Mobile Wallet,Yes,,Normal
+BSK-6155,2026-11-27 12:29:56,STR-IRB-01,Arabella Retail Flagship,Irbid,32.5485,35.8593,SCO-02,Self-Checkout,Vynamic Self-Service / GRx,8,65.52,9.83,55.69,Contactless Card,Yes,,Normal
+BSK-6156,2026-11-27 12:48:35,STR-RUH-01,Riyadh Park Retail Flagship,Riyadh,24.7562,46.6305,SCO-03,Self-Checkout,Vynamic Self-Service / Smart Vision,8,37.57,0.0,37.57,Contactless Card,Yes,Produce_Recognized (Bananas),Normal
+BSK-6157,2026-11-27 13:04:39,STR-AMM-05,Dabouq Express Mart,Amman,31.9939,35.8229,SCO-03,Self-Checkout,Vynamic Self-Service / Cash,7,58.06,0.0,58.06,Cash (Vynamic Cash),No,,Receipt Printer Paper Low
+BSK-6158,2026-11-27 13:47:33,STR-DMM-01,Al-Othaim Retail Hub,Dammam,26.4085,50.1112,SCO-06,Self-Checkout,Vynamic Self-Service / Cash,8,60.83,0.0,60.83,Mobile Wallet,Yes,Produce_Recognized (Tomatoes),Normal
+BSK-6159,2026-11-27 13:50:12,STR-AMM-02,Sweifieh Retail Store,Amman,31.95615,35.86719,POS-02,Assisted POS,Vynamic Retail Platform / Engage,3,9.53,0.48,9.05,Cash (Vynamic Cash),No,,Normal
+BSK-6160,2026-11-27 13:53:22,STR-DMM-01,Al-Othaim Retail Hub,Dammam,26.4085,50.1112,MOB-23,Mobile Self-Scan,Vynamic Connection Points Retail,5,23.52,0.0,23.52,In-App Payment,Yes,,
+BSK-6161,2026-11-27 14:08:44,STR-DMM-01,Al-Othaim Retail Hub,Dammam,26.4085,50.1112,POS-08,Assisted POS,Vynamic Retail Platform / Engage,12,41.14,2.06,39.08,Loyalty + Card,Yes,,Normal
+BSK-6162,2026-11-27 14:37:52,STR-AMM-04,City Mall Hypermarket,Amman,31.9781,35.8336,SCO-04,Self-Checkout,Vynamic Self-Service / Cash,16,88.75,13.31,75.44,Cash (Vynamic Cash),Yes,Produce_Recognized (Tomatoes),Normal
+BSK-6163,2026-11-27 14:40:35,STR-AMM-01,Abdali Retail Flagship,Amman,31.96368,35.90859,SCO-01,Self-Checkout,Vynamic Self-Service / Cash,8,64.23,0.0,64.23,Mobile Wallet,Yes,Produce_Recognized (Bananas),Normal
+BSK-6164,2026-11-27 14:48:47,STR-ZAR-01,New Zarqa Hypermarket,Zarqa,32.0852,36.092,MOB-26,Mobile Self-Scan,Vynamic Connection Points Retail,16,151.67,7.58,144.09,In-App Payment,Yes,,
+BSK-6165,2026-11-27 15:09:08,STR-AMM-04,City Mall Hypermarket,Amman,31.9781,35.8336,SCO-04,Self-Checkout,Vynamic Self-Service / GRx,11,38.88,0.0,38.88,Mobile Wallet,Yes,,Normal
+BSK-6166,2026-11-27 15:25:06,STR-ZAR-01,New Zarqa Hypermarket,Zarqa,32.0852,36.092,MOB-29,Mobile Self-Scan,Vynamic Connection Points Retail,3,24.27,1.21,23.06,In-App Payment,Yes,,
+BSK-6167,2026-11-27 15:25:58,STR-RUH-01,Riyadh Park Retail Flagship,Riyadh,24.7562,46.6305,SCO-04,Self-Checkout,Vynamic Self-Service / Smart Vision,7,49.92,7.49,42.43,Mobile Wallet,Yes,Produce_Recognized (Tomatoes),Normal
+BSK-6168,2026-11-27 15:29:15,STR-ZAR-01,New Zarqa Hypermarket,Zarqa,32.0852,36.092,POS-08,Assisted POS,Vynamic Retail Platform / Engage,6,25.6,3.84,21.76,Loyalty + Card,Yes,,Normal
+BSK-6169,2026-11-27 15:47:27,STR-BGW-01,Baghdad Mall Retail Flagship,Baghdad,33.3088,44.3568,SCO-03,Self-Checkout,Vynamic Self-Service / GRx,16,115.51,0.0,115.51,Contactless Card,Yes,Age_Verified (Automated),Normal
+BSK-6170,2026-11-27 15:54:40,STR-AMM-04,City Mall Hypermarket,Amman,31.9781,35.8336,POS-06,Assisted POS,Vynamic Retail Platform / Engage,4,11.24,0.0,11.24,Contactless Card,Yes,,Receipt Printer Paper Low
+BSK-6171,2026-11-27 16:02:02,STR-DMM-01,Al-Othaim Retail Hub,Dammam,26.4085,50.1112,SCO-02,Self-Checkout,Vynamic Self-Service / GRx,6,25.0,2.5,22.5,Cash (Vynamic Cash),No,,Normal
+BSK-6172,2026-11-27 16:28:25,STR-AMM-03,Taj Retail Hub,Amman,31.9415,35.8881,MOB-27,Mobile Self-Scan,Vynamic Connection Points Retail,2,11.5,0.58,10.92,In-App Payment,Yes,,
+BSK-6173,2026-11-27 16:29:16,STR-BGW-01,Baghdad Mall Retail Flagship,Baghdad,33.3088,44.3568,POS-07,Assisted POS,Vynamic Retail Platform / Engage,3,14.91,0.0,14.91,Contactless Card,Yes,,Normal
+BSK-6174,2026-11-27 16:46:45,STR-AMM-04,City Mall Hypermarket,Amman,31.9781,35.8336,SCO-02,Self-Checkout,Vynamic Self-Service / Cash,17,56.97,2.85,54.12,Contactless Card,Yes,,Normal
+BSK-6175,2026-11-27 16:51:15,STR-AMM-04,City Mall Hypermarket,Amman,31.9781,35.8336,MOB-26,Mobile Self-Scan,Vynamic Connection Points Retail,16,45.0,0.0,45.0,In-App Payment,Yes,,
+BSK-6176,2026-11-27 17:14:16,STR-AMM-04,City Mall Hypermarket,Amman,31.9781,35.8336,POS-06,Assisted POS,Vynamic Retail Platform / Engage,14,78.1,3.9,74.2,Loyalty + Card,Yes,,Normal
+BSK-6177,2026-11-27 17:30:51,STR-AMM-01,Abdali Retail Flagship,Amman,31.96368,35.90859,MOB-11,Mobile Self-Scan,Vynamic Connection Points Retail,11,48.74,4.87,43.87,In-App Payment,Yes,,
+BSK-6178,2026-11-27 17:39:06,STR-AMM-05,Dabouq Express Mart,Amman,31.9939,35.8229,SCO-06,Self-Checkout,Vynamic Self-Service / GRx,15,107.46,16.12,91.34,Contactless Card,Yes,,Normal
+BSK-6179,2026-11-27 17:42:30,STR-AQB-01,Aqaba Gateway Retail,Aqaba,29.5326,35.0048,SCO-03,Self-Checkout,Vynamic Self-Service / Smart Vision,9,56.35,5.64,50.71,Cash (Vynamic Cash),Yes,,Normal
+BSK-6180,2026-11-27 17:58:28,STR-AMM-02,Sweifieh Retail Store,Amman,31.95615,35.86719,SCO-02,Self-Checkout,Vynamic Self-Service / Smart Vision,13,83.75,8.38,75.37,Cash (Vynamic Cash),No,Age_Verified (Automated),Normal
+BSK-6181,2026-11-27 18:07:47,STR-BGW-01,Baghdad Mall Retail Flagship,Baghdad,33.3088,44.3568,MOB-26,Mobile Self-Scan,Vynamic Connection Points Retail,7,39.25,0.0,39.25,In-App Payment,Yes,,
+BSK-6182,2026-11-27 18:09:37,STR-DMM-01,Al-Othaim Retail Hub,Dammam,26.4085,50.1112,POS-03,Assisted POS,Vynamic Retail Platform / Engage,9,70.16,0.0,70.16,Loyalty + Card,Yes,,Normal
+BSK-6183,2026-11-27 18:12:43,STR-AMM-01,Abdali Retail Flagship,Amman,31.96368,35.90859,POS-03,Assisted POS,Vynamic Retail Platform / Engage,2,7.61,0.38,7.23,Loyalty + Card,Yes,,Normal
+BSK-6184,2026-11-27 18:36:44,STR-RUH-01,Riyadh Park Retail Flagship,Riyadh,24.7562,46.6305,POS-02,Assisted POS,Vynamic Retail Platform / Engage,16,94.79,14.22,80.57,Contactless Card,Yes,,Normal
+BSK-6185,2026-11-27 18:49:53,STR-ZAR-01,New Zarqa Hypermarket,Zarqa,32.0852,36.092,POS-07,Assisted POS,Vynamic Retail Platform / Engage,17,135.24,6.76,128.48,Loyalty + Card,Yes,,Coin Hopper Low
+BSK-6186,2026-11-27 20:00:57,STR-JED-01,Red Sea Retail Hypermarket,Jeddah,21.6274,39.1109,SCO-03,Self-Checkout,Vynamic Self-Service / Cash,16,133.53,6.68,126.85,Contactless Card,Yes,Scale_Weight_Mismatch,Receipt Printer Paper Low
+BSK-6187,2026-11-27 20:02:34,STR-DMM-01,Al-Othaim Retail Hub,Dammam,26.4085,50.1112,SCO-01,Self-Checkout,Vynamic Self-Service / GRx,17,137.1,6.86,130.24,Loyalty + Card,Yes,Produce_Recognized (Bananas),Note Recycler Near Full
+BSK-6188,2026-11-27 20:14:13,STR-DMM-01,Al-Othaim Retail Hub,Dammam,26.4085,50.1112,SCO-04,Self-Checkout,Vynamic Self-Service / Smart Vision,6,56.75,0.0,56.75,Loyalty + Card,Yes,,Normal
+BSK-6189,2026-11-27 20:25:36,STR-AMM-05,Dabouq Express Mart,Amman,31.9939,35.8229,POS-07,Assisted POS,Vynamic Retail Platform / Engage,10,38.43,5.76,32.67,Loyalty + Card,Yes,,Normal
+BSK-6190,2026-11-27 20:48:42,STR-AMM-04,City Mall Hypermarket,Amman,31.9781,35.8336,SCO-03,Self-Checkout,Vynamic Self-Service / Cash,18,51.01,0.0,51.01,Cash (Vynamic Cash),No,Produce_Recognized (Bananas),Cash Dispenser Fault
+BSK-6191,2026-11-27 20:52:13,STR-AMM-02,Sweifieh Retail Store,Amman,31.95615,35.86719,SCO-01,Self-Checkout,Vynamic Self-Service / Cash,2,10.73,0.0,10.73,Mobile Wallet,Yes,,Normal
+BSK-6192,2026-11-27 21:07:14,STR-AMM-04,City Mall Hypermarket,Amman,31.9781,35.8336,SCO-05,Self-Checkout,Vynamic Self-Service / Cash,3,12.17,0.61,11.56,Cash (Vynamic Cash),Yes,,Note Recycler Near Full
+BSK-6193,2026-11-27 21:31:16,STR-BGW-01,Baghdad Mall Retail Flagship,Baghdad,33.3088,44.3568,MOB-11,Mobile Self-Scan,Vynamic Connection Points Retail,12,34.56,3.46,31.1,In-App Payment,Yes,,
+BSK-6194,2026-11-27 22:24:03,STR-JED-01,Red Sea Retail Hypermarket,Jeddah,21.6274,39.1109,SCO-06,Self-Checkout,Vynamic Self-Service / GRx,4,37.68,5.65,32.03,Cash (Vynamic Cash),No,Age_Verified (Automated),Note Recycler Near Full
+BSK-6195,2026-11-27 22:31:51,STR-AMM-01,Abdali Retail Flagship,Amman,31.96368,35.90859,SCO-05,Self-Checkout,Vynamic Self-Service / Smart Vision,17,61.9,0.0,61.9,Cash (Vynamic Cash),No,,Normal
+BSK-6196,2026-11-27 22:42:28,STR-RUH-01,Riyadh Park Retail Flagship,Riyadh,24.7562,46.6305,MOB-18,Mobile Self-Scan,Vynamic Connection Points Retail,5,36.15,0.0,36.15,In-App Payment,Yes,,
+BSK-6197,2026-11-27 22:46:47,STR-AMM-03,Taj Retail Hub,Amman,31.9415,35.8881,POS-08,Assisted POS,Vynamic Retail Platform / Engage,17,141.58,21.24,120.34,Contactless Card,Yes,,Normal
+BSK-6198,2026-11-27 22:47:04,STR-AMM-02,Sweifieh Retail Store,Amman,31.95615,35.86719,SCO-05,Self-Checkout,Vynamic Self-Service / Cash,6,53.93,5.39,48.54,Cash (Vynamic Cash),No,Scale_Weight_Mismatch,Normal
+BSK-6199,2026-11-27 22:49:16,STR-AMM-04,City Mall Hypermarket,Amman,31.9781,35.8336,SCO-06,Self-Checkout,Vynamic Self-Service / Smart Vision,8,75.91,3.8,72.11,Mobile Wallet,Yes,Produce_Recognized (Tomatoes),Normal
+BSK-6200,2026-11-27 22:58:35,STR-JED-01,Red Sea Retail Hypermarket,Jeddah,21.6274,39.1109,SCO-05,Self-Checkout,Vynamic Self-Service / GRx,5,21.23,1.06,20.17,Cash (Vynamic Cash),No,Age_Verified (Automated),Note Recycler Near Full
+BSK-6201,2026-11-27 23:02:46,STR-AMM-01,Abdali Retail Flagship,Amman,31.96368,35.90859,MOB-16,Mobile Self-Scan,Vynamic Connection Points Retail,10,31.5,1.58,29.92,In-App Payment,Yes,,
+BSK-6202,2026-11-27 23:17:23,STR-JED-01,Red Sea Retail Hypermarket,Jeddah,21.6274,39.1109,SCO-01,Self-Checkout,Vynamic Self-Service / Smart Vision,5,37.43,1.87,35.56,Contactless Card,Yes,,Normal
+BSK-6203,2026-11-27 23:21:12,STR-AMM-01,Abdali Retail Flagship,Amman,31.96368,35.90859,SCO-03,Self-Checkout,Vynamic Self-Service / Smart Vision,13,122.24,12.22,110.02,Contactless Card,Yes,,Note Recycler Near Full
+BSK-6204,2026-11-28 00:06:05,STR-IRB-01,Arabella Retail Flagship,Irbid,32.5485,35.8593,POS-06,Assisted POS,Vynamic Retail Platform / Engage,16,124.23,6.21,118.02,Loyalty + Card,Yes,,Normal
+BSK-6205,2026-11-28 00:34:38,STR-AMM-02,Sweifieh Retail Store,Amman,31.95615,35.86719,POS-05,Assisted POS,Vynamic Retail Platform / Engage,13,119.05,0.0,119.05,Loyalty + Card,Yes,,Normal
+BSK-6206,2026-11-28 00:36:13,STR-AMM-01,Abdali Retail Flagship,Amman,31.96368,35.90859,MOB-16,Mobile Self-Scan,Vynamic Connection Points Retail,5,31.95,0.0,31.95,In-App Payment,Yes,,
+BSK-6207,2026-11-28 01:19:47,STR-AMM-04,City Mall Hypermarket,Amman,31.9781,35.8336,SCO-01,Self-Checkout,Vynamic Self-Service / Smart Vision,17,117.29,5.86,111.43,Contactless Card,Yes,,Normal
+BSK-6208,2026-11-28 01:57:53,STR-AMM-01,Abdali Retail Flagship,Amman,31.96368,35.90859,SCO-05,Self-Checkout,Vynamic Self-Service / Cash,13,35.17,0.0,35.17,Contactless Card,Yes,Potential_Shrink_Alert (Unscanned Item),Note Recycler Near Full
+BSK-6209,2026-11-28 02:29:39,STR-RUH-01,Riyadh Park Retail Flagship,Riyadh,24.7562,46.6305,MOB-17,Mobile Self-Scan,Vynamic Connection Points Retail,10,83.19,12.48,70.71,In-App Payment,Yes,,
+BSK-6210,2026-11-28 03:00:37,STR-AMM-02,Sweifieh Retail Store,Amman,31.95615,35.86719,SCO-06,Self-Checkout,Vynamic Self-Service / Cash,15,88.63,0.0,88.63,Loyalty + Card,Yes,Scale_Weight_Mismatch,Scanner Optical Fault
+BSK-6211,2026-11-28 03:33:08,STR-ZAR-01,New Zarqa Hypermarket,Zarqa,32.0852,36.092,MOB-12,Mobile Self-Scan,Vynamic Connection Points Retail,7,56.01,0.0,56.01,In-App Payment,Yes,,
+BSK-6212,2026-11-28 04:11:28,STR-IRB-01,Arabella Retail Flagship,Irbid,32.5485,35.8593,POS-03,Assisted POS,Vynamic Retail Platform / Engage,15,84.02,8.4,75.62,Cash (Vynamic Cash),Yes,,Normal
+BSK-6213,2026-11-28 05:18:52,STR-ZAR-01,New Zarqa Hypermarket,Zarqa,32.0852,36.092,POS-02,Assisted POS,Vynamic Retail Platform / Engage,13,100.64,0.0,100.64,Loyalty + Card,Yes,,Normal
+BSK-6214,2026-11-28 06:12:32,STR-DMM-01,Al-Othaim Retail Hub,Dammam,26.4085,50.1112,POS-02,Assisted POS,Vynamic Retail Platform / Engage,4,19.35,0.97,18.38,Contactless Card,Yes,,Normal
+BSK-6215,2026-11-28 06:27:30,STR-AMM-04,City Mall Hypermarket,Amman,31.9781,35.8336,SCO-04,Self-Checkout,Vynamic Self-Service / Smart Vision,15,111.77,11.18,100.59,Mobile Wallet,Yes,Potential_Shrink_Alert (Unscanned Item),Normal
+BSK-6216,2026-11-28 06:45:07,STR-AMM-04,City Mall Hypermarket,Amman,31.9781,35.8336,MOB-11,Mobile Self-Scan,Vynamic Connection Points Retail,13,87.92,13.19,74.73,In-App Payment,Yes,,
+BSK-6217,2026-11-28 07:28:40,STR-AQB-01,Aqaba Gateway Retail,Aqaba,29.5326,35.0048,SCO-02,Self-Checkout,Vynamic Self-Service / GRx,15,53.1,5.31,47.79,Contactless Card,Yes,Produce_Recognized (Tomatoes),Coin Hopper Low
+BSK-6218,2026-11-28 07:53:24,STR-AMM-03,Taj Retail Hub,Amman,31.9415,35.8881,SCO-02,Self-Checkout,Vynamic Self-Service / Cash,11,60.64,9.1,51.54,Cash (Vynamic Cash),No,Produce_Recognized (Tomatoes),Scanner Optical Fault
+BSK-6219,2026-11-28 08:05:56,STR-AMM-02,Sweifieh Retail Store,Amman,31.95615,35.86719,MOB-21,Mobile Self-Scan,Vynamic Connection Points Retail,1,7.29,0.0,7.29,In-App Payment,Yes,,
+BSK-6220,2026-11-28 08:10:45,STR-AMM-03,Taj Retail Hub,Amman,31.9415,35.8881,MOB-24,Mobile Self-Scan,Vynamic Connection Points Retail,10,80.69,12.1,68.59,In-App Payment,Yes,,
+BSK-6221,2026-11-28 08:22:14,STR-ZAR-01,New Zarqa Hypermarket,Zarqa,32.0852,36.092,SCO-05,Self-Checkout,Vynamic Self-Service / Smart Vision,3,9.74,0.0,9.74,Mobile Wallet,Yes,Age_Verified (Automated),Scanner Optical Fault
+BSK-6222,2026-11-28 08:28:29,STR-AMM-05,Dabouq Express Mart,Amman,31.9939,35.8229,SCO-04,Self-Checkout,Vynamic Self-Service / GRx,9,40.74,2.04,38.7,Contactless Card,Yes,Produce_Recognized (Tomatoes),Normal
+BSK-6223,2026-11-28 08:30:39,STR-IRB-01,Arabella Retail Flagship,Irbid,32.5485,35.8593,MOB-26,Mobile Self-Scan,Vynamic Connection Points Retail,17,60.89,3.04,57.85,In-App Payment,Yes,,
+BSK-6224,2026-11-28 08:35:13,STR-ZAR-01,New Zarqa Hypermarket,Zarqa,32.0852,36.092,SCO-01,Self-Checkout,Vynamic Self-Service / Cash,17,105.52,10.55,94.97,Loyalty + Card,Yes,,Normal
+BSK-6225,2026-11-28 08:39:35,STR-JED-01,Red Sea Retail Hypermarket,Jeddah,21.6274,39.1109,SCO-05,Self-Checkout,Vynamic Self-Service / GRx,13,82.57,4.13,78.44,Contactless Card,Yes,,Normal
+BSK-6226,2026-11-28 08:59:45,STR-IRB-01,Arabella Retail Flagship,Irbid,32.5485,35.8593,MOB-18,Mobile Self-Scan,Vynamic Connection Points Retail,16,126.98,0.0,126.98,In-App Payment,Yes,,
+BSK-6227,2026-11-28 09:05:35,STR-BGW-01,Baghdad Mall Retail Flagship,Baghdad,33.3088,44.3568,SCO-06,Self-Checkout,Vynamic Self-Service / Smart Vision,7,64.55,6.46,58.09,Contactless Card,Yes,,Normal
+BSK-6228,2026-11-28 09:30:22,STR-BGW-01,Baghdad Mall Retail Flagship,Baghdad,33.3088,44.3568,POS-08,Assisted POS,Vynamic Retail Platform / Engage,9,62.88,6.29,56.59,Loyalty + Card,Yes,,Normal
+BSK-6229,2026-11-28 09:31:27,STR-AMM-04,City Mall Hypermarket,Amman,31.9781,35.8336,POS-06,Assisted POS,Vynamic Retail Platform / Engage,3,20.76,2.08,18.68,Contactless Card,Yes,,Normal
+BSK-6230,2026-11-28 09:47:01,STR-IRB-01,Arabella Retail Flagship,Irbid,32.5485,35.8593,SCO-03,Self-Checkout,Vynamic Self-Service / Smart Vision,3,21.75,2.18,19.57,Contactless Card,Yes,,Normal
+BSK-6231,2026-11-28 09:47:25,STR-ZAR-01,New Zarqa Hypermarket,Zarqa,32.0852,36.092,SCO-04,Self-Checkout,Vynamic Self-Service / Cash,18,65.31,6.53,58.78,Cash (Vynamic Cash),No,Potential_Shrink_Alert (Unscanned Item),Cash Dispenser Fault
+BSK-6232,2026-11-28 09:48:12,STR-AMM-03,Taj Retail Hub,Amman,31.9415,35.8881,POS-05,Assisted POS,Vynamic Retail Platform / Engage,17,90.58,0.0,90.58,Cash (Vynamic Cash),No,,Normal
+BSK-6233,2026-11-28 10:21:15,STR-AQB-01,Aqaba Gateway Retail,Aqaba,29.5326,35.0048,SCO-05,Self-Checkout,Vynamic Self-Service / Cash,18,106.3,5.32,100.98,Contactless Card,Yes,,Receipt Printer Paper Low
+BSK-6234,2026-11-28 10:22:17,STR-BGW-01,Baghdad Mall Retail Flagship,Baghdad,33.3088,44.3568,SCO-01,Self-Checkout,Vynamic Self-Service / Cash,10,76.42,0.0,76.42,Contactless Card,Yes,Produce_Recognized (Bananas),Note Recycler Near Full
+BSK-6235,2026-11-28 10:28:43,STR-JED-01,Red Sea Retail Hypermarket,Jeddah,21.6274,39.1109,SCO-05,Self-Checkout,Vynamic Self-Service / Smart Vision,8,40.76,0.0,40.76,Loyalty + Card,Yes,,Normal
+BSK-6236,2026-11-28 10:46:25,STR-AMM-01,Abdali Retail Flagship,Amman,31.96368,35.90859,POS-01,Assisted POS,Vynamic Retail Platform / Engage,11,57.65,8.65,49.0,Loyalty + Card,Yes,,Normal
+BSK-6237,2026-11-28 11:18:57,STR-ZAR-01,New Zarqa Hypermarket,Zarqa,32.0852,36.092,POS-03,Assisted POS,Vynamic Retail Platform / Engage,5,37.23,3.72,33.51,Contactless Card,Yes,,Normal
+BSK-6238,2026-11-28 11:32:40,STR-BGW-01,Baghdad Mall Retail Flagship,Baghdad,33.3088,44.3568,SCO-05,Self-Checkout,Vynamic Self-Service / GRx,16,112.97,16.95,96.02,Loyalty + Card,Yes,,Normal
+BSK-6239,2026-11-28 11:37:39,STR-BGW-01,Baghdad Mall Retail Flagship,Baghdad,33.3088,44.3568,SCO-05,Self-Checkout,Vynamic Self-Service / Cash,16,49.2,4.92,44.28,Contactless Card,Yes,Produce_Recognized (Tomatoes),Coin Hopper Low
+BSK-6240,2026-11-28 11:45:58,STR-AMM-02,Sweifieh Retail Store,Amman,31.95615,35.86719,SCO-02,Self-Checkout,Vynamic Self-Service / Smart Vision,2,5.4,0.0,5.4,Cash (Vynamic Cash),Yes,Scale_Weight_Mismatch,Normal
+BSK-6241,2026-11-28 11:50:49,STR-AMM-03,Taj Retail Hub,Amman,31.9415,35.8881,SCO-03,Self-Checkout,Vynamic Self-Service / Smart Vision,12,93.47,9.35,84.12,Mobile Wallet,Yes,Age_Verified (Automated),Note Recycler Near Full
+BSK-6242,2026-11-28 13:08:24,STR-AQB-01,Aqaba Gateway Retail,Aqaba,29.5326,35.0048,SCO-02,Self-Checkout,Vynamic Self-Service / GRx,8,31.27,1.56,29.71,Cash (Vynamic Cash),No,Produce_Recognized (Bananas),Normal
+BSK-6243,2026-11-28 13:26:11,STR-ZAR-01,New Zarqa Hypermarket,Zarqa,32.0852,36.092,SCO-01,Self-Checkout,Vynamic Self-Service / GRx,18,57.74,5.77,51.97,Contactless Card,Yes,Potential_Shrink_Alert (Unscanned Item),Normal
+BSK-6244,2026-11-28 13:44:12,STR-AQB-01,Aqaba Gateway Retail,Aqaba,29.5326,35.0048,SCO-04,Self-Checkout,Vynamic Self-Service / Cash,17,152.05,22.81,129.24,Loyalty + Card,Yes,Potential_Shrink_Alert (Unscanned Item),Normal
+BSK-6245,2026-11-28 14:07:06,STR-AMM-03,Taj Retail Hub,Amman,31.9415,35.8881,SCO-03,Self-Checkout,Vynamic Self-Service / Smart Vision,17,147.81,0.0,147.81,Contactless Card,Yes,Produce_Recognized (Bananas),Note Recycler Near Full
+BSK-6246,2026-11-28 14:18:17,STR-AMM-02,Sweifieh Retail Store,Amman,31.95615,35.86719,SCO-03,Self-Checkout,Vynamic Self-Service / Cash,10,50.82,2.54,48.28,Contactless Card,Yes,Produce_Recognized (Bananas),Normal
+BSK-6247,2026-11-28 14:34:43,STR-AMM-03,Taj Retail Hub,Amman,31.9415,35.8881,SCO-06,Self-Checkout,Vynamic Self-Service / Cash,4,26.84,0.0,26.84,Contactless Card,Yes,,Note Recycler Near Full
+BSK-6248,2026-11-28 14:40:39,STR-ZAR-01,New Zarqa Hypermarket,Zarqa,32.0852,36.092,SCO-01,Self-Checkout,Vynamic Self-Service / Smart Vision,3,24.53,1.23,23.3,Contactless Card,Yes,Scale_Weight_Mismatch,Normal
+BSK-6249,2026-11-28 14:42:16,STR-AQB-01,Aqaba Gateway Retail,Aqaba,29.5326,35.0048,SCO-03,Self-Checkout,Vynamic Self-Service / Smart Vision,5,14.76,1.48,13.28,Loyalty + Card,Yes,,Note Recycler Near Full
+BSK-6250,2026-11-28 14:56:35,STR-AMM-05,Dabouq Express Mart,Amman,31.9939,35.8229,SCO-04,Self-Checkout,Vynamic Self-Service / Cash,6,37.52,0.0,37.52,Mobile Wallet,Yes,,Normal
+BSK-6251,2026-11-28 15:12:44,STR-AMM-02,Sweifieh Retail Store,Amman,31.95615,35.86719,MOB-10,Mobile Self-Scan,Vynamic Connection Points Retail,11,89.59,4.48,85.11,In-App Payment,Yes,,
+BSK-6252,2026-11-28 15:15:49,STR-BGW-01,Baghdad Mall Retail Flagship,Baghdad,33.3088,44.3568,SCO-01,Self-Checkout,Vynamic Self-Service / Cash,9,56.16,2.81,53.35,Cash (Vynamic Cash),No,Produce_Recognized (Bananas),Normal
+BSK-6253,2026-11-28 15:36:55,STR-RUH-01,Riyadh Park Retail Flagship,Riyadh,24.7562,46.6305,POS-01,Assisted POS,Vynamic Retail Platform / Engage,3,19.27,0.0,19.27,Contactless Card,Yes,,Normal
+BSK-6254,2026-11-28 15:41:22,STR-AMM-03,Taj Retail Hub,Amman,31.9415,35.8881,SCO-05,Self-Checkout,Vynamic Self-Service / Smart Vision,18,119.49,0.0,119.49,Contactless Card,Yes,Age_Verified (Automated),Normal
+BSK-6255,2026-11-28 15:58:36,STR-DMM-01,Al-Othaim Retail Hub,Dammam,26.4085,50.1112,SCO-06,Self-Checkout,Vynamic Self-Service / Smart Vision,11,95.31,0.0,95.31,Cash (Vynamic Cash),Yes,,Normal
+BSK-6256,2026-11-28 16:10:50,STR-AMM-01,Abdali Retail Flagship,Amman,31.96368,35.90859,MOB-16,Mobile Self-Scan,Vynamic Connection Points Retail,3,19.34,0.0,19.34,In-App Payment,Yes,,
+BSK-6257,2026-11-28 16:11:33,STR-AQB-01,Aqaba Gateway Retail,Aqaba,29.5326,35.0048,POS-03,Assisted POS,Vynamic Retail Platform / Engage,17,159.09,15.91,143.18,Contactless Card,Yes,,Normal
+BSK-6258,2026-11-28 16:11:51,STR-AMM-02,Sweifieh Retail Store,Amman,31.95615,35.86719,MOB-19,Mobile Self-Scan,Vynamic Connection Points Retail,13,34.89,0.0,34.89,In-App Payment,Yes,,
+BSK-6259,2026-11-28 16:53:06,STR-IRB-01,Arabella Retail Flagship,Irbid,32.5485,35.8593,SCO-05,Self-Checkout,Vynamic Self-Service / GRx,7,52.14,0.0,52.14,Mobile Wallet,Yes,Produce_Recognized (Tomatoes),Normal
+BSK-6260,2026-11-28 17:49:10,STR-BGW-01,Baghdad Mall Retail Flagship,Baghdad,33.3088,44.3568,POS-02,Assisted POS,Vynamic Retail Platform / Engage,1,6.72,0.0,6.72,Loyalty + Card,Yes,,Normal
+BSK-6261,2026-11-28 18:06:02,STR-DMM-01,Al-Othaim Retail Hub,Dammam,26.4085,50.1112,SCO-02,Self-Checkout,Vynamic Self-Service / Cash,15,64.66,0.0,64.66,Contactless Card,Yes,,Normal
+BSK-6262,2026-11-28 18:17:36,STR-AMM-01,Abdali Retail Flagship,Amman,31.96368,35.90859,SCO-03,Self-Checkout,Vynamic Self-Service / Smart Vision,3,16.66,1.67,14.99,Mobile Wallet,Yes,Age_Verified (Automated),Normal
+BSK-6263,2026-11-28 18:27:55,STR-BGW-01,Baghdad Mall Retail Flagship,Baghdad,33.3088,44.3568,SCO-04,Self-Checkout,Vynamic Self-Service / Cash,2,9.06,0.45,8.61,Contactless Card,Yes,Age_Verified (Automated),Cash Dispenser Fault
+BSK-6264,2026-11-28 18:31:31,STR-AMM-01,Abdali Retail Flagship,Amman,31.96368,35.90859,SCO-03,Self-Checkout,Vynamic Self-Service / Cash,7,27.52,4.13,23.39,Contactless Card,Yes,Age_Verified (Automated),Normal
+BSK-6265,2026-11-28 18:34:30,STR-AMM-02,Sweifieh Retail Store,Amman,31.95615,35.86719,POS-01,Assisted POS,Vynamic Retail Platform / Engage,11,68.97,6.9,62.07,Loyalty + Card,Yes,,Coin Hopper Low
+BSK-6266,2026-11-28 18:39:56,STR-RUH-01,Riyadh Park Retail Flagship,Riyadh,24.7562,46.6305,POS-02,Assisted POS,Vynamic Retail Platform / Engage,18,62.65,0.0,62.65,Loyalty + Card,Yes,,Normal
+BSK-6267,2026-11-28 18:48:13,STR-JED-01,Red Sea Retail Hypermarket,Jeddah,21.6274,39.1109,SCO-01,Self-Checkout,Vynamic Self-Service / GRx,14,56.7,0.0,56.7,Cash (Vynamic Cash),No,,Normal
+BSK-6268,2026-11-28 18:49:16,STR-AMM-02,Sweifieh Retail Store,Amman,31.95615,35.86719,SCO-03,Self-Checkout,Vynamic Self-Service / Cash,18,132.8,13.28,119.52,Contactless Card,Yes,Produce_Recognized (Bananas),Normal
+BSK-6269,2026-11-28 19:02:42,STR-AMM-05,Dabouq Express Mart,Amman,31.9939,35.8229,SCO-01,Self-Checkout,Vynamic Self-Service / GRx,2,9.01,1.35,7.66,Mobile Wallet,Yes,Age_Verified (Automated),Normal
+BSK-6270,2026-11-28 19:41:03,STR-AQB-01,Aqaba Gateway Retail,Aqaba,29.5326,35.0048,POS-05,Assisted POS,Vynamic Retail Platform / Engage,14,119.29,11.93,107.36,Cash (Vynamic Cash),No,,Normal
+BSK-6271,2026-11-28 20:03:34,STR-DMM-01,Al-Othaim Retail Hub,Dammam,26.4085,50.1112,MOB-17,Mobile Self-Scan,Vynamic Connection Points Retail,13,105.47,5.27,100.2,In-App Payment,Yes,,
+BSK-6272,2026-11-28 20:10:57,STR-DMM-01,Al-Othaim Retail Hub,Dammam,26.4085,50.1112,SCO-04,Self-Checkout,Vynamic Self-Service / GRx,7,40.61,0.0,40.61,Loyalty + Card,Yes,,Normal
+BSK-6273,2026-11-28 20:24:32,STR-AMM-05,Dabouq Express Mart,Amman,31.9939,35.8229,POS-05,Assisted POS,Vynamic Retail Platform / Engage,3,14.03,0.0,14.03,Loyalty + Card,Yes,,Normal
+BSK-6274,2026-11-28 20:30:53,STR-RUH-01,Riyadh Park Retail Flagship,Riyadh,24.7562,46.6305,POS-02,Assisted POS,Vynamic Retail Platform / Engage,5,14.79,0.74,14.05,Cash (Vynamic Cash),No,,Normal
+BSK-6275,2026-11-28 22:02:52,STR-AMM-02,Sweifieh Retail Store,Amman,31.95615,35.86719,POS-01,Assisted POS,Vynamic Retail Platform / Engage,7,50.78,0.0,50.78,Contactless Card,Yes,,Normal
+BSK-6276,2026-11-28 22:04:24,STR-AMM-05,Dabouq Express Mart,Amman,31.9939,35.8229,POS-07,Assisted POS,Vynamic Retail Platform / Engage,7,38.63,3.86,34.77,Contactless Card,Yes,,Receipt Printer Paper Low
+BSK-6277,2026-11-28 22:12:48,STR-AMM-03,Taj Retail Hub,Amman,31.9415,35.8881,MOB-13,Mobile Self-Scan,Vynamic Connection Points Retail,16,143.74,7.19,136.55,In-App Payment,Yes,,
+BSK-6278,2026-11-28 22:28:11,STR-DMM-01,Al-Othaim Retail Hub,Dammam,26.4085,50.1112,SCO-01,Self-Checkout,Vynamic Self-Service / Smart Vision,10,53.43,5.34,48.09,Cash (Vynamic Cash),Yes,Age_Verified (Automated),Normal
+BSK-6279,2026-11-28 22:49:24,STR-IRB-01,Arabella Retail Flagship,Irbid,32.5485,35.8593,SCO-05,Self-Checkout,Vynamic Self-Service / Cash,13,105.4,5.27,100.13,Contactless Card,Yes,,Note Recycler Near Full
+BSK-6280,2026-11-28 23:42:23,STR-AMM-02,Sweifieh Retail Store,Amman,31.95615,35.86719,SCO-02,Self-Checkout,Vynamic Self-Service / Smart Vision,14,95.29,0.0,95.29,Cash (Vynamic Cash),Yes,Produce_Recognized (Bananas),Normal
+BSK-6281,2026-11-29 01:21:00,STR-AMM-05,Dabouq Express Mart,Amman,31.9939,35.8229,POS-05,Assisted POS,Vynamic Retail Platform / Engage,10,89.95,0.0,89.95,Loyalty + Card,Yes,,Normal
+BSK-6282,2026-11-29 03:10:30,STR-AMM-04,City Mall Hypermarket,Amman,31.9781,35.8336,SCO-06,Self-Checkout,Vynamic Self-Service / Cash,2,5.09,0.25,4.84,Contactless Card,Yes,,Receipt Printer Paper Low
+BSK-6283,2026-11-29 06:07:45,STR-AMM-03,Taj Retail Hub,Amman,31.9415,35.8881,SCO-03,Self-Checkout,Vynamic Self-Service / Smart Vision,12,85.54,0.0,85.54,Cash (Vynamic Cash),Yes,Scale_Weight_Mismatch,Normal
+BSK-6284,2026-11-29 06:43:51,STR-AMM-02,Sweifieh Retail Store,Amman,31.95615,35.86719,SCO-06,Self-Checkout,Vynamic Self-Service / Smart Vision,14,110.25,16.54,93.71,Loyalty + Card,Yes,,Normal
+BSK-6285,2026-11-29 06:46:53,STR-IRB-01,Arabella Retail Flagship,Irbid,32.5485,35.8593,SCO-05,Self-Checkout,Vynamic Self-Service / GRx,3,21.09,0.0,21.09,Mobile Wallet,Yes,Produce_Recognized (Bananas),Coin Hopper Low
+BSK-6286,2026-11-29 06:48:13,STR-BGW-01,Baghdad Mall Retail Flagship,Baghdad,33.3088,44.3568,SCO-04,Self-Checkout,Vynamic Self-Service / Smart Vision,17,152.97,0.0,152.97,Contactless Card,Yes,,Normal
+BSK-6287,2026-11-29 06:52:28,STR-IRB-01,Arabella Retail Flagship,Irbid,32.5485,35.8593,SCO-02,Self-Checkout,Vynamic Self-Service / Cash,2,7.29,0.0,7.29,Cash (Vynamic Cash),Yes,,Normal
+BSK-6288,2026-11-29 07:36:59,STR-AMM-04,City Mall Hypermarket,Amman,31.9781,35.8336,SCO-05,Self-Checkout,Vynamic Self-Service / Cash,3,17.62,0.88,16.74,Loyalty + Card,Yes,Scale_Weight_Mismatch,Normal
+BSK-6289,2026-11-29 08:29:14,STR-AMM-04,City Mall Hypermarket,Amman,31.9781,35.8336,SCO-05,Self-Checkout,Vynamic Self-Service / Cash,15,75.05,7.5,67.55,Cash (Vynamic Cash),No,Potential_Shrink_Alert (Unscanned Item),Coin Hopper Low
+BSK-6290,2026-11-29 09:23:54,STR-ZAR-01,New Zarqa Hypermarket,Zarqa,32.0852,36.092,MOB-28,Mobile Self-Scan,Vynamic Connection Points Retail,17,118.6,11.86,106.74,In-App Payment,Yes,,
+BSK-6291,2026-11-29 09:44:20,STR-AMM-01,Abdali Retail Flagship,Amman,31.96368,35.90859,MOB-18,Mobile Self-Scan,Vynamic Connection Points Retail,18,107.57,5.38,102.19,In-App Payment,Yes,,
+BSK-6292,2026-11-29 10:47:11,STR-AQB-01,Aqaba Gateway Retail,Aqaba,29.5326,35.0048,MOB-25,Mobile Self-Scan,Vynamic Connection Points Retail,2,18.89,0.94,17.95,In-App Payment,Yes,,
+BSK-6293,2026-11-29 11:03:23,STR-IRB-01,Arabella Retail Flagship,Irbid,32.5485,35.8593,POS-08,Assisted POS,Vynamic Retail Platform / Engage,7,46.98,0.0,46.98,Loyalty + Card,Yes,,Normal
+BSK-6294,2026-11-29 11:05:20,STR-JED-01,Red Sea Retail Hypermarket,Jeddah,21.6274,39.1109,SCO-05,Self-Checkout,Vynamic Self-Service / GRx,4,34.29,3.43,30.86,Contactless Card,Yes,Produce_Recognized (Bananas),Normal
+BSK-6295,2026-11-29 11:35:25,STR-AMM-02,Sweifieh Retail Store,Amman,31.95615,35.86719,SCO-01,Self-Checkout,Vynamic Self-Service / Smart Vision,5,43.32,4.33,38.99,Mobile Wallet,Yes,Produce_Recognized (Bananas),Note Recycler Near Full
+BSK-6296,2026-11-29 11:49:52,STR-JED-01,Red Sea Retail Hypermarket,Jeddah,21.6274,39.1109,SCO-04,Self-Checkout,Vynamic Self-Service / Smart Vision,6,47.12,0.0,47.12,Mobile Wallet,Yes,,Normal
+BSK-6297,2026-11-29 11:50:28,STR-AMM-02,Sweifieh Retail Store,Amman,31.95615,35.86719,SCO-04,Self-Checkout,Vynamic Self-Service / GRx,5,43.29,2.16,41.13,Cash (Vynamic Cash),No,,Normal
+BSK-6298,2026-11-29 13:03:51,STR-RUH-01,Riyadh Park Retail Flagship,Riyadh,24.7562,46.6305,MOB-29,Mobile Self-Scan,Vynamic Connection Points Retail,1,6.91,0.35,6.56,In-App Payment,Yes,,
+BSK-6299,2026-11-29 13:31:32,STR-AMM-05,Dabouq Express Mart,Amman,31.9939,35.8229,POS-02,Assisted POS,Vynamic Retail Platform / Engage,18,68.66,0.0,68.66,Loyalty + Card,Yes,,Normal
+BSK-6300,2026-11-29 13:53:31,STR-AQB-01,Aqaba Gateway Retail,Aqaba,29.5326,35.0048,MOB-25,Mobile Self-Scan,Vynamic Connection Points Retail,17,131.97,0.0,131.97,In-App Payment,Yes,,
+BSK-6301,2026-11-29 14:22:33,STR-AMM-02,Sweifieh Retail Store,Amman,31.95615,35.86719,POS-08,Assisted POS,Vynamic Retail Platform / Engage,17,159.18,7.96,151.22,Loyalty + Card,Yes,,Normal
+BSK-6302,2026-11-29 15:45:39,STR-IRB-01,Arabella Retail Flagship,Irbid,32.5485,35.8593,POS-02,Assisted POS,Vynamic Retail Platform / Engage,9,55.04,2.75,52.29,Contactless Card,Yes,,Normal
+BSK-6303,2026-11-29 15:56:41,STR-AQB-01,Aqaba Gateway Retail,Aqaba,29.5326,35.0048,SCO-02,Self-Checkout,Vynamic Self-Service / Smart Vision,2,11.49,0.0,11.49,Mobile Wallet,Yes,,Normal
+BSK-6304,2026-11-29 15:59:18,STR-ZAR-01,New Zarqa Hypermarket,Zarqa,32.0852,36.092,POS-05,Assisted POS,Vynamic Retail Platform / Engage,17,46.63,6.99,39.64,Contactless Card,Yes,,Normal
+BSK-6305,2026-11-29 16:24:06,STR-AMM-02,Sweifieh Retail Store,Amman,31.95615,35.86719,POS-07,Assisted POS,Vynamic Retail Platform / Engage,8,69.64,6.96,62.68,Cash (Vynamic Cash),No,,Normal
+BSK-6306,2026-11-29 16:57:13,STR-IRB-01,Arabella Retail Flagship,Irbid,32.5485,35.8593,MOB-13,Mobile Self-Scan,Vynamic Connection Points Retail,17,52.72,0.0,52.72,In-App Payment,Yes,,
+BSK-6307,2026-11-29 17:00:46,STR-ZAR-01,New Zarqa Hypermarket,Zarqa,32.0852,36.092,POS-08,Assisted POS,Vynamic Retail Platform / Engage,12,77.57,0.0,77.57,Contactless Card,Yes,,Normal
+BSK-6308,2026-11-29 17:02:14,STR-AQB-01,Aqaba Gateway Retail,Aqaba,29.5326,35.0048,SCO-06,Self-Checkout,Vynamic Self-Service / GRx,17,60.33,6.03,54.3,Mobile Wallet,Yes,Produce_Recognized (Bananas),Normal
+BSK-6309,2026-11-29 17:37:39,STR-AMM-02,Sweifieh Retail Store,Amman,31.95615,35.86719,SCO-01,Self-Checkout,Vynamic Self-Service / GRx,11,100.21,0.0,100.21,Mobile Wallet,Yes,,Normal
+BSK-6310,2026-11-29 17:51:51,STR-BGW-01,Baghdad Mall Retail Flagship,Baghdad,33.3088,44.3568,SCO-02,Self-Checkout,Vynamic Self-Service / Cash,4,19.33,2.9,16.43,Contactless Card,Yes,Age_Verified (Automated),Cash Dispenser Fault
+BSK-6311,2026-11-29 18:12:36,STR-AQB-01,Aqaba Gateway Retail,Aqaba,29.5326,35.0048,POS-01,Assisted POS,Vynamic Retail Platform / Engage,1,9.17,1.38,7.79,Contactless Card,Yes,,Coin Hopper Low
+BSK-6312,2026-11-29 18:36:47,STR-AMM-03,Taj Retail Hub,Amman,31.9415,35.8881,SCO-06,Self-Checkout,Vynamic Self-Service / GRx,2,9.99,1.0,8.99,Contactless Card,Yes,Age_Verified (Automated),Normal
+BSK-6313,2026-11-29 19:03:36,STR-ZAR-01,New Zarqa Hypermarket,Zarqa,32.0852,36.092,SCO-05,Self-Checkout,Vynamic Self-Service / Cash,7,54.71,8.21,46.5,Contactless Card,Yes,Potential_Shrink_Alert (Unscanned Item),Normal
+BSK-6314,2026-11-29 19:31:50,STR-DMM-01,Al-Othaim Retail Hub,Dammam,26.4085,50.1112,SCO-06,Self-Checkout,Vynamic Self-Service / GRx,15,130.63,13.06,117.57,Mobile Wallet,Yes,Produce_Recognized (Tomatoes),Normal
+BSK-6315,2026-11-29 20:09:20,STR-AMM-01,Abdali Retail Flagship,Amman,31.96368,35.90859,SCO-01,Self-Checkout,Vynamic Self-Service / GRx,3,24.94,1.25,23.69,Cash (Vynamic Cash),No,,Normal
+BSK-6316,2026-11-29 22:09:28,STR-AMM-04,City Mall Hypermarket,Amman,31.9781,35.8336,SCO-03,Self-Checkout,Vynamic Self-Service / GRx,7,63.6,0.0,63.6,Cash (Vynamic Cash),No,Produce_Recognized (Tomatoes),Coin Hopper Low
+BSK-6317,2026-11-29 22:32:05,STR-AMM-04,City Mall Hypermarket,Amman,31.9781,35.8336,SCO-06,Self-Checkout,Vynamic Self-Service / Smart Vision,6,29.27,4.39,24.88,Mobile Wallet,Yes,Scale_Weight_Mismatch,Cash Dispenser Fault
+BSK-6318,2026-11-29 23:52:34,STR-DMM-01,Al-Othaim Retail Hub,Dammam,26.4085,50.1112,SCO-04,Self-Checkout,Vynamic Self-Service / Smart Vision,7,29.8,0.0,29.8,Cash (Vynamic Cash),Yes,Scale_Weight_Mismatch,Normal
+BSK-6319,2026-11-30 00:33:06,STR-AMM-03,Taj Retail Hub,Amman,31.9415,35.8881,SCO-04,Self-Checkout,Vynamic Self-Service / Cash,6,30.65,0.0,30.65,Contactless Card,Yes,Produce_Recognized (Bananas),Normal
+BSK-6320,2026-11-30 00:41:44,STR-AMM-01,Abdali Retail Flagship,Amman,31.96368,35.90859,POS-04,Assisted POS,Vynamic Retail Platform / Engage,2,16.32,2.45,13.87,Contactless Card,Yes,,Normal
+BSK-6321,2026-11-30 05:00:45,STR-AMM-04,City Mall Hypermarket,Amman,31.9781,35.8336,MOB-22,Mobile Self-Scan,Vynamic Connection Points Retail,5,45.29,0.0,45.29,In-App Payment,Yes,,
+BSK-6322,2026-11-30 07:00:00,STR-AMM-03,Taj Retail Hub,Amman,31.9415,35.8881,SCO-04,Self-Checkout,Vynamic Self-Service / Cash,11,39.15,3.92,35.23,Loyalty + Card,Yes,Produce_Recognized (Tomatoes),Normal
+BSK-6323,2026-11-30 07:00:00,STR-ZAR-01,New Zarqa Hypermarket,Zarqa,32.0852,36.092,POS-01,Assisted POS,Vynamic Retail Platform / Engage,11,79.63,0.0,79.63,Loyalty + Card,Yes,,Normal
+BSK-6324,2026-11-30 07:20:23,STR-RUH-01,Riyadh Park Retail Flagship,Riyadh,24.7562,46.6305,SCO-04,Self-Checkout,Vynamic Self-Service / Smart Vision,6,45.82,0.0,45.82,Cash (Vynamic Cash),No,,Scanner Optical Fault
+BSK-6325,2026-11-30 07:59:10,STR-AMM-05,Dabouq Express Mart,Amman,31.9939,35.8229,POS-02,Assisted POS,Vynamic Retail Platform / Engage,12,90.53,13.58,76.95,Contactless Card,Yes,,Normal
+BSK-6326,2026-11-30 09:23:43,STR-IRB-01,Arabella Retail Flagship,Irbid,32.5485,35.8593,MOB-29,Mobile Self-Scan,Vynamic Connection Points Retail,11,99.4,4.97,94.43,In-App Payment,Yes,,

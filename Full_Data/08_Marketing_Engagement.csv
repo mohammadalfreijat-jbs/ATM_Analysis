@@ -1,0 +1,409 @@
+Interaction_ID,Timestamp_UTC,Terminal_ID,Site_Location,City,Latitude,Longitude,Channel,Customer_Segment,Campaign_ID,Campaign_Name,Offer_Type,Impression_Flag,Customer_Action,Dwell_Time_Sec,Estimated_Lead_Value
+MKT-3001,2026-11-23 08:01:20,ATM-AMM-001,Abdali Mall - Gate 2,Amman,31.96368,35.90859,ATM Screen,Affluent Banking,CMP-2026-Q4-01,Platinum Credit Card Pre-Approval,1-Click Callback,1,Callback_Requested,14,150
+MKT-3002,2026-11-23 08:04:55,ATM-AMM-002,Shmeisani Main Branch,Amman,31.97333,35.9008,ATM Screen,SME Business,CMP-2026-Q4-02,Zero-Fee Merchant POS Bundle,QR Code Offer,1,QR_Scanned,19,220
+MKT-3003,2026-11-23 08:09:10,ATM-AMM-001,Abdali Mall - Gate 2,Amman,31.96368,35.90859,ATM Screen,Non-Customer (Off-Us),CMP-2026-Q4-03,Open Digital Account in 3 Mins,QR Code Offer,1,Ignored,4,0
+MKT-3004,2026-11-23 08:19:58,ATM-AMM-004,Sweifieh Galleria,Amman,31.95615,35.86719,ATM Screen,Youth Digital,CMP-2026-Q4-04,Cashback on Instant Transfers,In-Screen Promo,1,Accepted,11,45
+MKT-3005,2026-11-23 08:47:42,ATM-AMM-002,Shmeisani Main Branch,Amman,31.97333,35.9008,ATM Receipt,Mass Retail,CMP-2026-Q4-05,Personal Loan Winter Rate,Printed Coupon,1,Declined,6,0
+MKT-3006,2026-11-23 08:52:51,ATM-AQB-001,Aqaba Marina Plaza (Tala Bay),Aqaba,29.40803,34.97866,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,QR_Scanned,16,120
+MKT-3007,2026-11-23 09:08:59,ATM-AMM-005,Jabal Amman Branch,Amman,31.95071,35.92147,ATM Screen,Mass Retail,CMP-2026-Q4-07,Auto-Pay Utility Bills Setup,1-Click Opt-In,1,Accepted,12,30
+MKT-3008,2026-11-23 09:24:25,ATM-AMM-004,Sweifieh Galleria,Amman,31.95615,35.86719,ATM Screen,Affluent Banking,CMP-2026-Q4-01,Platinum Credit Card Pre-Approval,1-Click Callback,1,Callback_Requested,17,150
+MKT-3009,2026-11-23 11:50:59,ATM-ISU-001,Sulaymaniyah Salim Street Hub,Sulaymaniyah,35.565,45.4329,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Ignored,5,0
+MKT-3010,2026-11-23 12:58:54,ATM-AMM-014,Rainbow Street - First Circle,Amman,31.95085,35.9259,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,QR_Scanned,15,120
+MKT-3011,2026-11-23 13:51:41,ATM-ZAR-004,Al-Russeifa Main Commercial St.,Zarqa,32.0178,36.0462,ATM Screen,Non-Customer (Off-Us),CMP-2026-Q4-03,Open Digital Account in 3 Mins,QR Code Offer,1,Ignored,8,0
+MKT-3012,2026-11-23 13:57:58,ATM-IRB-001,Irbid University St.,Irbid,32.53766,35.85524,ATM Screen,SME Business,CMP-2026-Q4-02,Zero-Fee Merchant POS Bundle,QR Code Offer,1,Ignored,5,0
+MKT-3013,2026-11-23 14:56:10,ATM-NBS-002,Rafidia Main Street Branch,Nablus,32.2268,35.2365,ATM Receipt,Mass Retail,CMP-2026-Q4-05,Personal Loan Winter Rate,Printed Coupon,1,Ignored,6,0
+MKT-3014,2026-11-23 16:01:47,ATM-AQB-002,Ayla Oasis Marina Village,Aqaba,29.5468,34.9852,ATM Screen,Affluent Banking,CMP-2026-Q4-01,Platinum Credit Card Pre-Approval,1-Click Callback,1,QR_Scanned,22,150
+MKT-3015,2026-11-23 16:10:19,ATM-AMM-009,Abdoun Circle Plaza,Amman,31.9429,35.8832,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Callback_Requested,14,120
+MKT-3016,2026-11-23 16:23:02,ATM-AMM-019,King Hussein Business Park - Bldg 4,Amman,31.9718,35.8339,ATM Screen,Affluent Banking,CMP-2026-Q4-01,Platinum Credit Card Pre-Approval,1-Click Callback,1,Accepted,14,150
+MKT-3017,2026-11-23 16:23:40,ATM-AMM-011,Khalda Main St. Branch,Amman,31.9889,35.8442,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Accepted,22,120
+MKT-3018,2026-11-23 18:07:10,ATM-ZAR-001,Zarqa City Center,Zarqa,32.07275,36.08796,ATM Receipt,Mass Retail,CMP-2026-Q4-05,Personal Loan Winter Rate,Printed Coupon,1,Callback_Requested,14,95
+MKT-3019,2026-11-23 19:54:17,ATM-AMM-002,Shmeisani Main Branch,Amman,31.97333,35.9008,ATM Screen,Affluent Banking,CMP-2026-Q4-01,Platinum Credit Card Pre-Approval,1-Click Callback,1,Ignored,5,0
+MKT-3020,2026-11-23 20:00:54,ATM-AQB-003,Aqaba Gateway Mall,Aqaba,29.5321,35.0042,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,QR_Scanned,10,120
+MKT-3021,2026-11-23 20:07:53,ATM-EBL-002,Family Mall - Main Atrium,Erbil,36.1852,44.051,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Accepted,21,120
+MKT-3022,2026-11-23 20:09:55,ATM-JED-002,Mall of Arabia - East Wing,Jeddah,21.6327,39.1563,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Declined,6,0
+MKT-3023,2026-11-23 20:49:59,ATM-AMM-021,Queen Alia Airport T1 - Arrivals,Amman,31.72295,35.99355,ATM Receipt,Mass Retail,CMP-2026-Q4-05,Personal Loan Winter Rate,Printed Coupon,1,Ignored,5,0
+MKT-3024,2026-11-23 21:41:18,ATM-JED-003,King Abdulaziz Intl Airport T1,Jeddah,21.6796,39.1565,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Ignored,5,0
+MKT-3025,2026-11-23 23:34:42,ATM-JED-002,Mall of Arabia - East Wing,Jeddah,21.6327,39.1563,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,QR_Scanned,23,120
+MKT-3026,2026-11-24 02:12:25,ATM-AMM-015,Downtown Al-Balad - King Talal St.,Amman,31.9522,35.9348,ATM Screen,Non-Customer (Off-Us),CMP-2026-Q4-03,Open Digital Account in 3 Mins,QR Code Offer,1,Callback_Requested,12,85
+MKT-3027,2026-11-24 06:24:18,ATM-JED-001,Red Sea Mall - Main Entrance,Jeddah,21.6274,39.1109,ATM Screen,Affluent Banking,CMP-2026-Q4-01,Platinum Credit Card Pre-Approval,1-Click Callback,1,QR_Scanned,21,150
+MKT-3028,2026-11-24 07:46:02,ATM-RAM-001,Al-Manara Square Flagship,Ramallah,31.9044,35.2035,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Ignored,8,0
+MKT-3029,2026-11-24 08:40:24,ATM-IRB-004,JUST Campus - Engineering Plaza,Irbid,32.495,35.9912,ATM Screen,Non-Customer (Off-Us),CMP-2026-Q4-03,Open Digital Account in 3 Mins,QR Code Offer,1,Ignored,4,0
+MKT-3030,2026-11-24 11:12:32,ATM-MAD-001,Madaba Mosaic Visitor Plaza,Madaba,31.7192,35.7956,ATM Screen,Youth Digital,CMP-2026-Q4-04,Cashback on Instant Transfers,In-Screen Promo,1,Accepted,16,45
+MKT-3031,2026-11-24 11:12:46,ATM-AMM-001,Abdali Mall - Gate 2,Amman,31.96368,35.90859,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Accepted,22,120
+MKT-3032,2026-11-24 11:23:43,ATM-ZAR-001,Zarqa City Center,Zarqa,32.07275,36.08796,ATM Receipt,Mass Retail,CMP-2026-Q4-05,Personal Loan Winter Rate,Printed Coupon,1,Ignored,3,0
+MKT-3033,2026-11-24 11:26:40,ATM-AMM-013,University of Jordan - Main Gate,Amman,32.0112,35.8721,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Ignored,4,0
+MKT-3034,2026-11-24 11:44:53,ATM-ZAR-003,New Zarqa - 36th Street Plaza,Zarqa,32.0845,36.0912,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Ignored,4,0
+MKT-3035,2026-11-24 12:25:41,ATM-BGW-007,Al-Yarmouk Plaza Branch,Baghdad,33.301,44.347,ATM Screen,Non-Customer (Off-Us),CMP-2026-Q4-03,Open Digital Account in 3 Mins,QR Code Offer,1,Accepted,10,85
+MKT-3036,2026-11-24 13:17:56,ATM-AMM-008,City Mall - West Entrance,Amman,31.97845,35.83312,ATM Screen,Affluent Banking,CMP-2026-Q4-01,Platinum Credit Card Pre-Approval,1-Click Callback,1,Ignored,8,0
+MKT-3037,2026-11-24 13:38:59,ATM-AMM-003,Mecca Mall - Ground,Amman,31.97788,35.8437,ATM Screen,Affluent Banking,CMP-2026-Q4-01,Platinum Credit Card Pre-Approval,1-Click Callback,1,Ignored,6,0
+MKT-3038,2026-11-24 14:03:27,ATM-MKH-001,Makkah Mall - Central Concourse,Makkah,21.3891,39.8732,ATM Screen,Mass Retail,CMP-2026-Q4-07,Auto-Pay Utility Bills Setup,1-Click Opt-In,1,Ignored,6,0
+MKT-3039,2026-11-24 14:18:22,ATM-NBS-002,Rafidia Main Street Branch,Nablus,32.2268,35.2365,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,QR_Scanned,16,120
+MKT-3040,2026-11-24 14:30:01,ATM-AMM-006,Queen Alia Airport T1,Amman,31.7226,35.9932,ATM Screen,SME Business,CMP-2026-Q4-02,Zero-Fee Merchant POS Bundle,QR Code Offer,1,Callback_Requested,14,220
+MKT-3041,2026-11-24 14:50:17,ATM-BGW-003,Karrada In - Commercial St.,Baghdad,33.303,44.426,ATM Screen,Mass Retail,CMP-2026-Q4-07,Auto-Pay Utility Bills Setup,1-Click Opt-In,1,Accepted,18,30
+MKT-3042,2026-11-24 15:02:13,ATM-AMM-022,Sports City - Gate 3,Amman,31.9839,35.9021,ATM Screen,Mass Retail,CMP-2026-Q4-07,Auto-Pay Utility Bills Setup,1-Click Opt-In,1,Accepted,23,30
+MKT-3043,2026-11-24 15:12:28,ATM-BGW-002,Al-Mansour Main Branch,Baghdad,33.3145,44.342,ATM Screen,Non-Customer (Off-Us),CMP-2026-Q4-03,Open Digital Account in 3 Mins,QR Code Offer,1,Accepted,23,85
+MKT-3044,2026-11-24 15:23:17,ATM-BGW-004,Al-Jadriya University Blvd,Baghdad,33.285,44.382,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Callback_Requested,14,120
+MKT-3045,2026-11-24 15:48:47,ATM-JED-004,Al-Hamra Corniche Branch,Jeddah,21.5169,39.1601,ATM Receipt,Mass Retail,CMP-2026-Q4-05,Personal Loan Winter Rate,Printed Coupon,1,Declined,5,0
+MKT-3046,2026-11-24 15:53:06,ATM-RUH-006,Diplomatic Quarter Plaza,Riyadh,24.6776,46.6258,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Callback_Requested,11,120
+MKT-3047,2026-11-24 16:34:16,ATM-AQB-004,King Hussein Intl Airport Terminal,Aqaba,29.6116,35.0181,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Declined,7,0
+MKT-3048,2026-11-24 17:37:06,ATM-BSR-002,Al-Ashar Corniche Branch,Basra,30.515,47.842,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Accepted,12,120
+MKT-3049,2026-11-24 18:33:47,ATM-OSM-001,Mosul University Commercial Gate,Mosul,36.3489,43.1577,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,QR_Scanned,20,120
+MKT-3050,2026-11-24 19:02:03,ATM-DMM-002,King Fahd Intl Airport Arrivals,Dammam,26.4712,49.7979,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,QR_Scanned,23,120
+MKT-3051,2026-11-24 20:19:36,ATM-AQB-004,King Hussein Intl Airport Terminal,Aqaba,29.6116,35.0181,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Ignored,8,0
+MKT-3052,2026-11-24 20:38:10,ATM-BTH-002,Al-Mahd Commercial Street,Bethlehem,31.7112,35.1985,ATM Screen,Youth Digital,CMP-2026-Q4-04,Cashback on Instant Transfers,In-Screen Promo,1,Declined,4,0
+MKT-3053,2026-11-24 21:14:59,ATM-RUH-001,KAFD Financial Plaza Tower 2,Riyadh,24.7648,46.6406,ATM Screen,Mass Retail,CMP-2026-Q4-07,Auto-Pay Utility Bills Setup,1-Click Opt-In,1,QR_Scanned,21,30
+MKT-3054,2026-11-24 23:52:52,ATM-RUH-001,KAFD Financial Plaza Tower 2,Riyadh,24.7648,46.6406,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,QR_Scanned,14,120
+MKT-3055,2026-11-24 23:58:36,ATM-EBL-001,Empire World Business Center,Erbil,36.1985,43.972,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Ignored,4,0
+MKT-3056,2026-11-25 00:38:18,ATM-JED-005,Jeddah Tahlia Commercial Plaza,Jeddah,21.5582,39.1674,ATM Screen,Youth Digital,CMP-2026-Q4-04,Cashback on Instant Transfers,In-Screen Promo,1,Ignored,4,0
+MKT-3057,2026-11-25 01:16:37,ATM-AMM-007,Taj Mall - Main Atrium,Amman,31.9412,35.8878,ATM Screen,Non-Customer (Off-Us),CMP-2026-Q4-03,Open Digital Account in 3 Mins,QR Code Offer,1,Declined,5,0
+MKT-3058,2026-11-25 08:12:04,ATM-BGW-005,Baghdad Intl Airport Terminal,Baghdad,33.2625,44.2346,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Ignored,5,0
+MKT-3059,2026-11-25 08:12:40,ATM-RAM-002,Al-Masyoun Financial District,Ramallah,31.8985,35.1972,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Callback_Requested,11,120
+MKT-3060,2026-11-25 08:30:35,ATM-BTH-001,Manger Square Visitor Plaza,Bethlehem,31.7045,35.2072,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Ignored,4,0
+MKT-3061,2026-11-25 08:44:34,ATM-AMM-013,University of Jordan - Main Gate,Amman,32.0112,35.8721,ATM Screen,Mass Retail,CMP-2026-Q4-07,Auto-Pay Utility Bills Setup,1-Click Opt-In,1,Ignored,6,0
+MKT-3062,2026-11-25 08:51:57,ATM-ZAR-002,Hashemite University - Main Gate,Zarqa,32.1032,36.1834,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Ignored,7,0
+MKT-3063,2026-11-25 09:44:42,ATM-RUH-002,Kingdom Centre - Olaya Atrium,Riyadh,24.7114,46.6744,ATM Screen,Non-Customer (Off-Us),CMP-2026-Q4-03,Open Digital Account in 3 Mins,QR Code Offer,1,Ignored,8,0
+MKT-3064,2026-11-25 09:51:36,ATM-NBS-003,An-Najah University Gate,Nablus,32.2279,35.2218,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Callback_Requested,23,120
+MKT-3065,2026-11-25 10:06:22,ATM-AMM-002,Shmeisani Main Branch,Amman,31.97333,35.9008,ATM Screen,Mass Retail,CMP-2026-Q4-07,Auto-Pay Utility Bills Setup,1-Click Opt-In,1,Accepted,23,30
+MKT-3066,2026-11-25 10:21:35,ATM-JNN-001,Jenin Commercial Square,Jenin,32.4607,35.3005,ATM Screen,Affluent Banking,CMP-2026-Q4-01,Platinum Credit Card Pre-Approval,1-Click Callback,1,Ignored,8,0
+MKT-3067,2026-11-25 10:46:37,ATM-JED-004,Al-Hamra Corniche Branch,Jeddah,21.5169,39.1601,ATM Screen,SME Business,CMP-2026-Q4-02,Zero-Fee Merchant POS Bundle,QR Code Offer,1,Accepted,23,220
+MKT-3068,2026-11-25 10:58:16,ATM-AMM-018,Gardens Street - Wasfi Al-Tal,Amman,31.9812,35.8825,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Accepted,17,120
+MKT-3069,2026-11-25 12:45:30,ATM-JED-002,Mall of Arabia - East Wing,Jeddah,21.6327,39.1563,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Ignored,7,0
+MKT-3070,2026-11-25 13:06:17,ATM-AMM-023,Marj Al-Hamam - Dallah Circle,Amman,31.9035,35.8471,ATM Screen,Mass Retail,CMP-2026-Q4-07,Auto-Pay Utility Bills Setup,1-Click Opt-In,1,Ignored,7,0
+MKT-3071,2026-11-25 13:09:18,ATM-AMM-003,Mecca Mall - Ground,Amman,31.97788,35.8437,ATM Screen,Affluent Banking,CMP-2026-Q4-01,Platinum Credit Card Pre-Approval,1-Click Callback,1,Declined,4,0
+MKT-3072,2026-11-25 13:58:49,ATM-ZAR-005,Zarqa Free Zone Gate 2,Zarqa,32.1421,36.1618,ATM Screen,SME Business,CMP-2026-Q4-02,Zero-Fee Merchant POS Bundle,QR Code Offer,1,Ignored,3,0
+MKT-3073,2026-11-25 13:59:57,ATM-IRB-007,Al-Ramtha Border Commercial Hub,Irbid,32.5591,36.0085,ATM Screen,Youth Digital,CMP-2026-Q4-04,Cashback on Instant Transfers,In-Screen Promo,1,Ignored,7,0
+MKT-3074,2026-11-25 15:30:56,ATM-AMM-024,Sahab Industrial Estate - Gate 1,Amman,31.8692,36.0085,ATM Screen,Non-Customer (Off-Us),CMP-2026-Q4-03,Open Digital Account in 3 Mins,QR Code Offer,1,Ignored,3,0
+MKT-3075,2026-11-25 16:43:24,ATM-AMM-023,Marj Al-Hamam - Dallah Circle,Amman,31.9035,35.8471,ATM Screen,Mass Retail,CMP-2026-Q4-07,Auto-Pay Utility Bills Setup,1-Click Opt-In,1,Declined,7,0
+MKT-3076,2026-11-25 16:55:28,ATM-EBL-004,Erbil Intl Airport Arrivals,Erbil,36.2376,43.9632,ATM Receipt,Mass Retail,CMP-2026-Q4-05,Personal Loan Winter Rate,Printed Coupon,1,Declined,4,0
+MKT-3077,2026-11-25 17:53:08,ATM-RUH-005,Granada Mall - Ground Level,Riyadh,24.7811,46.7295,ATM Screen,Affluent Banking,CMP-2026-Q4-01,Platinum Credit Card Pre-Approval,1-Click Callback,1,Accepted,17,150
+MKT-3078,2026-11-25 17:55:56,ATM-AMM-020,Al-Abdali Boulevard - East Walk,Amman,31.9649,35.9071,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Ignored,8,0
+MKT-3079,2026-11-25 18:27:31,ATM-BSR-001,Basra Times Square Mall,Basra,30.502,47.826,ATM Screen,Affluent Banking,CMP-2026-Q4-01,Platinum Credit Card Pre-Approval,1-Click Callback,1,QR_Scanned,18,150
+MKT-3080,2026-11-25 19:16:24,ATM-MKH-001,Makkah Mall - Central Concourse,Makkah,21.3891,39.8732,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Accepted,15,120
+MKT-3081,2026-11-25 20:40:09,ATM-ZAR-004,Al-Russeifa Main Commercial St.,Zarqa,32.0178,36.0462,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Declined,5,0
+MKT-3082,2026-11-25 20:42:45,ATM-AMM-016,Fifth Circle Financial District,Amman,31.9569,35.8801,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Ignored,8,0
+MKT-3083,2026-11-25 22:31:25,ATM-AMM-002,Shmeisani Main Branch,Amman,31.97333,35.9008,ATM Screen,Non-Customer (Off-Us),CMP-2026-Q4-03,Open Digital Account in 3 Mins,QR Code Offer,1,Declined,3,0
+MKT-3084,2026-11-25 22:32:17,ATM-ZAR-003,New Zarqa - 36th Street Plaza,Zarqa,32.0845,36.0912,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Declined,8,0
+MKT-3085,2026-11-26 01:41:28,ATM-EBL-001,Empire World Business Center,Erbil,36.1985,43.972,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,QR_Scanned,23,120
+MKT-3086,2026-11-26 04:48:33,ATM-BGW-001,Baghdad Mall - Al-Harthiya,Baghdad,33.3088,44.3568,ATM Screen,Affluent Banking,CMP-2026-Q4-01,Platinum Credit Card Pre-Approval,1-Click Callback,1,Declined,5,0
+MKT-3087,2026-11-26 06:00:02,ATM-RUH-006,Diplomatic Quarter Plaza,Riyadh,24.6776,46.6258,ATM Receipt,Mass Retail,CMP-2026-Q4-05,Personal Loan Winter Rate,Printed Coupon,1,Ignored,6,0
+MKT-3088,2026-11-26 07:09:59,ATM-BGW-002,Al-Mansour Main Branch,Baghdad,33.3145,44.342,ATM Screen,Affluent Banking,CMP-2026-Q4-01,Platinum Credit Card Pre-Approval,1-Click Callback,1,Ignored,8,0
+MKT-3089,2026-11-26 07:18:51,ATM-BGW-005,Baghdad Intl Airport Terminal,Baghdad,33.2625,44.2346,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Accepted,11,120
+MKT-3090,2026-11-26 07:21:19,ATM-AMM-009,Abdoun Circle Plaza,Amman,31.9429,35.8832,ATM Screen,Mass Retail,CMP-2026-Q4-07,Auto-Pay Utility Bills Setup,1-Click Opt-In,1,Accepted,12,30
+MKT-3091,2026-11-26 07:34:57,ATM-BSR-001,Basra Times Square Mall,Basra,30.502,47.826,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Callback_Requested,21,120
+MKT-3092,2026-11-26 07:47:22,ATM-EBL-001,Empire World Business Center,Erbil,36.1985,43.972,ATM Screen,Youth Digital,CMP-2026-Q4-04,Cashback on Instant Transfers,In-Screen Promo,1,Ignored,7,0
+MKT-3093,2026-11-26 08:08:10,ATM-BGW-005,Baghdad Intl Airport Terminal,Baghdad,33.2625,44.2346,ATM Screen,Non-Customer (Off-Us),CMP-2026-Q4-03,Open Digital Account in 3 Mins,QR Code Offer,1,Ignored,8,0
+MKT-3094,2026-11-26 08:13:27,ATM-ZAR-001,Zarqa City Center,Zarqa,32.07275,36.08796,ATM Screen,Affluent Banking,CMP-2026-Q4-01,Platinum Credit Card Pre-Approval,1-Click Callback,1,Callback_Requested,17,150
+MKT-3095,2026-11-26 08:40:05,ATM-AMM-012,Tla'a Al-Ali Medical Plaza,Amman,31.9841,35.8655,ATM Screen,Non-Customer (Off-Us),CMP-2026-Q4-03,Open Digital Account in 3 Mins,QR Code Offer,1,QR_Scanned,17,85
+MKT-3096,2026-11-26 08:42:29,ATM-MKH-001,Makkah Mall - Central Concourse,Makkah,21.3891,39.8732,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Accepted,13,120
+MKT-3097,2026-11-26 09:21:12,ATM-HBN-002,Hebron University Commercial Gate,Hebron,31.5458,35.0865,ATM Screen,Affluent Banking,CMP-2026-Q4-01,Platinum Credit Card Pre-Approval,1-Click Callback,1,QR_Scanned,23,150
+MKT-3098,2026-11-26 09:31:30,ATM-BSR-001,Basra Times Square Mall,Basra,30.502,47.826,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Ignored,5,0
+MKT-3099,2026-11-26 09:56:11,ATM-JED-004,Al-Hamra Corniche Branch,Jeddah,21.5169,39.1601,ATM Screen,Affluent Banking,CMP-2026-Q4-01,Platinum Credit Card Pre-Approval,1-Click Callback,1,Declined,6,0
+MKT-3100,2026-11-26 10:03:25,ATM-AMM-001,Abdali Mall - Gate 2,Amman,31.96368,35.90859,ATM Screen,Youth Digital,CMP-2026-Q4-04,Cashback on Instant Transfers,In-Screen Promo,1,Declined,5,0
+MKT-3101,2026-11-26 10:38:35,ATM-AMM-023,Marj Al-Hamam - Dallah Circle,Amman,31.9035,35.8471,ATM Screen,Non-Customer (Off-Us),CMP-2026-Q4-03,Open Digital Account in 3 Mins,QR Code Offer,1,Ignored,8,0
+MKT-3102,2026-11-26 10:39:34,ATM-AMM-012,Tla'a Al-Ali Medical Plaza,Amman,31.9841,35.8655,ATM Screen,Youth Digital,CMP-2026-Q4-04,Cashback on Instant Transfers,In-Screen Promo,1,QR_Scanned,11,45
+MKT-3103,2026-11-26 11:01:39,ATM-BGW-004,Al-Jadriya University Blvd,Baghdad,33.285,44.382,ATM Screen,Non-Customer (Off-Us),CMP-2026-Q4-03,Open Digital Account in 3 Mins,QR Code Offer,1,Declined,5,0
+MKT-3104,2026-11-26 11:09:00,ATM-AMM-008,City Mall - West Entrance,Amman,31.97845,35.83312,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Callback_Requested,19,120
+MKT-3105,2026-11-26 12:04:52,ATM-KHB-002,Al-Khobar Corniche Walk,Al-Khobar,26.2925,50.2192,ATM Screen,Mass Retail,CMP-2026-Q4-07,Auto-Pay Utility Bills Setup,1-Click Opt-In,1,Ignored,5,0
+MKT-3106,2026-11-26 12:29:10,ATM-KHB-001,Al-Rashid Mall Al-Khobar,Al-Khobar,26.2886,50.1714,ATM Screen,Mass Retail,CMP-2026-Q4-07,Auto-Pay Utility Bills Setup,1-Click Opt-In,1,Declined,3,0
+MKT-3107,2026-11-26 12:29:24,ATM-DMM-003,Dammam Corniche Business Hub,Dammam,26.4578,50.1195,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Accepted,16,120
+MKT-3108,2026-11-26 12:40:01,ATM-IRB-006,Wasfi Al-Tal Square Branch,Irbid,32.5562,35.8481,ATM Screen,Affluent Banking,CMP-2026-Q4-01,Platinum Credit Card Pre-Approval,1-Click Callback,1,QR_Scanned,12,150
+MKT-3109,2026-11-26 13:51:13,ATM-AMM-003,Mecca Mall - Ground,Amman,31.97788,35.8437,ATM Receipt,Mass Retail,CMP-2026-Q4-05,Personal Loan Winter Rate,Printed Coupon,1,Callback_Requested,15,95
+MKT-3110,2026-11-26 14:00:01,ATM-RUH-006,Diplomatic Quarter Plaza,Riyadh,24.6776,46.6258,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,QR_Scanned,12,120
+MKT-3111,2026-11-26 14:04:55,ATM-BGW-005,Baghdad Intl Airport Terminal,Baghdad,33.2625,44.2346,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Declined,6,0
+MKT-3112,2026-11-26 14:11:43,ATM-NBS-002,Rafidia Main Street Branch,Nablus,32.2268,35.2365,ATM Screen,SME Business,CMP-2026-Q4-02,Zero-Fee Merchant POS Bundle,QR Code Offer,1,Accepted,14,220
+MKT-3113,2026-11-26 14:23:00,ATM-IRB-001,Irbid University St.,Irbid,32.53766,35.85524,ATM Screen,Mass Retail,CMP-2026-Q4-07,Auto-Pay Utility Bills Setup,1-Click Opt-In,1,Declined,6,0
+MKT-3114,2026-11-26 14:37:34,ATM-AMM-010,Dabouq Village Center,Amman,31.9935,35.8224,ATM Receipt,Mass Retail,CMP-2026-Q4-05,Personal Loan Winter Rate,Printed Coupon,1,QR_Scanned,10,95
+MKT-3115,2026-11-26 14:49:56,ATM-ZAR-004,Al-Russeifa Main Commercial St.,Zarqa,32.0178,36.0462,ATM Screen,Affluent Banking,CMP-2026-Q4-01,Platinum Credit Card Pre-Approval,1-Click Callback,1,Declined,8,0
+MKT-3116,2026-11-26 14:59:32,ATM-AQB-002,Ayla Oasis Marina Village,Aqaba,29.5468,34.9852,ATM Receipt,Mass Retail,CMP-2026-Q4-05,Personal Loan Winter Rate,Printed Coupon,1,Ignored,8,0
+MKT-3117,2026-11-26 15:03:25,ATM-AMM-024,Sahab Industrial Estate - Gate 1,Amman,31.8692,36.0085,ATM Screen,Affluent Banking,CMP-2026-Q4-01,Platinum Credit Card Pre-Approval,1-Click Callback,1,Declined,8,0
+MKT-3118,2026-11-26 15:30:40,ATM-BGW-001,Baghdad Mall - Al-Harthiya,Baghdad,33.3088,44.3568,ATM Receipt,Mass Retail,CMP-2026-Q4-05,Personal Loan Winter Rate,Printed Coupon,1,Ignored,7,0
+MKT-3119,2026-11-26 15:35:23,ATM-AMM-015,Downtown Al-Balad - King Talal St.,Amman,31.9522,35.9348,ATM Screen,Non-Customer (Off-Us),CMP-2026-Q4-03,Open Digital Account in 3 Mins,QR Code Offer,1,QR_Scanned,10,85
+MKT-3120,2026-11-26 15:37:32,ATM-RUH-003,Riyadh Park Mall - North Gate,Riyadh,24.7562,46.6305,ATM Screen,Affluent Banking,CMP-2026-Q4-01,Platinum Credit Card Pre-Approval,1-Click Callback,1,QR_Scanned,12,150
+MKT-3121,2026-11-26 15:38:05,ATM-RAM-002,Al-Masyoun Financial District,Ramallah,31.8985,35.1972,ATM Screen,Affluent Banking,CMP-2026-Q4-01,Platinum Credit Card Pre-Approval,1-Click Callback,1,Callback_Requested,19,150
+MKT-3122,2026-11-26 16:12:18,ATM-IRB-006,Wasfi Al-Tal Square Branch,Irbid,32.5562,35.8481,ATM Screen,Mass Retail,CMP-2026-Q4-07,Auto-Pay Utility Bills Setup,1-Click Opt-In,1,Ignored,3,0
+MKT-3123,2026-11-26 16:25:42,ATM-AMM-022,Sports City - Gate 3,Amman,31.9839,35.9021,ATM Screen,SME Business,CMP-2026-Q4-02,Zero-Fee Merchant POS Bundle,QR Code Offer,1,Accepted,22,220
+MKT-3124,2026-11-26 16:55:38,ATM-TLK-001,Tulkarm Central Branch,Tulkarm,32.3104,35.0286,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Ignored,8,0
+MKT-3125,2026-11-26 17:04:22,ATM-RAM-005,Birzeit University Road Hub,Ramallah,31.9598,35.1821,ATM Screen,Non-Customer (Off-Us),CMP-2026-Q4-03,Open Digital Account in 3 Mins,QR Code Offer,1,Ignored,3,0
+MKT-3126,2026-11-26 17:10:22,ATM-AMM-020,Al-Abdali Boulevard - East Walk,Amman,31.9649,35.9071,ATM Screen,SME Business,CMP-2026-Q4-02,Zero-Fee Merchant POS Bundle,QR Code Offer,1,Declined,8,0
+MKT-3127,2026-11-26 17:22:59,ATM-AMM-021,Queen Alia Airport T1 - Arrivals,Amman,31.72295,35.99355,ATM Screen,Non-Customer (Off-Us),CMP-2026-Q4-03,Open Digital Account in 3 Mins,QR Code Offer,1,Accepted,15,85
+MKT-3128,2026-11-26 17:34:50,ATM-NJF-001,Najaf City Center Plaza,Najaf,31.9996,44.3267,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Accepted,16,120
+MKT-3129,2026-11-26 17:50:56,ATM-RUH-003,Riyadh Park Mall - North Gate,Riyadh,24.7562,46.6305,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Declined,6,0
+MKT-3130,2026-11-26 18:00:31,ATM-RAM-001,Al-Manara Square Flagship,Ramallah,31.9044,35.2035,ATM Screen,Youth Digital,CMP-2026-Q4-04,Cashback on Instant Transfers,In-Screen Promo,1,Ignored,3,0
+MKT-3131,2026-11-26 18:09:10,ATM-RUH-003,Riyadh Park Mall - North Gate,Riyadh,24.7562,46.6305,ATM Screen,Affluent Banking,CMP-2026-Q4-01,Platinum Credit Card Pre-Approval,1-Click Callback,1,Declined,8,0
+MKT-3132,2026-11-26 18:36:43,ATM-RUH-001,KAFD Financial Plaza Tower 2,Riyadh,24.7648,46.6406,ATM Screen,Affluent Banking,CMP-2026-Q4-01,Platinum Credit Card Pre-Approval,1-Click Callback,1,Callback_Requested,22,150
+MKT-3133,2026-11-26 18:37:20,ATM-EBL-002,Family Mall - Main Atrium,Erbil,36.1852,44.051,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Declined,5,0
+MKT-3134,2026-11-26 18:47:21,ATM-RAM-001,Al-Manara Square Flagship,Ramallah,31.9044,35.2035,ATM Screen,Non-Customer (Off-Us),CMP-2026-Q4-03,Open Digital Account in 3 Mins,QR Code Offer,1,Ignored,6,0
+MKT-3135,2026-11-26 18:52:18,ATM-ZAR-001,Zarqa City Center,Zarqa,32.07275,36.08796,ATM Receipt,Mass Retail,CMP-2026-Q4-05,Personal Loan Winter Rate,Printed Coupon,1,Ignored,8,0
+MKT-3136,2026-11-26 19:22:54,ATM-RAM-001,Al-Manara Square Flagship,Ramallah,31.9044,35.2035,ATM Screen,Mass Retail,CMP-2026-Q4-07,Auto-Pay Utility Bills Setup,1-Click Opt-In,1,Declined,3,0
+MKT-3137,2026-11-26 19:25:51,ATM-HBN-002,Hebron University Commercial Gate,Hebron,31.5458,35.0865,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Accepted,10,120
+MKT-3138,2026-11-26 20:00:13,ATM-AMM-013,University of Jordan - Main Gate,Amman,32.0112,35.8721,ATM Screen,Non-Customer (Off-Us),CMP-2026-Q4-03,Open Digital Account in 3 Mins,QR Code Offer,1,Callback_Requested,23,85
+MKT-3139,2026-11-26 20:01:05,ATM-RUH-001,KAFD Financial Plaza Tower 2,Riyadh,24.7648,46.6406,ATM Screen,SME Business,CMP-2026-Q4-02,Zero-Fee Merchant POS Bundle,QR Code Offer,1,Ignored,4,0
+MKT-3140,2026-11-26 20:15:17,ATM-RUH-004,King Khalid Intl Airport T5,Riyadh,24.9576,46.6988,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Accepted,22,120
+MKT-3141,2026-11-26 20:26:52,ATM-JED-005,Jeddah Tahlia Commercial Plaza,Jeddah,21.5582,39.1674,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Declined,8,0
+MKT-3142,2026-11-26 20:34:14,ATM-KHB-002,Al-Khobar Corniche Walk,Al-Khobar,26.2925,50.2192,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Accepted,23,120
+MKT-3143,2026-11-26 20:38:42,ATM-EBL-001,Empire World Business Center,Erbil,36.1985,43.972,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Ignored,7,0
+MKT-3144,2026-11-26 20:44:03,ATM-ZAR-004,Al-Russeifa Main Commercial St.,Zarqa,32.0178,36.0462,ATM Screen,Youth Digital,CMP-2026-Q4-04,Cashback on Instant Transfers,In-Screen Promo,1,Ignored,6,0
+MKT-3145,2026-11-26 21:16:35,ATM-AQB-001,Aqaba Marina Plaza (Tala Bay),Aqaba,29.40803,34.97866,ATM Screen,SME Business,CMP-2026-Q4-02,Zero-Fee Merchant POS Bundle,QR Code Offer,1,Declined,7,0
+MKT-3146,2026-11-26 21:17:47,ATM-ZAR-002,Hashemite University - Main Gate,Zarqa,32.1032,36.1834,ATM Receipt,Mass Retail,CMP-2026-Q4-05,Personal Loan Winter Rate,Printed Coupon,1,Ignored,3,0
+MKT-3147,2026-11-26 21:53:30,ATM-AMM-013,University of Jordan - Main Gate,Amman,32.0112,35.8721,ATM Screen,Mass Retail,CMP-2026-Q4-07,Auto-Pay Utility Bills Setup,1-Click Opt-In,1,QR_Scanned,17,30
+MKT-3148,2026-11-26 21:57:41,ATM-RAM-002,Al-Masyoun Financial District,Ramallah,31.8985,35.1972,ATM Screen,Non-Customer (Off-Us),CMP-2026-Q4-03,Open Digital Account in 3 Mins,QR Code Offer,1,Callback_Requested,21,85
+MKT-3149,2026-11-26 21:57:59,ATM-BGW-007,Al-Yarmouk Plaza Branch,Baghdad,33.301,44.347,ATM Receipt,Mass Retail,CMP-2026-Q4-05,Personal Loan Winter Rate,Printed Coupon,1,Declined,4,0
+MKT-3150,2026-11-26 22:00:52,ATM-AMM-009,Abdoun Circle Plaza,Amman,31.9429,35.8832,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,QR_Scanned,22,120
+MKT-3151,2026-11-26 22:46:11,ATM-AMM-008,City Mall - West Entrance,Amman,31.97845,35.83312,ATM Screen,Affluent Banking,CMP-2026-Q4-01,Platinum Credit Card Pre-Approval,1-Click Callback,1,Ignored,5,0
+MKT-3152,2026-11-26 22:50:31,ATM-DMM-002,King Fahd Intl Airport Arrivals,Dammam,26.4712,49.7979,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Ignored,3,0
+MKT-3153,2026-11-26 23:09:00,ATM-NJF-001,Najaf City Center Plaza,Najaf,31.9996,44.3267,ATM Screen,Mass Retail,CMP-2026-Q4-07,Auto-Pay Utility Bills Setup,1-Click Opt-In,1,Declined,8,0
+MKT-3154,2026-11-26 23:09:39,ATM-AMM-023,Marj Al-Hamam - Dallah Circle,Amman,31.9035,35.8471,ATM Screen,Youth Digital,CMP-2026-Q4-04,Cashback on Instant Transfers,In-Screen Promo,1,Accepted,21,45
+MKT-3155,2026-11-26 23:16:07,ATM-BSR-003,Basra Intl Airport Terminal,Basra,30.5491,47.6621,ATM Screen,Non-Customer (Off-Us),CMP-2026-Q4-03,Open Digital Account in 3 Mins,QR Code Offer,1,QR_Scanned,23,85
+MKT-3156,2026-11-26 23:56:35,ATM-AMM-002,Shmeisani Main Branch,Amman,31.97333,35.9008,ATM Screen,Non-Customer (Off-Us),CMP-2026-Q4-03,Open Digital Account in 3 Mins,QR Code Offer,1,Declined,8,0
+MKT-3157,2026-11-27 00:08:41,ATM-AMM-018,Gardens Street - Wasfi Al-Tal,Amman,31.9812,35.8825,ATM Screen,SME Business,CMP-2026-Q4-02,Zero-Fee Merchant POS Bundle,QR Code Offer,1,Accepted,21,220
+MKT-3158,2026-11-27 00:21:59,ATM-RUH-003,Riyadh Park Mall - North Gate,Riyadh,24.7562,46.6305,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Declined,3,0
+MKT-3159,2026-11-27 02:21:17,ATM-BTH-001,Manger Square Visitor Plaza,Bethlehem,31.7045,35.2072,ATM Receipt,Mass Retail,CMP-2026-Q4-05,Personal Loan Winter Rate,Printed Coupon,1,Declined,7,0
+MKT-3160,2026-11-27 03:29:36,ATM-AMM-014,Rainbow Street - First Circle,Amman,31.95085,35.9259,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Ignored,6,0
+MKT-3161,2026-11-27 05:03:09,ATM-AMM-016,Fifth Circle Financial District,Amman,31.9569,35.8801,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Ignored,4,0
+MKT-3162,2026-11-27 05:28:52,ATM-EBL-004,Erbil Intl Airport Arrivals,Erbil,36.2376,43.9632,ATM Screen,Affluent Banking,CMP-2026-Q4-01,Platinum Credit Card Pre-Approval,1-Click Callback,1,Declined,6,0
+MKT-3163,2026-11-27 05:59:52,ATM-AMM-008,City Mall - West Entrance,Amman,31.97845,35.83312,ATM Receipt,Mass Retail,CMP-2026-Q4-05,Personal Loan Winter Rate,Printed Coupon,1,Ignored,6,0
+MKT-3164,2026-11-27 06:00:49,ATM-AMM-008,City Mall - West Entrance,Amman,31.97845,35.83312,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Declined,4,0
+MKT-3165,2026-11-27 06:29:24,ATM-AQB-001,Aqaba Marina Plaza (Tala Bay),Aqaba,29.40803,34.97866,ATM Receipt,Mass Retail,CMP-2026-Q4-05,Personal Loan Winter Rate,Printed Coupon,1,QR_Scanned,22,95
+MKT-3166,2026-11-27 06:48:04,ATM-RUH-003,Riyadh Park Mall - North Gate,Riyadh,24.7562,46.6305,ATM Receipt,Mass Retail,CMP-2026-Q4-05,Personal Loan Winter Rate,Printed Coupon,1,Ignored,5,0
+MKT-3167,2026-11-27 06:50:54,ATM-AMM-013,University of Jordan - Main Gate,Amman,32.0112,35.8721,ATM Receipt,Mass Retail,CMP-2026-Q4-05,Personal Loan Winter Rate,Printed Coupon,1,Declined,6,0
+MKT-3168,2026-11-27 07:24:54,ATM-AMM-019,King Hussein Business Park - Bldg 4,Amman,31.9718,35.8339,ATM Screen,SME Business,CMP-2026-Q4-02,Zero-Fee Merchant POS Bundle,QR Code Offer,1,Declined,6,0
+MKT-3169,2026-11-27 07:41:45,ATM-BGW-004,Al-Jadriya University Blvd,Baghdad,33.285,44.382,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Accepted,14,120
+MKT-3170,2026-11-27 08:05:40,ATM-RUH-008,Al-Nakheel Mall - Gate 1,Riyadh,24.7676,46.7155,ATM Receipt,Mass Retail,CMP-2026-Q4-05,Personal Loan Winter Rate,Printed Coupon,1,Callback_Requested,20,95
+MKT-3171,2026-11-27 08:12:52,ATM-RAM-002,Al-Masyoun Financial District,Ramallah,31.8985,35.1972,ATM Screen,Mass Retail,CMP-2026-Q4-07,Auto-Pay Utility Bills Setup,1-Click Opt-In,1,Accepted,10,30
+MKT-3172,2026-11-27 08:16:09,ATM-AMM-017,Seventh Circle Transit Hub,Amman,31.9541,35.8559,ATM Screen,SME Business,CMP-2026-Q4-02,Zero-Fee Merchant POS Bundle,QR Code Offer,1,Callback_Requested,24,220
+MKT-3173,2026-11-27 09:11:52,ATM-ZAR-001,Zarqa City Center,Zarqa,32.07275,36.08796,ATM Receipt,Mass Retail,CMP-2026-Q4-05,Personal Loan Winter Rate,Printed Coupon,1,Declined,4,0
+MKT-3174,2026-11-27 09:30:31,ATM-AMM-006,Queen Alia Airport T1,Amman,31.7226,35.9932,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Callback_Requested,15,120
+MKT-3175,2026-11-27 09:39:15,ATM-AMM-014,Rainbow Street - First Circle,Amman,31.95085,35.9259,ATM Receipt,Mass Retail,CMP-2026-Q4-05,Personal Loan Winter Rate,Printed Coupon,1,Accepted,15,95
+MKT-3176,2026-11-27 09:40:03,ATM-JED-003,King Abdulaziz Intl Airport T1,Jeddah,21.6796,39.1565,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Ignored,6,0
+MKT-3177,2026-11-27 10:11:08,ATM-IRB-003,Arabella Mall - Ground Floor,Irbid,32.5482,35.8589,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Callback_Requested,22,120
+MKT-3178,2026-11-27 10:15:17,ATM-JNN-001,Jenin Commercial Square,Jenin,32.4607,35.3005,ATM Screen,SME Business,CMP-2026-Q4-02,Zero-Fee Merchant POS Bundle,QR Code Offer,1,Callback_Requested,24,220
+MKT-3179,2026-11-27 10:29:02,ATM-JNN-001,Jenin Commercial Square,Jenin,32.4607,35.3005,ATM Screen,Non-Customer (Off-Us),CMP-2026-Q4-03,Open Digital Account in 3 Mins,QR Code Offer,1,Ignored,6,0
+MKT-3180,2026-11-27 10:32:04,ATM-AMM-020,Al-Abdali Boulevard - East Walk,Amman,31.9649,35.9071,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Accepted,11,120
+MKT-3181,2026-11-27 10:44:41,ATM-AMM-020,Al-Abdali Boulevard - East Walk,Amman,31.9649,35.9071,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Ignored,3,0
+MKT-3182,2026-11-27 10:46:13,ATM-OSM-001,Mosul University Commercial Gate,Mosul,36.3489,43.1577,ATM Receipt,Mass Retail,CMP-2026-Q4-05,Personal Loan Winter Rate,Printed Coupon,1,Declined,8,0
+MKT-3183,2026-11-27 10:47:43,ATM-AMM-005,Jabal Amman Branch,Amman,31.95071,35.92147,ATM Screen,Mass Retail,CMP-2026-Q4-07,Auto-Pay Utility Bills Setup,1-Click Opt-In,1,QR_Scanned,18,30
+MKT-3184,2026-11-27 10:55:08,ATM-NBS-001,Nablus City Center Square,Nablus,32.2225,35.261,ATM Receipt,Mass Retail,CMP-2026-Q4-05,Personal Loan Winter Rate,Printed Coupon,1,Ignored,8,0
+MKT-3185,2026-11-27 10:55:26,ATM-RUH-006,Diplomatic Quarter Plaza,Riyadh,24.6776,46.6258,ATM Screen,Affluent Banking,CMP-2026-Q4-01,Platinum Credit Card Pre-Approval,1-Click Callback,1,Accepted,16,150
+MKT-3186,2026-11-27 11:00:21,ATM-AMM-007,Taj Mall - Main Atrium,Amman,31.9412,35.8878,ATM Screen,Youth Digital,CMP-2026-Q4-04,Cashback on Instant Transfers,In-Screen Promo,1,Accepted,22,45
+MKT-3187,2026-11-27 11:20:13,ATM-IRB-005,Irbid Mall - Cinema Entrance,Irbid,32.5398,35.8614,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Declined,7,0
+MKT-3188,2026-11-27 11:38:28,ATM-HBN-001,Ein Sara Main Street Branch,Hebron,31.539,35.0952,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Declined,8,0
+MKT-3189,2026-11-27 11:45:14,ATM-AMM-012,Tla'a Al-Ali Medical Plaza,Amman,31.9841,35.8655,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Accepted,15,120
+MKT-3190,2026-11-27 11:51:26,ATM-BSR-001,Basra Times Square Mall,Basra,30.502,47.826,ATM Screen,Affluent Banking,CMP-2026-Q4-01,Platinum Credit Card Pre-Approval,1-Click Callback,1,QR_Scanned,21,150
+MKT-3191,2026-11-27 11:53:21,ATM-ZAR-003,New Zarqa - 36th Street Plaza,Zarqa,32.0845,36.0912,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Ignored,5,0
+MKT-3192,2026-11-27 11:55:25,ATM-NJF-001,Najaf City Center Plaza,Najaf,31.9996,44.3267,ATM Receipt,Mass Retail,CMP-2026-Q4-05,Personal Loan Winter Rate,Printed Coupon,1,Accepted,17,95
+MKT-3193,2026-11-27 12:17:09,ATM-NBS-001,Nablus City Center Square,Nablus,32.2225,35.261,ATM Screen,Mass Retail,CMP-2026-Q4-07,Auto-Pay Utility Bills Setup,1-Click Opt-In,1,Ignored,7,0
+MKT-3194,2026-11-27 12:31:07,ATM-AMM-014,Rainbow Street - First Circle,Amman,31.95085,35.9259,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,QR_Scanned,23,120
+MKT-3195,2026-11-27 12:54:01,ATM-RAM-005,Birzeit University Road Hub,Ramallah,31.9598,35.1821,ATM Screen,Affluent Banking,CMP-2026-Q4-01,Platinum Credit Card Pre-Approval,1-Click Callback,1,Declined,5,0
+MKT-3196,2026-11-27 12:54:45,ATM-AMM-011,Khalda Main St. Branch,Amman,31.9889,35.8442,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Callback_Requested,19,120
+MKT-3197,2026-11-27 13:06:53,ATM-RAM-003,Al-Bireh Main Commercial Plaza,Ramallah,31.9082,35.2115,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Accepted,20,120
+MKT-3198,2026-11-27 13:38:07,ATM-AMM-008,City Mall - West Entrance,Amman,31.97845,35.83312,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Accepted,24,120
+MKT-3199,2026-11-27 13:42:54,ATM-BTH-001,Manger Square Visitor Plaza,Bethlehem,31.7045,35.2072,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Ignored,6,0
+MKT-3200,2026-11-27 13:44:04,ATM-HBN-002,Hebron University Commercial Gate,Hebron,31.5458,35.0865,ATM Screen,SME Business,CMP-2026-Q4-02,Zero-Fee Merchant POS Bundle,QR Code Offer,1,Ignored,7,0
+MKT-3201,2026-11-27 13:51:19,ATM-EBL-002,Family Mall - Main Atrium,Erbil,36.1852,44.051,ATM Screen,Affluent Banking,CMP-2026-Q4-01,Platinum Credit Card Pre-Approval,1-Click Callback,1,Ignored,6,0
+MKT-3202,2026-11-27 13:56:44,ATM-IRB-006,Wasfi Al-Tal Square Branch,Irbid,32.5562,35.8481,ATM Screen,Mass Retail,CMP-2026-Q4-07,Auto-Pay Utility Bills Setup,1-Click Opt-In,1,Ignored,6,0
+MKT-3203,2026-11-27 13:57:50,ATM-AMM-019,King Hussein Business Park - Bldg 4,Amman,31.9718,35.8339,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Accepted,12,120
+MKT-3204,2026-11-27 14:00:25,ATM-RUH-003,Riyadh Park Mall - North Gate,Riyadh,24.7562,46.6305,ATM Screen,Non-Customer (Off-Us),CMP-2026-Q4-03,Open Digital Account in 3 Mins,QR Code Offer,1,Accepted,15,85
+MKT-3205,2026-11-27 14:15:48,ATM-MKH-001,Makkah Mall - Central Concourse,Makkah,21.3891,39.8732,ATM Screen,SME Business,CMP-2026-Q4-02,Zero-Fee Merchant POS Bundle,QR Code Offer,1,Callback_Requested,12,220
+MKT-3206,2026-11-27 14:18:49,ATM-AMM-001,Abdali Mall - Gate 2,Amman,31.96368,35.90859,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,QR_Scanned,24,120
+MKT-3207,2026-11-27 14:45:25,ATM-MED-001,Al-Noor Mall Madinah,Madinah,24.4962,39.5956,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Accepted,17,120
+MKT-3208,2026-11-27 14:49:12,ATM-RUH-008,Al-Nakheel Mall - Gate 1,Riyadh,24.7676,46.7155,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Ignored,7,0
+MKT-3209,2026-11-27 14:57:51,ATM-RAM-005,Birzeit University Road Hub,Ramallah,31.9598,35.1821,ATM Screen,Non-Customer (Off-Us),CMP-2026-Q4-03,Open Digital Account in 3 Mins,QR Code Offer,1,Accepted,14,85
+MKT-3210,2026-11-27 15:02:23,ATM-EBL-002,Family Mall - Main Atrium,Erbil,36.1852,44.051,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,QR_Scanned,10,120
+MKT-3211,2026-11-27 15:19:02,ATM-JED-002,Mall of Arabia - East Wing,Jeddah,21.6327,39.1563,ATM Screen,Affluent Banking,CMP-2026-Q4-01,Platinum Credit Card Pre-Approval,1-Click Callback,1,Accepted,13,150
+MKT-3212,2026-11-27 15:19:36,ATM-AMM-023,Marj Al-Hamam - Dallah Circle,Amman,31.9035,35.8471,ATM Screen,Youth Digital,CMP-2026-Q4-04,Cashback on Instant Transfers,In-Screen Promo,1,Ignored,8,0
+MKT-3213,2026-11-27 15:22:37,ATM-IRB-003,Arabella Mall - Ground Floor,Irbid,32.5482,35.8589,ATM Screen,Youth Digital,CMP-2026-Q4-04,Cashback on Instant Transfers,In-Screen Promo,1,Accepted,19,45
+MKT-3214,2026-11-27 15:25:17,ATM-SLT-001,Al-Salt Heritage Square,Salt,32.0392,35.7272,ATM Screen,SME Business,CMP-2026-Q4-02,Zero-Fee Merchant POS Bundle,QR Code Offer,1,Declined,4,0
+MKT-3215,2026-11-27 15:25:57,ATM-AMM-024,Sahab Industrial Estate - Gate 1,Amman,31.8692,36.0085,ATM Screen,SME Business,CMP-2026-Q4-02,Zero-Fee Merchant POS Bundle,QR Code Offer,1,Accepted,20,220
+MKT-3216,2026-11-27 16:04:45,ATM-RAM-003,Al-Bireh Main Commercial Plaza,Ramallah,31.9082,35.2115,ATM Screen,Mass Retail,CMP-2026-Q4-07,Auto-Pay Utility Bills Setup,1-Click Opt-In,1,Declined,6,0
+MKT-3217,2026-11-27 16:08:44,ATM-AQB-002,Ayla Oasis Marina Village,Aqaba,29.5468,34.9852,ATM Screen,SME Business,CMP-2026-Q4-02,Zero-Fee Merchant POS Bundle,QR Code Offer,1,QR_Scanned,15,220
+MKT-3218,2026-11-27 16:13:41,ATM-JED-002,Mall of Arabia - East Wing,Jeddah,21.6327,39.1563,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Ignored,5,0
+MKT-3219,2026-11-27 16:15:18,ATM-HBN-001,Ein Sara Main Street Branch,Hebron,31.539,35.0952,ATM Screen,SME Business,CMP-2026-Q4-02,Zero-Fee Merchant POS Bundle,QR Code Offer,1,Ignored,4,0
+MKT-3220,2026-11-27 16:43:05,ATM-NJF-001,Najaf City Center Plaza,Najaf,31.9996,44.3267,ATM Screen,Youth Digital,CMP-2026-Q4-04,Cashback on Instant Transfers,In-Screen Promo,1,Accepted,24,45
+MKT-3221,2026-11-27 16:48:25,ATM-ZAR-003,New Zarqa - 36th Street Plaza,Zarqa,32.0845,36.0912,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Accepted,12,120
+MKT-3222,2026-11-27 17:08:50,ATM-HBN-001,Ein Sara Main Street Branch,Hebron,31.539,35.0952,ATM Screen,Non-Customer (Off-Us),CMP-2026-Q4-03,Open Digital Account in 3 Mins,QR Code Offer,1,Ignored,7,0
+MKT-3223,2026-11-27 17:09:26,ATM-IRB-007,Al-Ramtha Border Commercial Hub,Irbid,32.5591,36.0085,ATM Screen,Affluent Banking,CMP-2026-Q4-01,Platinum Credit Card Pre-Approval,1-Click Callback,1,Accepted,22,150
+MKT-3224,2026-11-27 17:34:28,ATM-BGW-005,Baghdad Intl Airport Terminal,Baghdad,33.2625,44.2346,ATM Receipt,Mass Retail,CMP-2026-Q4-05,Personal Loan Winter Rate,Printed Coupon,1,Declined,3,0
+MKT-3225,2026-11-27 17:34:44,ATM-RAM-002,Al-Masyoun Financial District,Ramallah,31.8985,35.1972,ATM Receipt,Mass Retail,CMP-2026-Q4-05,Personal Loan Winter Rate,Printed Coupon,1,Ignored,5,0
+MKT-3226,2026-11-27 17:41:08,ATM-AMM-008,City Mall - West Entrance,Amman,31.97845,35.83312,ATM Screen,Youth Digital,CMP-2026-Q4-04,Cashback on Instant Transfers,In-Screen Promo,1,Ignored,8,0
+MKT-3227,2026-11-27 17:43:54,ATM-RAM-002,Al-Masyoun Financial District,Ramallah,31.8985,35.1972,ATM Screen,Non-Customer (Off-Us),CMP-2026-Q4-03,Open Digital Account in 3 Mins,QR Code Offer,1,Accepted,19,85
+MKT-3228,2026-11-27 17:49:51,ATM-ZAR-005,Zarqa Free Zone Gate 2,Zarqa,32.1421,36.1618,ATM Screen,Non-Customer (Off-Us),CMP-2026-Q4-03,Open Digital Account in 3 Mins,QR Code Offer,1,Accepted,10,85
+MKT-3229,2026-11-27 18:01:33,ATM-IRB-003,Arabella Mall - Ground Floor,Irbid,32.5482,35.8589,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,QR_Scanned,11,120
+MKT-3230,2026-11-27 18:09:56,ATM-EBL-003,Erbil Citadel Downtown Branch,Erbil,36.1912,44.0094,ATM Screen,Non-Customer (Off-Us),CMP-2026-Q4-03,Open Digital Account in 3 Mins,QR Code Offer,1,Ignored,5,0
+MKT-3231,2026-11-27 18:13:43,ATM-IRB-004,JUST Campus - Engineering Plaza,Irbid,32.495,35.9912,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Callback_Requested,14,120
+MKT-3232,2026-11-27 18:19:13,ATM-ZAR-002,Hashemite University - Main Gate,Zarqa,32.1032,36.1834,ATM Screen,Mass Retail,CMP-2026-Q4-07,Auto-Pay Utility Bills Setup,1-Click Opt-In,1,Callback_Requested,21,30
+MKT-3233,2026-11-27 18:29:58,ATM-AMM-019,King Hussein Business Park - Bldg 4,Amman,31.9718,35.8339,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Ignored,6,0
+MKT-3234,2026-11-27 18:31:46,ATM-BGW-002,Al-Mansour Main Branch,Baghdad,33.3145,44.342,ATM Screen,SME Business,CMP-2026-Q4-02,Zero-Fee Merchant POS Bundle,QR Code Offer,1,Ignored,6,0
+MKT-3235,2026-11-27 18:50:57,ATM-DMM-002,King Fahd Intl Airport Arrivals,Dammam,26.4712,49.7979,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,QR_Scanned,20,120
+MKT-3236,2026-11-27 18:53:34,ATM-DMM-003,Dammam Corniche Business Hub,Dammam,26.4578,50.1195,ATM Receipt,Mass Retail,CMP-2026-Q4-05,Personal Loan Winter Rate,Printed Coupon,1,Ignored,6,0
+MKT-3237,2026-11-27 18:55:35,ATM-JED-003,King Abdulaziz Intl Airport T1,Jeddah,21.6796,39.1565,ATM Screen,Mass Retail,CMP-2026-Q4-07,Auto-Pay Utility Bills Setup,1-Click Opt-In,1,Ignored,5,0
+MKT-3238,2026-11-27 18:56:17,ATM-AMM-019,King Hussein Business Park - Bldg 4,Amman,31.9718,35.8339,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Callback_Requested,12,120
+MKT-3239,2026-11-27 18:57:51,ATM-AMM-001,Abdali Mall - Gate 2,Amman,31.96368,35.90859,ATM Screen,Affluent Banking,CMP-2026-Q4-01,Platinum Credit Card Pre-Approval,1-Click Callback,1,QR_Scanned,24,150
+MKT-3240,2026-11-27 19:07:33,ATM-ZAR-002,Hashemite University - Main Gate,Zarqa,32.1032,36.1834,ATM Screen,Non-Customer (Off-Us),CMP-2026-Q4-03,Open Digital Account in 3 Mins,QR Code Offer,1,Declined,6,0
+MKT-3241,2026-11-27 19:20:26,ATM-RUH-006,Diplomatic Quarter Plaza,Riyadh,24.6776,46.6258,ATM Screen,Mass Retail,CMP-2026-Q4-07,Auto-Pay Utility Bills Setup,1-Click Opt-In,1,Accepted,24,30
+MKT-3242,2026-11-27 19:38:06,ATM-KHB-001,Al-Rashid Mall Al-Khobar,Al-Khobar,26.2886,50.1714,ATM Screen,Non-Customer (Off-Us),CMP-2026-Q4-03,Open Digital Account in 3 Mins,QR Code Offer,1,Ignored,7,0
+MKT-3243,2026-11-27 19:54:49,ATM-AMM-021,Queen Alia Airport T1 - Arrivals,Amman,31.72295,35.99355,ATM Screen,Non-Customer (Off-Us),CMP-2026-Q4-03,Open Digital Account in 3 Mins,QR Code Offer,1,QR_Scanned,18,85
+MKT-3244,2026-11-27 20:19:49,ATM-BTH-001,Manger Square Visitor Plaza,Bethlehem,31.7045,35.2072,ATM Screen,Mass Retail,CMP-2026-Q4-07,Auto-Pay Utility Bills Setup,1-Click Opt-In,1,Declined,5,0
+MKT-3245,2026-11-27 20:41:36,ATM-RAM-002,Al-Masyoun Financial District,Ramallah,31.8985,35.1972,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,QR_Scanned,19,120
+MKT-3246,2026-11-27 20:43:13,ATM-DMM-003,Dammam Corniche Business Hub,Dammam,26.4578,50.1195,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Ignored,3,0
+MKT-3247,2026-11-27 20:44:14,ATM-EBL-003,Erbil Citadel Downtown Branch,Erbil,36.1912,44.0094,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Declined,5,0
+MKT-3248,2026-11-27 20:47:52,ATM-BSR-001,Basra Times Square Mall,Basra,30.502,47.826,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,QR_Scanned,15,120
+MKT-3249,2026-11-27 21:09:49,ATM-RUH-003,Riyadh Park Mall - North Gate,Riyadh,24.7562,46.6305,ATM Screen,Non-Customer (Off-Us),CMP-2026-Q4-03,Open Digital Account in 3 Mins,QR Code Offer,1,Ignored,6,0
+MKT-3250,2026-11-27 22:10:19,ATM-RUH-006,Diplomatic Quarter Plaza,Riyadh,24.6776,46.6258,ATM Receipt,Mass Retail,CMP-2026-Q4-05,Personal Loan Winter Rate,Printed Coupon,1,Ignored,4,0
+MKT-3251,2026-11-27 22:20:21,ATM-AQB-002,Ayla Oasis Marina Village,Aqaba,29.5468,34.9852,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Ignored,8,0
+MKT-3252,2026-11-27 22:42:40,ATM-ISU-001,Sulaymaniyah Salim Street Hub,Sulaymaniyah,35.565,45.4329,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Declined,7,0
+MKT-3253,2026-11-27 23:34:57,ATM-JRC-001,Jericho Central Plaza,Jericho,31.8611,35.4618,ATM Screen,Mass Retail,CMP-2026-Q4-07,Auto-Pay Utility Bills Setup,1-Click Opt-In,1,Declined,7,0
+MKT-3254,2026-11-27 23:41:50,ATM-AMM-014,Rainbow Street - First Circle,Amman,31.95085,35.9259,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Callback_Requested,19,120
+MKT-3255,2026-11-28 00:24:07,ATM-RAM-002,Al-Masyoun Financial District,Ramallah,31.8985,35.1972,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Callback_Requested,21,120
+MKT-3256,2026-11-28 02:01:37,ATM-JED-005,Jeddah Tahlia Commercial Plaza,Jeddah,21.5582,39.1674,ATM Receipt,Mass Retail,CMP-2026-Q4-05,Personal Loan Winter Rate,Printed Coupon,1,QR_Scanned,11,95
+MKT-3257,2026-11-28 04:02:54,ATM-AMM-001,Abdali Mall - Gate 2,Amman,31.96368,35.90859,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Ignored,6,0
+MKT-3258,2026-11-28 05:32:02,ATM-RUH-002,Kingdom Centre - Olaya Atrium,Riyadh,24.7114,46.6744,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,QR_Scanned,17,120
+MKT-3259,2026-11-28 06:58:20,ATM-RUH-001,KAFD Financial Plaza Tower 2,Riyadh,24.7648,46.6406,ATM Screen,Mass Retail,CMP-2026-Q4-07,Auto-Pay Utility Bills Setup,1-Click Opt-In,1,Callback_Requested,18,30
+MKT-3260,2026-11-28 07:01:40,ATM-AMM-005,Jabal Amman Branch,Amman,31.95071,35.92147,ATM Screen,Mass Retail,CMP-2026-Q4-07,Auto-Pay Utility Bills Setup,1-Click Opt-In,1,Accepted,20,30
+MKT-3261,2026-11-28 07:04:25,ATM-AMM-007,Taj Mall - Main Atrium,Amman,31.9412,35.8878,ATM Screen,SME Business,CMP-2026-Q4-02,Zero-Fee Merchant POS Bundle,QR Code Offer,1,Accepted,15,220
+MKT-3262,2026-11-28 07:14:54,ATM-KHB-001,Al-Rashid Mall Al-Khobar,Al-Khobar,26.2886,50.1714,ATM Receipt,Mass Retail,CMP-2026-Q4-05,Personal Loan Winter Rate,Printed Coupon,1,Ignored,4,0
+MKT-3263,2026-11-28 07:26:41,ATM-BGW-008,Al-Adhamiyah Square Hub,Baghdad,33.372,44.364,ATM Screen,Affluent Banking,CMP-2026-Q4-01,Platinum Credit Card Pre-Approval,1-Click Callback,1,Ignored,7,0
+MKT-3264,2026-11-28 08:00:58,ATM-AMM-006,Queen Alia Airport T1,Amman,31.7226,35.9932,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Ignored,4,0
+MKT-3265,2026-11-28 08:08:37,ATM-AMM-014,Rainbow Street - First Circle,Amman,31.95085,35.9259,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,QR_Scanned,22,120
+MKT-3266,2026-11-28 08:30:09,ATM-BGW-005,Baghdad Intl Airport Terminal,Baghdad,33.2625,44.2346,ATM Screen,SME Business,CMP-2026-Q4-02,Zero-Fee Merchant POS Bundle,QR Code Offer,1,Declined,6,0
+MKT-3267,2026-11-28 08:41:30,ATM-KHB-001,Al-Rashid Mall Al-Khobar,Al-Khobar,26.2886,50.1714,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Ignored,6,0
+MKT-3268,2026-11-28 08:54:02,ATM-BGW-005,Baghdad Intl Airport Terminal,Baghdad,33.2625,44.2346,ATM Screen,Youth Digital,CMP-2026-Q4-04,Cashback on Instant Transfers,In-Screen Promo,1,Ignored,8,0
+MKT-3269,2026-11-28 09:07:14,ATM-BGW-008,Al-Adhamiyah Square Hub,Baghdad,33.372,44.364,ATM Receipt,Mass Retail,CMP-2026-Q4-05,Personal Loan Winter Rate,Printed Coupon,1,Ignored,4,0
+MKT-3270,2026-11-28 09:08:13,ATM-AMM-020,Al-Abdali Boulevard - East Walk,Amman,31.9649,35.9071,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Ignored,7,0
+MKT-3271,2026-11-28 09:12:18,ATM-AMM-017,Seventh Circle Transit Hub,Amman,31.9541,35.8559,ATM Screen,Non-Customer (Off-Us),CMP-2026-Q4-03,Open Digital Account in 3 Mins,QR Code Offer,1,Declined,5,0
+MKT-3272,2026-11-28 09:37:16,ATM-BGW-007,Al-Yarmouk Plaza Branch,Baghdad,33.301,44.347,ATM Screen,Non-Customer (Off-Us),CMP-2026-Q4-03,Open Digital Account in 3 Mins,QR Code Offer,1,Ignored,7,0
+MKT-3273,2026-11-28 09:43:49,ATM-AMM-012,Tla'a Al-Ali Medical Plaza,Amman,31.9841,35.8655,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Ignored,5,0
+MKT-3274,2026-11-28 09:48:10,ATM-RAM-001,Al-Manara Square Flagship,Ramallah,31.9044,35.2035,ATM Screen,SME Business,CMP-2026-Q4-02,Zero-Fee Merchant POS Bundle,QR Code Offer,1,Callback_Requested,23,220
+MKT-3275,2026-11-28 09:57:11,ATM-AMM-020,Al-Abdali Boulevard - East Walk,Amman,31.9649,35.9071,ATM Screen,Mass Retail,CMP-2026-Q4-07,Auto-Pay Utility Bills Setup,1-Click Opt-In,1,QR_Scanned,12,30
+MKT-3276,2026-11-28 10:02:19,ATM-BGW-002,Al-Mansour Main Branch,Baghdad,33.3145,44.342,ATM Receipt,Mass Retail,CMP-2026-Q4-05,Personal Loan Winter Rate,Printed Coupon,1,Accepted,23,95
+MKT-3277,2026-11-28 10:08:26,ATM-AMM-014,Rainbow Street - First Circle,Amman,31.95085,35.9259,ATM Screen,SME Business,CMP-2026-Q4-02,Zero-Fee Merchant POS Bundle,QR Code Offer,1,QR_Scanned,23,220
+MKT-3278,2026-11-28 10:24:57,ATM-AMM-007,Taj Mall - Main Atrium,Amman,31.9412,35.8878,ATM Screen,Youth Digital,CMP-2026-Q4-04,Cashback on Instant Transfers,In-Screen Promo,1,Ignored,7,0
+MKT-3279,2026-11-28 10:34:28,ATM-AQB-002,Ayla Oasis Marina Village,Aqaba,29.5468,34.9852,ATM Receipt,Mass Retail,CMP-2026-Q4-05,Personal Loan Winter Rate,Printed Coupon,1,Ignored,5,0
+MKT-3280,2026-11-28 10:35:44,ATM-EBL-001,Empire World Business Center,Erbil,36.1985,43.972,ATM Screen,Non-Customer (Off-Us),CMP-2026-Q4-03,Open Digital Account in 3 Mins,QR Code Offer,1,Declined,3,0
+MKT-3281,2026-11-28 10:36:35,ATM-RUH-002,Kingdom Centre - Olaya Atrium,Riyadh,24.7114,46.6744,ATM Screen,Mass Retail,CMP-2026-Q4-07,Auto-Pay Utility Bills Setup,1-Click Opt-In,1,Ignored,6,0
+MKT-3282,2026-11-28 10:38:33,ATM-ZAR-001,Zarqa City Center,Zarqa,32.07275,36.08796,ATM Screen,Affluent Banking,CMP-2026-Q4-01,Platinum Credit Card Pre-Approval,1-Click Callback,1,Accepted,16,150
+MKT-3283,2026-11-28 10:45:44,ATM-SLT-001,Al-Salt Heritage Square,Salt,32.0392,35.7272,ATM Receipt,Mass Retail,CMP-2026-Q4-05,Personal Loan Winter Rate,Printed Coupon,1,Accepted,16,95
+MKT-3284,2026-11-28 10:49:58,ATM-RUH-003,Riyadh Park Mall - North Gate,Riyadh,24.7562,46.6305,ATM Screen,Affluent Banking,CMP-2026-Q4-01,Platinum Credit Card Pre-Approval,1-Click Callback,1,QR_Scanned,13,150
+MKT-3285,2026-11-28 11:05:07,ATM-AMM-001,Abdali Mall - Gate 2,Amman,31.96368,35.90859,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Declined,5,0
+MKT-3286,2026-11-28 11:05:46,ATM-AMM-014,Rainbow Street - First Circle,Amman,31.95085,35.9259,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Ignored,5,0
+MKT-3287,2026-11-28 11:07:32,ATM-AMM-001,Abdali Mall - Gate 2,Amman,31.96368,35.90859,ATM Screen,Affluent Banking,CMP-2026-Q4-01,Platinum Credit Card Pre-Approval,1-Click Callback,1,Accepted,15,150
+MKT-3288,2026-11-28 11:20:06,ATM-HBN-002,Hebron University Commercial Gate,Hebron,31.5458,35.0865,ATM Screen,Non-Customer (Off-Us),CMP-2026-Q4-03,Open Digital Account in 3 Mins,QR Code Offer,1,Declined,7,0
+MKT-3289,2026-11-28 11:55:16,ATM-RUH-003,Riyadh Park Mall - North Gate,Riyadh,24.7562,46.6305,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Callback_Requested,21,120
+MKT-3290,2026-11-28 13:00:13,ATM-JED-001,Red Sea Mall - Main Entrance,Jeddah,21.6274,39.1109,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Ignored,5,0
+MKT-3291,2026-11-28 13:12:31,ATM-BSR-001,Basra Times Square Mall,Basra,30.502,47.826,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Declined,8,0
+MKT-3292,2026-11-28 13:12:51,ATM-RUH-001,KAFD Financial Plaza Tower 2,Riyadh,24.7648,46.6406,ATM Screen,SME Business,CMP-2026-Q4-02,Zero-Fee Merchant POS Bundle,QR Code Offer,1,Ignored,5,0
+MKT-3293,2026-11-28 13:29:40,ATM-RAM-001,Al-Manara Square Flagship,Ramallah,31.9044,35.2035,ATM Screen,Affluent Banking,CMP-2026-Q4-01,Platinum Credit Card Pre-Approval,1-Click Callback,1,Declined,4,0
+MKT-3294,2026-11-28 13:38:09,ATM-RAM-003,Al-Bireh Main Commercial Plaza,Ramallah,31.9082,35.2115,ATM Screen,Non-Customer (Off-Us),CMP-2026-Q4-03,Open Digital Account in 3 Mins,QR Code Offer,1,Declined,3,0
+MKT-3295,2026-11-28 13:41:26,ATM-DMM-001,Al-Othaim Mall Dammam,Dammam,26.4085,50.1112,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Declined,4,0
+MKT-3296,2026-11-28 13:46:15,ATM-AMM-014,Rainbow Street - First Circle,Amman,31.95085,35.9259,ATM Receipt,Mass Retail,CMP-2026-Q4-05,Personal Loan Winter Rate,Printed Coupon,1,Accepted,12,95
+MKT-3297,2026-11-28 14:28:08,ATM-EBL-001,Empire World Business Center,Erbil,36.1985,43.972,ATM Screen,Youth Digital,CMP-2026-Q4-04,Cashback on Instant Transfers,In-Screen Promo,1,Accepted,14,45
+MKT-3298,2026-11-28 15:11:22,ATM-ZAR-003,New Zarqa - 36th Street Plaza,Zarqa,32.0845,36.0912,ATM Screen,Mass Retail,CMP-2026-Q4-07,Auto-Pay Utility Bills Setup,1-Click Opt-In,1,Ignored,6,0
+MKT-3299,2026-11-28 15:26:53,ATM-OSM-001,Mosul University Commercial Gate,Mosul,36.3489,43.1577,ATM Receipt,Mass Retail,CMP-2026-Q4-05,Personal Loan Winter Rate,Printed Coupon,1,Ignored,7,0
+MKT-3300,2026-11-28 15:47:33,ATM-MKH-001,Makkah Mall - Central Concourse,Makkah,21.3891,39.8732,ATM Screen,Mass Retail,CMP-2026-Q4-07,Auto-Pay Utility Bills Setup,1-Click Opt-In,1,QR_Scanned,12,30
+MKT-3301,2026-11-28 15:48:32,ATM-RUH-003,Riyadh Park Mall - North Gate,Riyadh,24.7562,46.6305,ATM Screen,SME Business,CMP-2026-Q4-02,Zero-Fee Merchant POS Bundle,QR Code Offer,1,Accepted,11,220
+MKT-3302,2026-11-28 16:21:37,ATM-JED-005,Jeddah Tahlia Commercial Plaza,Jeddah,21.5582,39.1674,ATM Screen,Affluent Banking,CMP-2026-Q4-01,Platinum Credit Card Pre-Approval,1-Click Callback,1,Accepted,14,150
+MKT-3303,2026-11-28 16:37:27,ATM-IRB-005,Irbid Mall - Cinema Entrance,Irbid,32.5398,35.8614,ATM Screen,Affluent Banking,CMP-2026-Q4-01,Platinum Credit Card Pre-Approval,1-Click Callback,1,Ignored,3,0
+MKT-3304,2026-11-28 16:39:16,ATM-DMM-002,King Fahd Intl Airport Arrivals,Dammam,26.4712,49.7979,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Ignored,4,0
+MKT-3305,2026-11-28 16:41:32,ATM-DMM-002,King Fahd Intl Airport Arrivals,Dammam,26.4712,49.7979,ATM Screen,SME Business,CMP-2026-Q4-02,Zero-Fee Merchant POS Bundle,QR Code Offer,1,Accepted,24,220
+MKT-3306,2026-11-28 17:27:39,ATM-RUH-003,Riyadh Park Mall - North Gate,Riyadh,24.7562,46.6305,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Accepted,20,120
+MKT-3307,2026-11-28 17:36:59,ATM-IRB-002,Irbid City Center,Irbid,32.5556,35.85,ATM Screen,Mass Retail,CMP-2026-Q4-07,Auto-Pay Utility Bills Setup,1-Click Opt-In,1,Accepted,19,30
+MKT-3308,2026-11-28 17:40:49,ATM-IRB-002,Irbid City Center,Irbid,32.5556,35.85,ATM Receipt,Mass Retail,CMP-2026-Q4-05,Personal Loan Winter Rate,Printed Coupon,1,Ignored,7,0
+MKT-3309,2026-11-28 17:53:15,ATM-ZAR-001,Zarqa City Center,Zarqa,32.07275,36.08796,ATM Screen,Mass Retail,CMP-2026-Q4-07,Auto-Pay Utility Bills Setup,1-Click Opt-In,1,QR_Scanned,14,30
+MKT-3310,2026-11-28 17:55:49,ATM-AQB-001,Aqaba Marina Plaza (Tala Bay),Aqaba,29.40803,34.97866,ATM Screen,SME Business,CMP-2026-Q4-02,Zero-Fee Merchant POS Bundle,QR Code Offer,1,Accepted,12,220
+MKT-3311,2026-11-28 18:02:52,ATM-AMM-021,Queen Alia Airport T1 - Arrivals,Amman,31.72295,35.99355,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Ignored,3,0
+MKT-3312,2026-11-28 18:03:30,ATM-RAM-003,Al-Bireh Main Commercial Plaza,Ramallah,31.9082,35.2115,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Callback_Requested,21,120
+MKT-3313,2026-11-28 18:12:10,ATM-JRC-001,Jericho Central Plaza,Jericho,31.8611,35.4618,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Callback_Requested,21,120
+MKT-3314,2026-11-28 18:23:27,ATM-JED-001,Red Sea Mall - Main Entrance,Jeddah,21.6274,39.1109,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Accepted,12,120
+MKT-3315,2026-11-28 18:32:57,ATM-AMM-002,Shmeisani Main Branch,Amman,31.97333,35.9008,ATM Receipt,Mass Retail,CMP-2026-Q4-05,Personal Loan Winter Rate,Printed Coupon,1,Ignored,3,0
+MKT-3316,2026-11-28 18:33:43,ATM-RAM-001,Al-Manara Square Flagship,Ramallah,31.9044,35.2035,ATM Receipt,Mass Retail,CMP-2026-Q4-05,Personal Loan Winter Rate,Printed Coupon,1,QR_Scanned,18,95
+MKT-3317,2026-11-28 18:42:42,ATM-HBN-001,Ein Sara Main Street Branch,Hebron,31.539,35.0952,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,QR_Scanned,23,120
+MKT-3318,2026-11-28 18:50:53,ATM-AMM-018,Gardens Street - Wasfi Al-Tal,Amman,31.9812,35.8825,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Declined,3,0
+MKT-3319,2026-11-28 19:34:30,ATM-NBS-001,Nablus City Center Square,Nablus,32.2225,35.261,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Declined,6,0
+MKT-3320,2026-11-28 19:36:03,ATM-BGW-007,Al-Yarmouk Plaza Branch,Baghdad,33.301,44.347,ATM Screen,SME Business,CMP-2026-Q4-02,Zero-Fee Merchant POS Bundle,QR Code Offer,1,Declined,7,0
+MKT-3321,2026-11-28 19:51:08,ATM-BGW-002,Al-Mansour Main Branch,Baghdad,33.3145,44.342,ATM Screen,Youth Digital,CMP-2026-Q4-04,Cashback on Instant Transfers,In-Screen Promo,1,Accepted,21,45
+MKT-3322,2026-11-28 20:06:32,ATM-HBN-002,Hebron University Commercial Gate,Hebron,31.5458,35.0865,ATM Screen,Non-Customer (Off-Us),CMP-2026-Q4-03,Open Digital Account in 3 Mins,QR Code Offer,1,Ignored,5,0
+MKT-3323,2026-11-28 20:26:06,ATM-AMM-009,Abdoun Circle Plaza,Amman,31.9429,35.8832,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Declined,8,0
+MKT-3324,2026-11-28 20:54:07,ATM-BGW-006,Zayouna Mall - East Gate,Baghdad,33.332,44.462,ATM Screen,SME Business,CMP-2026-Q4-02,Zero-Fee Merchant POS Bundle,QR Code Offer,1,QR_Scanned,11,220
+MKT-3325,2026-11-28 20:58:17,ATM-AMM-015,Downtown Al-Balad - King Talal St.,Amman,31.9522,35.9348,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,QR_Scanned,22,120
+MKT-3326,2026-11-28 21:03:31,ATM-BTH-001,Manger Square Visitor Plaza,Bethlehem,31.7045,35.2072,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Declined,5,0
+MKT-3327,2026-11-28 21:26:56,ATM-JED-002,Mall of Arabia - East Wing,Jeddah,21.6327,39.1563,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,QR_Scanned,18,120
+MKT-3328,2026-11-28 21:40:45,ATM-BTH-002,Al-Mahd Commercial Street,Bethlehem,31.7112,35.1985,ATM Screen,Youth Digital,CMP-2026-Q4-04,Cashback on Instant Transfers,In-Screen Promo,1,Accepted,22,45
+MKT-3329,2026-11-28 21:45:24,ATM-BGW-001,Baghdad Mall - Al-Harthiya,Baghdad,33.3088,44.3568,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Declined,6,0
+MKT-3330,2026-11-28 21:48:02,ATM-BSR-002,Al-Ashar Corniche Branch,Basra,30.515,47.842,ATM Screen,Youth Digital,CMP-2026-Q4-04,Cashback on Instant Transfers,In-Screen Promo,1,Callback_Requested,19,45
+MKT-3331,2026-11-28 21:59:38,ATM-JED-002,Mall of Arabia - East Wing,Jeddah,21.6327,39.1563,ATM Screen,Affluent Banking,CMP-2026-Q4-01,Platinum Credit Card Pre-Approval,1-Click Callback,1,Ignored,7,0
+MKT-3332,2026-11-28 22:01:53,ATM-BGW-005,Baghdad Intl Airport Terminal,Baghdad,33.2625,44.2346,ATM Screen,Mass Retail,CMP-2026-Q4-07,Auto-Pay Utility Bills Setup,1-Click Opt-In,1,Ignored,8,0
+MKT-3333,2026-11-28 22:05:10,ATM-ZAR-001,Zarqa City Center,Zarqa,32.07275,36.08796,ATM Screen,Non-Customer (Off-Us),CMP-2026-Q4-03,Open Digital Account in 3 Mins,QR Code Offer,1,QR_Scanned,10,85
+MKT-3334,2026-11-28 22:50:59,ATM-NBS-003,An-Najah University Gate,Nablus,32.2279,35.2218,ATM Screen,Affluent Banking,CMP-2026-Q4-01,Platinum Credit Card Pre-Approval,1-Click Callback,1,Declined,8,0
+MKT-3335,2026-11-28 22:53:40,ATM-AMM-013,University of Jordan - Main Gate,Amman,32.0112,35.8721,ATM Screen,Non-Customer (Off-Us),CMP-2026-Q4-03,Open Digital Account in 3 Mins,QR Code Offer,1,Ignored,8,0
+MKT-3336,2026-11-28 23:12:11,ATM-OSM-001,Mosul University Commercial Gate,Mosul,36.3489,43.1577,ATM Screen,Mass Retail,CMP-2026-Q4-07,Auto-Pay Utility Bills Setup,1-Click Opt-In,1,QR_Scanned,20,30
+MKT-3337,2026-11-28 23:13:07,ATM-BGW-006,Zayouna Mall - East Gate,Baghdad,33.332,44.462,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Ignored,4,0
+MKT-3338,2026-11-28 23:24:40,ATM-RUH-006,Diplomatic Quarter Plaza,Riyadh,24.6776,46.6258,ATM Screen,Youth Digital,CMP-2026-Q4-04,Cashback on Instant Transfers,In-Screen Promo,1,Ignored,6,0
+MKT-3339,2026-11-28 23:35:44,ATM-JED-003,King Abdulaziz Intl Airport T1,Jeddah,21.6796,39.1565,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Declined,8,0
+MKT-3340,2026-11-28 23:37:24,ATM-BGW-006,Zayouna Mall - East Gate,Baghdad,33.332,44.462,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Ignored,8,0
+MKT-3341,2026-11-28 23:57:51,ATM-ZAR-001,Zarqa City Center,Zarqa,32.07275,36.08796,ATM Screen,Youth Digital,CMP-2026-Q4-04,Cashback on Instant Transfers,In-Screen Promo,1,QR_Scanned,17,45
+MKT-3342,2026-11-29 00:42:06,ATM-BGW-002,Al-Mansour Main Branch,Baghdad,33.3145,44.342,ATM Receipt,Mass Retail,CMP-2026-Q4-05,Personal Loan Winter Rate,Printed Coupon,1,Ignored,8,0
+MKT-3343,2026-11-29 00:57:39,ATM-AMM-015,Downtown Al-Balad - King Talal St.,Amman,31.9522,35.9348,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Ignored,6,0
+MKT-3344,2026-11-29 02:55:32,ATM-IRB-001,Irbid University St.,Irbid,32.53766,35.85524,ATM Receipt,Mass Retail,CMP-2026-Q4-05,Personal Loan Winter Rate,Printed Coupon,1,Declined,4,0
+MKT-3345,2026-11-29 03:12:21,ATM-AMM-009,Abdoun Circle Plaza,Amman,31.9429,35.8832,ATM Screen,Non-Customer (Off-Us),CMP-2026-Q4-03,Open Digital Account in 3 Mins,QR Code Offer,1,QR_Scanned,16,85
+MKT-3346,2026-11-29 04:10:38,ATM-BSR-001,Basra Times Square Mall,Basra,30.502,47.826,ATM Receipt,Mass Retail,CMP-2026-Q4-05,Personal Loan Winter Rate,Printed Coupon,1,Declined,5,0
+MKT-3347,2026-11-29 05:11:32,ATM-ZAR-001,Zarqa City Center,Zarqa,32.07275,36.08796,ATM Screen,Affluent Banking,CMP-2026-Q4-01,Platinum Credit Card Pre-Approval,1-Click Callback,1,Ignored,3,0
+MKT-3348,2026-11-29 06:05:08,ATM-AMM-011,Khalda Main St. Branch,Amman,31.9889,35.8442,ATM Screen,Affluent Banking,CMP-2026-Q4-01,Platinum Credit Card Pre-Approval,1-Click Callback,1,Ignored,5,0
+MKT-3349,2026-11-29 06:11:46,ATM-HBN-001,Ein Sara Main Street Branch,Hebron,31.539,35.0952,ATM Screen,SME Business,CMP-2026-Q4-02,Zero-Fee Merchant POS Bundle,QR Code Offer,1,QR_Scanned,20,220
+MKT-3350,2026-11-29 06:25:06,ATM-BGW-008,Al-Adhamiyah Square Hub,Baghdad,33.372,44.364,ATM Screen,Non-Customer (Off-Us),CMP-2026-Q4-03,Open Digital Account in 3 Mins,QR Code Offer,1,QR_Scanned,24,85
+MKT-3351,2026-11-29 06:52:11,ATM-DMM-003,Dammam Corniche Business Hub,Dammam,26.4578,50.1195,ATM Screen,SME Business,CMP-2026-Q4-02,Zero-Fee Merchant POS Bundle,QR Code Offer,1,Callback_Requested,12,220
+MKT-3352,2026-11-29 07:22:15,ATM-ZAR-005,Zarqa Free Zone Gate 2,Zarqa,32.1421,36.1618,ATM Receipt,Mass Retail,CMP-2026-Q4-05,Personal Loan Winter Rate,Printed Coupon,1,Accepted,23,95
+MKT-3353,2026-11-29 07:31:20,ATM-ZAR-001,Zarqa City Center,Zarqa,32.07275,36.08796,ATM Screen,Youth Digital,CMP-2026-Q4-04,Cashback on Instant Transfers,In-Screen Promo,1,Declined,8,0
+MKT-3354,2026-11-29 07:41:14,ATM-NBS-002,Rafidia Main Street Branch,Nablus,32.2268,35.2365,ATM Screen,Affluent Banking,CMP-2026-Q4-01,Platinum Credit Card Pre-Approval,1-Click Callback,1,Declined,3,0
+MKT-3355,2026-11-29 07:50:54,ATM-BGW-005,Baghdad Intl Airport Terminal,Baghdad,33.2625,44.2346,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Declined,7,0
+MKT-3356,2026-11-29 07:57:21,ATM-HBN-001,Ein Sara Main Street Branch,Hebron,31.539,35.0952,ATM Screen,Affluent Banking,CMP-2026-Q4-01,Platinum Credit Card Pre-Approval,1-Click Callback,1,Accepted,21,150
+MKT-3357,2026-11-29 08:56:37,ATM-AMM-020,Al-Abdali Boulevard - East Walk,Amman,31.9649,35.9071,ATM Screen,SME Business,CMP-2026-Q4-02,Zero-Fee Merchant POS Bundle,QR Code Offer,1,Ignored,7,0
+MKT-3358,2026-11-29 09:02:51,ATM-AMM-001,Abdali Mall - Gate 2,Amman,31.96368,35.90859,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Accepted,19,120
+MKT-3359,2026-11-29 09:24:37,ATM-AMM-019,King Hussein Business Park - Bldg 4,Amman,31.9718,35.8339,ATM Receipt,Mass Retail,CMP-2026-Q4-05,Personal Loan Winter Rate,Printed Coupon,1,Declined,5,0
+MKT-3360,2026-11-29 09:28:36,ATM-IRB-003,Arabella Mall - Ground Floor,Irbid,32.5482,35.8589,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Accepted,10,120
+MKT-3361,2026-11-29 10:04:13,ATM-ZAR-004,Al-Russeifa Main Commercial St.,Zarqa,32.0178,36.0462,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Accepted,12,120
+MKT-3362,2026-11-29 10:11:18,ATM-BGW-007,Al-Yarmouk Plaza Branch,Baghdad,33.301,44.347,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,QR_Scanned,21,120
+MKT-3363,2026-11-29 10:12:04,ATM-IRB-004,JUST Campus - Engineering Plaza,Irbid,32.495,35.9912,ATM Receipt,Mass Retail,CMP-2026-Q4-05,Personal Loan Winter Rate,Printed Coupon,1,Accepted,22,95
+MKT-3364,2026-11-29 10:26:25,ATM-BGW-005,Baghdad Intl Airport Terminal,Baghdad,33.2625,44.2346,ATM Screen,Affluent Banking,CMP-2026-Q4-01,Platinum Credit Card Pre-Approval,1-Click Callback,1,Declined,7,0
+MKT-3365,2026-11-29 10:30:27,ATM-RUH-001,KAFD Financial Plaza Tower 2,Riyadh,24.7648,46.6406,ATM Receipt,Mass Retail,CMP-2026-Q4-05,Personal Loan Winter Rate,Printed Coupon,1,Accepted,22,95
+MKT-3366,2026-11-29 10:32:48,ATM-IRB-003,Arabella Mall - Ground Floor,Irbid,32.5482,35.8589,ATM Screen,Mass Retail,CMP-2026-Q4-07,Auto-Pay Utility Bills Setup,1-Click Opt-In,1,Declined,7,0
+MKT-3367,2026-11-29 10:33:30,ATM-HBN-001,Ein Sara Main Street Branch,Hebron,31.539,35.0952,ATM Screen,Youth Digital,CMP-2026-Q4-04,Cashback on Instant Transfers,In-Screen Promo,1,Declined,3,0
+MKT-3368,2026-11-29 10:39:45,ATM-RUH-001,KAFD Financial Plaza Tower 2,Riyadh,24.7648,46.6406,ATM Screen,Youth Digital,CMP-2026-Q4-04,Cashback on Instant Transfers,In-Screen Promo,1,Ignored,5,0
+MKT-3369,2026-11-29 10:44:27,ATM-AMM-024,Sahab Industrial Estate - Gate 1,Amman,31.8692,36.0085,ATM Screen,Mass Retail,CMP-2026-Q4-07,Auto-Pay Utility Bills Setup,1-Click Opt-In,1,Callback_Requested,13,30
+MKT-3370,2026-11-29 11:05:21,ATM-RUH-004,King Khalid Intl Airport T5,Riyadh,24.9576,46.6988,ATM Screen,SME Business,CMP-2026-Q4-02,Zero-Fee Merchant POS Bundle,QR Code Offer,1,Ignored,8,0
+MKT-3371,2026-11-29 11:38:52,ATM-RAM-004,Ramallah Plaza Mall,Ramallah,31.9012,35.2078,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Ignored,8,0
+MKT-3372,2026-11-29 13:47:51,ATM-AMM-020,Al-Abdali Boulevard - East Walk,Amman,31.9649,35.9071,ATM Screen,SME Business,CMP-2026-Q4-02,Zero-Fee Merchant POS Bundle,QR Code Offer,1,Declined,7,0
+MKT-3373,2026-11-29 14:05:23,ATM-BGW-005,Baghdad Intl Airport Terminal,Baghdad,33.2625,44.2346,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Accepted,21,120
+MKT-3374,2026-11-29 14:30:10,ATM-AMM-001,Abdali Mall - Gate 2,Amman,31.96368,35.90859,ATM Screen,Affluent Banking,CMP-2026-Q4-01,Platinum Credit Card Pre-Approval,1-Click Callback,1,Callback_Requested,11,150
+MKT-3375,2026-11-29 15:06:34,ATM-HBN-001,Ein Sara Main Street Branch,Hebron,31.539,35.0952,ATM Screen,Affluent Banking,CMP-2026-Q4-01,Platinum Credit Card Pre-Approval,1-Click Callback,1,Callback_Requested,14,150
+MKT-3376,2026-11-29 15:32:43,ATM-AMM-024,Sahab Industrial Estate - Gate 1,Amman,31.8692,36.0085,ATM Screen,Youth Digital,CMP-2026-Q4-04,Cashback on Instant Transfers,In-Screen Promo,1,Callback_Requested,13,45
+MKT-3377,2026-11-29 16:30:33,ATM-JRC-001,Jericho Central Plaza,Jericho,31.8611,35.4618,ATM Screen,SME Business,CMP-2026-Q4-02,Zero-Fee Merchant POS Bundle,QR Code Offer,1,Declined,7,0
+MKT-3378,2026-11-29 17:31:31,ATM-EBL-001,Empire World Business Center,Erbil,36.1985,43.972,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Declined,4,0
+MKT-3379,2026-11-29 18:47:11,ATM-AQB-001,Aqaba Marina Plaza (Tala Bay),Aqaba,29.40803,34.97866,ATM Receipt,Mass Retail,CMP-2026-Q4-05,Personal Loan Winter Rate,Printed Coupon,1,Declined,5,0
+MKT-3380,2026-11-29 19:10:31,ATM-AMM-014,Rainbow Street - First Circle,Amman,31.95085,35.9259,ATM Screen,Mass Retail,CMP-2026-Q4-07,Auto-Pay Utility Bills Setup,1-Click Opt-In,1,Ignored,6,0
+MKT-3381,2026-11-29 19:31:10,ATM-RUH-003,Riyadh Park Mall - North Gate,Riyadh,24.7562,46.6305,ATM Screen,Affluent Banking,CMP-2026-Q4-01,Platinum Credit Card Pre-Approval,1-Click Callback,1,Callback_Requested,11,150
+MKT-3382,2026-11-29 19:35:07,ATM-AMM-018,Gardens Street - Wasfi Al-Tal,Amman,31.9812,35.8825,ATM Screen,Mass Retail,CMP-2026-Q4-07,Auto-Pay Utility Bills Setup,1-Click Opt-In,1,Ignored,4,0
+MKT-3383,2026-11-29 20:15:47,ATM-MKH-001,Makkah Mall - Central Concourse,Makkah,21.3891,39.8732,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Ignored,3,0
+MKT-3384,2026-11-29 20:17:47,ATM-AQB-001,Aqaba Marina Plaza (Tala Bay),Aqaba,29.40803,34.97866,ATM Screen,Affluent Banking,CMP-2026-Q4-01,Platinum Credit Card Pre-Approval,1-Click Callback,1,Accepted,18,150
+MKT-3385,2026-11-29 21:22:31,ATM-JED-004,Al-Hamra Corniche Branch,Jeddah,21.5169,39.1601,ATM Screen,Affluent Banking,CMP-2026-Q4-01,Platinum Credit Card Pre-Approval,1-Click Callback,1,QR_Scanned,21,150
+MKT-3386,2026-11-29 22:18:04,ATM-RAM-001,Al-Manara Square Flagship,Ramallah,31.9044,35.2035,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Declined,7,0
+MKT-3387,2026-11-29 22:23:31,ATM-JED-001,Red Sea Mall - Main Entrance,Jeddah,21.6274,39.1109,ATM Screen,SME Business,CMP-2026-Q4-02,Zero-Fee Merchant POS Bundle,QR Code Offer,1,Callback_Requested,10,220
+MKT-3388,2026-11-29 22:32:57,ATM-EBL-001,Empire World Business Center,Erbil,36.1985,43.972,ATM Receipt,Mass Retail,CMP-2026-Q4-05,Personal Loan Winter Rate,Printed Coupon,1,Ignored,8,0
+MKT-3389,2026-11-29 22:58:21,ATM-IRB-002,Irbid City Center,Irbid,32.5556,35.85,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Callback_Requested,23,120
+MKT-3390,2026-11-29 23:36:42,ATM-AMM-008,City Mall - West Entrance,Amman,31.97845,35.83312,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Ignored,3,0
+MKT-3391,2026-11-30 00:13:58,ATM-ZAR-001,Zarqa City Center,Zarqa,32.07275,36.08796,ATM Screen,Mass Retail,CMP-2026-Q4-07,Auto-Pay Utility Bills Setup,1-Click Opt-In,1,Accepted,10,30
+MKT-3392,2026-11-30 00:25:18,ATM-AMM-010,Dabouq Village Center,Amman,31.9935,35.8224,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Accepted,22,120
+MKT-3393,2026-11-30 02:53:13,ATM-EBL-001,Empire World Business Center,Erbil,36.1985,43.972,ATM Screen,Non-Customer (Off-Us),CMP-2026-Q4-03,Open Digital Account in 3 Mins,QR Code Offer,1,Declined,8,0
+MKT-3394,2026-11-30 03:17:45,ATM-DMM-002,King Fahd Intl Airport Arrivals,Dammam,26.4712,49.7979,ATM Receipt,Mass Retail,CMP-2026-Q4-05,Personal Loan Winter Rate,Printed Coupon,1,Callback_Requested,14,95
+MKT-3395,2026-11-30 04:08:02,ATM-RUH-001,KAFD Financial Plaza Tower 2,Riyadh,24.7648,46.6406,ATM Screen,SME Business,CMP-2026-Q4-02,Zero-Fee Merchant POS Bundle,QR Code Offer,1,Ignored,3,0
+MKT-3396,2026-11-30 06:04:42,ATM-BTH-002,Al-Mahd Commercial Street,Bethlehem,31.7112,35.1985,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Accepted,11,120
+MKT-3397,2026-11-30 06:12:11,ATM-BGW-008,Al-Adhamiyah Square Hub,Baghdad,33.372,44.364,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Ignored,6,0
+MKT-3398,2026-11-30 06:25:58,ATM-MAD-001,Madaba Mosaic Visitor Plaza,Madaba,31.7192,35.7956,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Ignored,5,0
+MKT-3399,2026-11-30 06:51:12,ATM-HBN-001,Ein Sara Main Street Branch,Hebron,31.539,35.0952,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,QR_Scanned,12,120
+MKT-3400,2026-11-30 07:08:45,ATM-BGW-005,Baghdad Intl Airport Terminal,Baghdad,33.2625,44.2346,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Ignored,7,0
+MKT-3401,2026-11-30 07:38:54,ATM-KHB-001,Al-Rashid Mall Al-Khobar,Al-Khobar,26.2886,50.1714,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Accepted,16,120
+MKT-3402,2026-11-30 08:16:13,ATM-JNN-001,Jenin Commercial Square,Jenin,32.4607,35.3005,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Accepted,11,120
+MKT-3403,2026-11-30 08:21:41,ATM-BTH-001,Manger Square Visitor Plaza,Bethlehem,31.7045,35.2072,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Ignored,7,0
+MKT-3404,2026-11-30 08:38:05,ATM-DMM-002,King Fahd Intl Airport Arrivals,Dammam,26.4712,49.7979,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,QR_Scanned,15,120
+MKT-3405,2026-11-30 09:21:08,ATM-AMM-003,Mecca Mall - Ground,Amman,31.97788,35.8437,ATM Receipt,Mass Retail,CMP-2026-Q4-05,Personal Loan Winter Rate,Printed Coupon,1,Ignored,3,0
+MKT-3406,2026-11-30 09:30:39,ATM-RAM-002,Al-Masyoun Financial District,Ramallah,31.8985,35.1972,ATM Receipt,Mass Retail,CMP-2026-Q4-05,Personal Loan Winter Rate,Printed Coupon,1,Ignored,3,0
+MKT-3407,2026-11-30 09:46:19,ATM-RAM-001,Al-Manara Square Flagship,Ramallah,31.9044,35.2035,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,Declined,6,0
+MKT-3408,2026-11-30 09:46:31,ATM-JED-003,King Abdulaziz Intl Airport T1,Jeddah,21.6796,39.1565,ATM Screen,Travel / FX User,CMP-2026-Q4-06,Multi-Currency Travel Card,QR Code Offer,1,QR_Scanned,17,120

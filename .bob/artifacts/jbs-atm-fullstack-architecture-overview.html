@@ -1,0 +1,249 @@
+
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>JBS ATM Fullstack — Architecture</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,"Segoe UI",system-ui,sans-serif;font-size:14px;line-height:1.6;background:#ffffff;color:#1f2328;padding:32px 16px}
+  .page{max-width:760px;margin:0 auto}
+  h1{font-size:22px;font-weight:700;margin-bottom:4px}
+  .subtitle{color:#57606a;font-size:13px;margin-bottom:28px}
+  h2{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#57606a;margin:28px 0 10px}
+  h3{font-size:14px;font-weight:600;margin-bottom:6px}
+
+  /* Layer diagram */
+  .layers{display:flex;flex-direction:column;gap:4px;margin-bottom:8px}
+  .layer{border:1px solid #e5e7eb;border-radius:6px;padding:12px 16px;display:flex;align-items:flex-start;gap:14px}
+  .layer-label{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;min-width:88px;padding-top:2px;color:#57606a}
+  .layer-body{flex:1}
+  .layer.client{background:#f0f4ff;border-color:#c2d0f8}
+  .layer.api{background:#f0fff4;border-color:#b6e5c8}
+  .layer.db{background:#fffbf0;border-color:#f0dfa0}
+  .layer.data{background:#faf0ff;border-color:#d9bff5}
+  .tag{display:inline-block;background:#e5e7eb;border-radius:3px;padding:1px 6px;font-size:11px;margin:2px 2px 2px 0;color:#1f2328}
+  .tag.blue{background:#dbeafe;color:#1e40af}
+  .tag.green{background:#dcfce7;color:#15803d}
+  .tag.yellow{background:#fef9c3;color:#854d0e}
+  .tag.purple{background:#f3e8ff;color:#6b21a8}
+
+  /* Flow arrows */
+  .flow{display:flex;align-items:center;justify-content:center;gap:0;margin:2px 0}
+  .flow-arrow{color:#57606a;font-size:18px;line-height:1}
+
+  /* Tables */
+  table{width:100%;border-collapse:collapse;font-size:13px;margin-bottom:4px}
+  thead tr{background:#f7f8fa}
+  th{text-align:left;padding:7px 10px;font-weight:600;border-bottom:2px solid #e5e7eb;color:#57606a;font-size:12px;text-transform:uppercase;letter-spacing:.04em}
+  td{padding:6px 10px;border-bottom:1px solid #e5e7eb;vertical-align:top}
+  tr:last-child td{border-bottom:none}
+  .mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px}
+
+  /* Two-column grid */
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:4px}
+  .card{border:1px solid #e5e7eb;border-radius:6px;padding:14px;background:#f7f8fa}
+  .card h3{font-size:13px;font-weight:700;margin-bottom:8px;color:#3b82d4}
+
+  /* Pages list */
+  .pages{display:flex;flex-wrap:wrap;gap:6px}
+  .page-tag{border:1px solid #e5e7eb;border-radius:4px;padding:3px 10px;font-size:12px;background:#f7f8fa}
+  .page-tag.role{background:#faf0ff;border-color:#d9bff5;color:#6b21a8}
+
+  /* Section divider */
+  .divider{border:none;border-top:1px solid #e5e7eb;margin:24px 0}
+
+  .footnote{font-size:12px;color:#57606a;margin-top:4px}
+  footer{text-align:center;font-size:12px;color:#57606a;margin-top:36px;padding-top:16px;border-top:1px solid #e5e7eb}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <h1>JBS ATM Fullstack — Architecture Overview</h1>
+  <p class="subtitle">React 19 + Node/Express + SQLite · IBM Carbon Design System · Single-repo monorepo</p>
+
+  
+  <h2>Stack Layers</h2>
+  <div class="layers">
+    <div class="layer client">
+      <span class="layer-label">Browser</span>
+      <div class="layer-body">
+        <strong>React 19 SPA</strong> — built with <span class="tag blue">Vite 8</span> <span class="tag blue">@carbon/react 1.121</span> <span class="tag blue">Tailwind CSS 4</span> <span class="tag blue">SCSS</span><br />
+        Served from <span class="mono">client/dist/</span> in production, <span class="mono">:5173</span> in dev
+      </div>
+    </div>
+    <div class="flow"><span class="flow-arrow">↕ REST / JSON (HTTP)</span></div>
+    <div class="layer api">
+      <span class="layer-label">API Server</span>
+      <div class="layer-body">
+        <strong>Node.js / Express 4</strong> <span class="mono">server/index.js</span> · port <span class="mono">3001</span><br />
+        <span class="tag green">CORS</span> <span class="tag green">express.json()</span> · serves built React client in production
+      </div>
+    </div>
+    <div class="flow"><span class="flow-arrow">↕ better-sqlite3 (synchronous)</span></div>
+    <div class="layer db">
+      <span class="layer-label">Database</span>
+      <div class="layer-body">
+        <strong>SQLite 3</strong> (<span class="mono">server/data/jbs_atm.db</span>) · WAL mode · FK constraints ON<br />
+        Auto-seeded from 10 CSV files on first start · indexes on FK + timestamp cols
+      </div>
+    </div>
+    <div class="flow"><span class="flow-arrow">↑ CSV seed (one-time)</span></div>
+    <div class="layer data">
+      <span class="layer-label">Raw Data</span>
+      <div class="layer-body">
+        10 CSV files in <span class="mono">server/data/</span> — parsed by <span class="tag purple">papaparse</span>
+      </div>
+    </div>
+  </div>
+
+  <hr class="divider" />
+
+  
+  <h2>Database Schema (10 Tables)</h2>
+  <table>
+    <thead><tr><th>Table</th><th>PK</th><th>Key Columns / Relationships</th></tr></thead>
+    <tbody>
+      <tr><td class="mono">endpoints</td><td class="mono">Endpoint_ID</td><td>Endpoint_Type, Site_Location, City, Lat/Lon — <strong>master dimension</strong></td></tr>
+      <tr><td class="mono">transactions</td><td class="mono">Transaction_ID</td><td>FK→endpoints · Amount, Currency, Status, Masked_PAN</td></tr>
+      <tr><td class="mono">electronic_journals</td><td class="mono">EJ_Entry_ID</td><td>FK→endpoints, FK→transactions · Event_Code, Dispute_Flag</td></tr>
+      <tr><td class="mono">telemetry</td><td class="mono">Event_ID</td><td>FK→endpoints · Operational_State, Severity, XFS_Status_Code</td></tr>
+      <tr><td class="mono">incidents</td><td class="mono">Ticket_ID</td><td>FK→endpoints, FK→telemetry · Priority, SLA_Target_Mins, Ticket_Status</td></tr>
+      <tr><td class="mono">cash_inventory</td><td class="mono">Snapshot_ID</td><td>FK→endpoints · Cassette_Type, Cash_Value, Capacity_Pct</td></tr>
+      <tr><td class="mono">security_events</td><td class="mono">Security_Event_ID</td><td>FK→endpoints · Threat_Category, Correlated_Fraud_Score</td></tr>
+      <tr><td class="mono">software_inventory</td><td class="mono">Terminal_ID</td><td>FK→endpoints · OS_Version, Deployment_Status, TPM_Status</td></tr>
+      <tr><td class="mono">marketing</td><td class="mono">Interaction_ID</td><td>FK→endpoints · Campaign_ID, Customer_Action, Lead_Value</td></tr>
+      <tr><td class="mono">retail_baskets</td><td class="mono">Basket_ID</td><td>FK→endpoints (via Store_ID) · Net_Amount, Payment_Method</td></tr>
+    </tbody>
+  </table>
+  <p class="footnote">All fact tables denormalize Site_Location, City, Lat/Lon via a LEFT JOIN on endpoints at query time — clients see a flat response identical to the old CSV schema.</p>
+
+  <hr class="divider" />
+
+  
+  <h2>REST API Surface (<span class="mono">server/index.js</span>)</h2>
+  <table>
+    <thead><tr><th>Method</th><th>Route</th><th>Description</th></tr></thead>
+    <tbody>
+      <tr><td class="mono">GET</td><td class="mono">/api/health</td><td>Health check</td></tr>
+      <tr><td class="mono">GET</td><td class="mono">/api/datasets</td><td>List all available dataset routes</td></tr>
+      <tr><td class="mono">GET</td><td class="mono">/api/:dataset</td><td>Read all rows (10 datasets — full join)</td></tr>
+      <tr><td class="mono">POST</td><td class="mono">/api/:dataset/rows</td><td>Append a single row</td></tr>
+      <tr><td class="mono">PUT</td><td class="mono">/api/:dataset/rows/:index</td><td>Update row by 0-based index</td></tr>
+      <tr><td class="mono">DELETE</td><td class="mono">/api/:dataset/rows/:index</td><td>Delete row by 0-based index</td></tr>
+      <tr><td class="mono">PUT</td><td class="mono">/api/:dataset</td><td>Replace entire dataset (transactional)</td></tr>
+      <tr><td class="mono">POST</td><td class="mono">/api/emulator/withdraw</td><td>Simulate cash withdrawal → updates cash_inventory + inserts transaction</td></tr>
+      <tr><td class="mono">POST</td><td class="mono">/api/emulator/crash</td><td>Force ATM out-of-service → updates telemetry + creates P1 incident</td></tr>
+      <tr><td class="mono">POST</td><td class="mono">/api/emulator/fix</td><td>Restore ATM to service → updates telemetry + resolves incident</td></tr>
+      <tr><td class="mono">POST</td><td class="mono">/api/emulator/fill</td><td>Replenish ATM cash cassette → updates cash_inventory</td></tr>
+    </tbody>
+  </table>
+
+  <hr class="divider" />
+
+  
+  <h2>Front-End Architecture (<span class="mono">client/src/</span>)</h2>
+
+  <div class="grid2">
+    <div class="card">
+      <h3>Data Layer</h3>
+      <p><strong>DataContext.jsx</strong> — React Context wrapping the entire app. Fetches all 10 datasets on mount via <span class="mono">Promise.all</span>. Exposes:</p>
+      <ul style="margin:8px 0 0 16px;font-size:13px">
+        <li>Raw dataset arrays (10 keys)</li>
+        <li>Mutation API: <span class="mono">appendRows</span>, <span class="mono">replaceDataset</span>, <span class="mono">updateRow</span>, <span class="mono">deleteRow</span>, <span class="mono">addRow</span></li>
+        <li>Emulator actions: <span class="mono">emulatorWithdraw</span>, <span class="mono">emulatorCrash</span>, <span class="mono">emulatorFix</span>, <span class="mono">emulatorFill</span></li>
+        <li>Global filter state: <span class="mono">cityFilter</span>, <span class="mono">terminalFilter</span>, <span class="mono">dateRange</span></li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Hook Layer</h3>
+      <p><strong>useATMData.js</strong> — convenience hook consumed by all pages. Applies city / terminal / date range filters to every dataset slice. Also pre-filters endpoints to ATM-only (<span class="mono">Endpoint_Type === 'ATM'</span>).</p>
+      <br />
+      <p><strong>useCountUp.js</strong> — animated KPI counter</p>
+      <p><strong>useTrend.js</strong> — computes period-over-period trend</p>
+    </div>
+  </div>
+
+  <h3 style="margin:16px 0 8px">Shell Components</h3>
+  <table>
+    <thead><tr><th>Component</th><th>Role</th></tr></thead>
+    <tbody>
+      <tr><td class="mono">AppShell.jsx</td><td>Outer layout wrapper — sidebar + main content split</td></tr>
+      <tr><td class="mono">Sidebar.jsx</td><td>Collapsible nav, page tabs, role-tab group, alert badge</td></tr>
+      <tr><td class="mono">TopBar.jsx</td><td>Page title, Data Manager trigger, ATM Emulator trigger</td></tr>
+      <tr><td class="mono">GlobalFilterBar.jsx</td><td>City, terminal, date-range filters (writes to DataContext)</td></tr>
+      <tr><td class="mono">AlertDrawer.jsx</td><td>Slide-in panel — P1 incidents + high-fraud-score events</td></tr>
+      <tr><td class="mono">DataManager.jsx</td><td>Full CRUD modal for all 10 datasets</td></tr>
+      <tr><td class="mono">ATMEmulator.jsx</td><td>Interactive ATM simulation panel (withdraw / crash / fix / fill)</td></tr>
+      <tr><td class="mono">ToastStack.jsx</td><td>Stacked toast notifications</td></tr>
+      <tr><td class="mono">KPITile.jsx</td><td>Reusable metric card with trend indicator</td></tr>
+      <tr><td class="mono">ATMCard.jsx</td><td>Individual ATM status card</td></tr>
+      <tr><td class="mono">FleetMap.jsx</td><td>Leaflet map of ATM/endpoint locations</td></tr>
+      <tr><td class="mono">DetailDrawer.jsx</td><td>Slide-in detail panel for ATM records</td></tr>
+      <tr><td class="mono">ChartFilterChip.jsx</td><td>Chip-based filter control for charts</td></tr>
+    </tbody>
+  </table>
+
+  <h3 style="margin:16px 0 8px">Pages</h3>
+  <div class="pages">
+    <span class="page-tag">OverviewPage</span>
+    <span class="page-tag">FleetHealthPage</span>
+    <span class="page-tag">CashOptimizationPage</span>
+    <span class="page-tag">TransactionPage</span>
+    <span class="page-tag">IncidentsPage</span>
+    <span class="page-tag">SecurityPage</span>
+    <span class="page-tag">MarketingPage</span>
+    <span class="page-tag">RetailPOSPage</span>
+    <span class="page-tag">ATMMapPage</span>
+    <span class="page-tag">ATMMachinesPage</span>
+    <span class="page-tag role">CEODashboard</span>
+    <span class="page-tag role">CTODashboard</span>
+    <span class="page-tag role">BranchManagerDashboard</span>
+    <span class="page-tag role">OpsManagerDashboard</span>
+  </div>
+  <p class="footnote" style="margin-top:8px">Purple = role-based dashboards. All 14 pages are registered in <span class="mono">App.jsx</span> PAGES map and selected by sidebar tab key.</p>
+
+  <hr class="divider" />
+
+  
+  <h2>Runtime &amp; Build</h2>
+  <div class="grid2">
+    <div class="card">
+      <h3>Development</h3>
+      <ul style="margin:0 0 0 16px;font-size:13px">
+        <li><span class="mono">npm run dev:server</span> → Node --watch on :3001</li>
+        <li><span class="mono">npm run dev:client</span> → Vite HMR on :5173</li>
+        <li>Vite proxies <span class="mono">/api/*</span> to :3001</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Production</h3>
+      <ul style="margin:0 0 0 16px;font-size:13px">
+        <li><span class="mono">npm run build</span> → Vite bundles to <span class="mono">client/dist/</span></li>
+        <li><span class="mono">npm run start</span> → Express serves static dist + API on :3001</li>
+        <li>Single-process, single-port deployment</li>
+      </ul>
+    </div>
+  </div>
+
+  <hr class="divider" />
+
+  
+  <h2>Key Design Decisions</h2>
+  <table>
+    <thead><tr><th>Decision</th><th>Rationale</th></tr></thead>
+    <tbody>
+      <tr><td>Normalized DB — location cols only in <span class="mono">endpoints</span></td><td>Eliminates duplication across 9 fact tables; JOIN at query time preserves backward-compatible flat API shape</td></tr>
+      <tr><td>better-sqlite3 (synchronous)</td><td>Simple single-file persistence; no connection pool overhead; WAL mode for concurrent reads</td></tr>
+      <tr><td>React Context as state layer (no Redux)</td><td>Minimal boilerplate; all 10 datasets + mutations + emulator actions in one provider</td></tr>
+      <tr><td>Global filter in context, applied in <span class="mono">useATMData</span></td><td>Single filter source-of-truth; every page automatically respects city/terminal/date filters</td></tr>
+      <tr><td>Dedicated Emulator API endpoints</td><td>Atomic DB transactions ensure withdraw/crash/fix side effects (cash + txn, telemetry + incident) are always consistent</td></tr>
+      <tr><td>IBM Carbon Design System</td><td>Enterprise-grade component library; supports g100 dark ↔ white theme toggle</td></tr>
+    </tbody>
+  </table>
+
+  <footer>Made with IBM Bob</footer>
+</div>
+</body>
+</html>
